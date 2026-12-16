@@ -1,0 +1,145 @@
+{
+ "name": "WFX_S Particle Multiply A8",
+ "family": "wfx",
+ "declaredName": "WFX/Multiply Alpha8",
+ "file": "shader_46_WFX_S_Particle_Multiply_A8.txt",
+ "source": "apk",
+ "sourceFile": "27aa926a717dbfe44b4b79e7d91fa71d",
+ "pathID": 1,
+ "category": "project_bundle",
+ "sha256": "8c85ff14031c996c6559103fd61afc244bb90afa8e49363eaff1078742d62a70",
+ "byteSize": 7277,
+ "properties": [
+  {
+   "name": "_MainTex",
+   "display": "\"Particle Texture\"",
+   "type": "2D",
+   "default": "\"white\"",
+   "options": ""
+  },
+  {
+   "name": "_InvFade",
+   "display": "\"Soft Particles Factor\"",
+   "type": "Range(0.01,3)",
+   "default": "1",
+   "options": null
+  }
+ ],
+ "passState": [
+  {
+   "lod": null,
+   "tags": {
+    "QUEUE": "Transparent",
+    "IGNOREPROJECTOR": "true",
+    "RenderType": "Transparent"
+   },
+   "passes": [
+    {
+     "state": {
+      "Tags": {
+       "QUEUE": "Transparent",
+       "IGNOREPROJECTOR": "true",
+       "RenderType": "Transparent"
+      },
+      "BindChannels": [
+       "vertex=Vertex",
+       "color=Color",
+       "texcoord=TexCoord"
+      ],
+      "ZWrite": "Off",
+      "Cull": "Off",
+      "Fog": "Color (1,1,1,1)",
+      "Blend": "Zero SrcColor"
+     },
+     "setTextures": []
+    }
+   ]
+  },
+  {
+   "lod": null,
+   "tags": {
+    "QUEUE": "Transparent",
+    "IGNOREPROJECTOR": "true",
+    "RenderType": "Transparent"
+   },
+   "passes": [
+    {
+     "state": {
+      "Tags": {
+       "QUEUE": "Transparent",
+       "IGNOREPROJECTOR": "true",
+       "RenderType": "Transparent"
+      },
+      "BindChannels": [
+       "vertex=Vertex",
+       "color=Color",
+       "texcoord=TexCoord"
+      ],
+      "ZWrite": "Off",
+      "Cull": "Off",
+      "Fog": "Color (1,1,1,1)",
+      "Blend": "Zero SrcColor"
+     },
+     "setTextures": [
+      {
+       "slot": "_MainTex",
+       "commands": [
+        "combine texture alpha * primary"
+       ]
+      },
+      {
+       "slot": "_MainTex",
+       "commands": [
+        "combine previous lerp(previous) constant"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lod": null,
+   "tags": {
+    "QUEUE": "Transparent",
+    "IGNOREPROJECTOR": "true",
+    "RenderType": "Transparent"
+   },
+   "passes": [
+    {
+     "state": {
+      "Tags": {
+       "QUEUE": "Transparent",
+       "IGNOREPROJECTOR": "true",
+       "RenderType": "Transparent"
+      },
+      "BindChannels": [
+       "vertex=Vertex",
+       "color=Color",
+       "texcoord=TexCoord"
+      ],
+      "ZWrite": "Off",
+      "Cull": "Off",
+      "Fog": "Color (1,1,1,1)",
+      "Blend": "Zero SrcColor"
+     },
+     "setTextures": [
+      {
+       "slot": "_MainTex",
+       "commands": [
+        "combine texture alpha lerp(texture) constant"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fallback": null,
+ "hasCompiledPrograms": true,
+ "compiledProfiles": [
+  "gles",
+  "gles3"
+ ],
+ "trailingBlob": "000000000000000001000000",
+ "problems": []
+}

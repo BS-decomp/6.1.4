@@ -1,0 +1,48 @@
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Premultiplied Colored (TextureClip).shader name="Hidden/Unlit/Premultiplied Colored (TextureClip)" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Premultiplied Colored 1.shader name="Hidden/Unlit/Premultiplied Colored 1" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Premultiplied Colored 2.shader name="Hidden/Unlit/Premultiplied Colored 2" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Premultiplied Colored 3.shader name="Hidden/Unlit/Premultiplied Colored 3" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Premultiplied Colored.shader name="Unlit/Premultiplied Colored" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Text (TextureClip).shader name="Hidden/Unlit/Text (TextureClip)" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Text 1.shader name="Hidden/Unlit/Text 1" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Text 2.shader name="Hidden/Unlit/Text 2" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Text 3.shader name="Hidden/Unlit/Text 3" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Text.shader name="Unlit/Text" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Colored (Packed) (TextureClip).shader name="Unlit/Transparent Colored (Packed) (TextureClip)" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Colored (TextureClip).shader name="Hidden/Unlit/Transparent Colored (TextureClip)" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Colored 1.shader name="Hidden/Unlit/Transparent Colored 1" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Colored 2.shader name="Hidden/Unlit/Transparent Colored 2" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Colored 3.shader name="Hidden/Unlit/Transparent Colored 3" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Colored.shader name="Unlit/Transparent Colored" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Masked 1.shader name="Hidden/Unlit/Transparent Masked 1" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Masked 2.shader name="Hidden/Unlit/Transparent Masked 2" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Masked 3.shader name="Hidden/Unlit/Transparent Masked 3" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Masked.shader name="Unlit/Transparent Masked" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Packed 1.shader name="Hidden/Unlit/Transparent Packed 1" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Packed 2.shader name="Hidden/Unlit/Transparent Packed 2" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Packed 3.shader name="Hidden/Unlit/Transparent Packed 3" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Resources/shaders/Unlit - Transparent Packed.shader name="Unlit/Transparent Packed" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/DiffuseVertexColor.shader name="ProBuilder/Diffuse Vertex Color" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/MADFINGER-blinking-god-rays.shader name="MADFINGER/Transparent/Blinking GodRays" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/MADFINGER-god-rays.shader name="MADFINGER/Transparent/GodRays" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Mobile-Diffuse.shader name="Mobile/Diffuse" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Mobile-Lightmap-Unlit.shader name="Mobile/Unlit (Supports Lightmap)" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Mobile-Particle-Add.shader name="Mobile/Particles/Additive" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Mobile-Particle-Alpha-VertexLit.shader name="Mobile/Particles/VertexLit Blended" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Mobile-Particle-Alpha.shader name="Mobile/Particles/Alpha Blended" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Mobile-VertexLit-OnlyDirectionalLights.shader name="Mobile/VertexLit (Only Directional Lights)" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Mobile-VertexLit.shader name="Mobile/VertexLit" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Particle Alpha Blend.shader name="MADFINGER/Particles/Alpha Blended" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Particles Additive Culled.shader name="MADFINGER/Particles/Additive TwoSide" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/TextureSimple.shader name="MADFINGER/Diffuse/Simple" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/Unlit-Alpha.shader name="Unlit/Transparent" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/UnlitSolidColor.shader name="ProBuilder/Unlit Solid Color" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/WFX_S Add Scroll.shader name="WFX/Scroll/Additive" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/WFX_S Multiply Soft Scroll.shader name="WFX/Scroll/Multiply Soft Tint" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/WFX_S Particle Add A8.shader name="WFX/Additive Alpha8" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/WFX_S Particle AddSoft A8.shader name="WFX/Additive (Soft) Alpha8" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/WFX_S Particle Multiply A8.shader name="WFX/Multiply Alpha8" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/WFX_S Smoke Scroll.shader name="WFX/Scroll/Smoke" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/pb_HideVertices.shader name="Hidden/ProBuilder/HideVertices" errors=0 warnings=0
+[BS614 Shaders] CHECKED Assets/Shader/pb_UnlitVertexColor.shader name="ProBuilder/UnlitVertexColor" errors=0 warnings=0
+[BS614 Shaders] TOTAL shaders=47 withErrors=0 withWarnings=0

@@ -1,0 +1,72 @@
+{
+ "name": "Mobile-Diffuse",
+ "family": "unity47-mobile",
+ "declaredName": "Mobile/Diffuse",
+ "file": "shader_04_Mobile-Diffuse.txt",
+ "source": "apk",
+ "sourceFile": "sharedassets47.assets",
+ "pathID": 9,
+ "category": "project_bundle",
+ "sha256": "ea6ca7908cd0897a3f3aa719d7915fc952707986683df61e3c453c2c83eb532a",
+ "byteSize": 92865,
+ "properties": [
+  {
+   "name": "_MainTex",
+   "display": "\"Base (RGB)\"",
+   "type": "2D",
+   "default": "\"white\"",
+   "options": ""
+  }
+ ],
+ "passState": [
+  {
+   "lod": "150",
+   "tags": {
+    "RenderType": "Opaque"
+   },
+   "passes": [
+    {
+     "state": {
+      "Name": "\"FORWARD\"",
+      "Tags": {
+       "LIGHTMODE": "ForwardBase",
+       "SHADOWSUPPORT": "true",
+       "RenderType": "Opaque"
+      }
+     },
+     "setTextures": []
+    },
+    {
+     "state": {
+      "Name": "\"PREPASS\"",
+      "Tags": {
+       "LIGHTMODE": "PrePassBase",
+       "RenderType": "Opaque"
+      },
+      "Fog": "Mode Off"
+     },
+     "setTextures": []
+    },
+    {
+     "state": {
+      "Name": "\"PREPASS\"",
+      "Tags": {
+       "LIGHTMODE": "PrePassFinal",
+       "RenderType": "Opaque"
+      },
+      "ZWrite": "Off"
+     },
+     "setTextures": []
+    }
+   ]
+  }
+ ],
+ "fallback": "Mobile/VertexLit",
+ "hasCompiledPrograms": true,
+ "compiledProfiles": [
+  "gles",
+  "gles3"
+ ],
+ "trailingBlob": "000000000100000005000000e400000001000000",
+ "problems": []
+}

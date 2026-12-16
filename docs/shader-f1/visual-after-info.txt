@@ -1,0 +1,19 @@
+scene=Assets/Levels/Maps/HungerGames/Labyrinth/Labyrinth.unity roots=26
+ladders=6
+  ladder (-3.50, 74.00, -34.00) active=True hasRenderer=True bounds=(1.00, 11.00, 0.00) center=(-3.00, 79.50, -33.95)
+  ladder (-4.50, 74.00, 8.50) active=True hasRenderer=True bounds=(0.00, 11.00, 1.00) center=(-4.45, 79.50, 8.00)
+  ladder (31.50, 74.00, 21.50) active=True hasRenderer=True bounds=(1.00, 11.00, 0.00) center=(31.00, 79.50, 21.45)
+  ladder (54.00, 74.00, 8.00) active=True hasRenderer=True bounds=(0.00, 11.00, 1.00) center=(53.95, 79.50, 8.50)
+  ladder (53.50, 74.00, -24.50) active=True hasRenderer=True bounds=(0.00, 11.00, 1.00) center=(53.45, 79.50, -24.00)
+  ladder (35.00, 74.00, -40.50) active=True hasRenderer=True bounds=(1.00, 11.00, 0.00) center=(35.50, 79.50, -40.45)
+target=(-3.50, 74.00, -34.00) distanceToExpected=0.000
+target renderer type=MeshRenderer enabled=True isVisible=False
+target bounds center=(-3.000, 79.500, -33.950) size=(1.000, 11.000, 0.000)
+material=Ladder shader=Unlit/Transparent Colored mainTex=Ladder 64x64
+mesh=Renderer-1974 verts=4 tris=2 bounds=(0.000, 11.000, 1.000)
+view negZ     png=ladder-negZ.png size=1024x768 magenta=57.4% dark=0.0% other=42.6%
+view posZ     png=ladder-posZ.png size=1024x768 magenta=41.4% dark=0.0% other=58.6%
+view negX     png=ladder-negX.png size=1024x768 magenta=57.0% dark=0.0% other=43.0%
+view posX     png=ladder-posX.png size=1024x768 magenta=30.7% dark=0.0% other=69.3%
+view negZ_hi  png=ladder-negZ_hi.png size=1024x768 magenta=64.2% dark=0.0% other=35.8%
+DONE tag=after

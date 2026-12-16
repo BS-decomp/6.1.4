@@ -1,0 +1,152 @@
+{
+ "name": "WFX_S Particle AddSoft A8",
+ "family": "wfx",
+ "declaredName": "WFX/Additive (Soft) Alpha8",
+ "file": "shader_45_WFX_S_Particle_AddSoft_A8.txt",
+ "source": "apk",
+ "sourceFile": "7da55032bc1723749a4a351ea0d98969",
+ "pathID": 1,
+ "category": "project_bundle",
+ "sha256": "b4c81bb8e9c6b13ac508104bb7891c05f91287b9063f3701b9afc8976b0b0bf5",
+ "byteSize": 7191,
+ "properties": [
+  {
+   "name": "_TintColor",
+   "display": "\"Tint Color\"",
+   "type": "Color",
+   "default": "(0.5,0.5,0.5,0.5)",
+   "options": null
+  },
+  {
+   "name": "_MainTex",
+   "display": "\"Particle Texture (alpha)\"",
+   "type": "2D",
+   "default": "\"white\"",
+   "options": ""
+  },
+  {
+   "name": "_InvFade",
+   "display": "\"Soft Particles Factor\"",
+   "type": "Range(0.01,3)",
+   "default": "1",
+   "options": null
+  }
+ ],
+ "passState": [
+  {
+   "lod": null,
+   "tags": {
+    "QUEUE": "Transparent",
+    "IGNOREPROJECTOR": "true",
+    "RenderType": "Transparent"
+   },
+   "passes": [
+    {
+     "state": {
+      "Tags": {
+       "QUEUE": "Transparent",
+       "IGNOREPROJECTOR": "true",
+       "RenderType": "Transparent"
+      },
+      "BindChannels": [
+       "vertex=Vertex",
+       "color=Color",
+       "texcoord=TexCoord"
+      ],
+      "ZWrite": "Off",
+      "Cull": "Off",
+      "Fog": "Color (0,0,0,0)",
+      "Blend": "OneMinusDstColor One"
+     },
+     "setTextures": []
+    }
+   ]
+  },
+  {
+   "lod": null,
+   "tags": {
+    "QUEUE": "Transparent",
+    "IGNOREPROJECTOR": "true",
+    "RenderType": "Transparent"
+   },
+   "passes": [
+    {
+     "state": {
+      "Tags": {
+       "QUEUE": "Transparent",
+       "IGNOREPROJECTOR": "true",
+       "RenderType": "Transparent"
+      },
+      "BindChannels": [
+       "vertex=Vertex",
+       "color=Color",
+       "texcoord=TexCoord"
+      ],
+      "ZWrite": "Off",
+      "Cull": "Off",
+      "Fog": "Color (0,0,0,0)",
+      "Blend": "OneMinusDstColor One"
+     },
+     "setTextures": [
+      {
+       "slot": "_MainTex",
+       "commands": [
+        "combine constant * primary"
+       ]
+      },
+      {
+       "slot": "_MainTex",
+       "commands": [
+        "combine texture alpha * previous double"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lod": null,
+   "tags": {
+    "QUEUE": "Transparent",
+    "IGNOREPROJECTOR": "true",
+    "RenderType": "Transparent"
+   },
+   "passes": [
+    {
+     "state": {
+      "Tags": {
+       "QUEUE": "Transparent",
+       "IGNOREPROJECTOR": "true",
+       "RenderType": "Transparent"
+      },
+      "BindChannels": [
+       "vertex=Vertex",
+       "color=Color",
+       "texcoord=TexCoord"
+      ],
+      "ZWrite": "Off",
+      "Cull": "Off",
+      "Fog": "Color (0,0,0,0)",
+      "Blend": "OneMinusDstColor One"
+     },
+     "setTextures": [
+      {
+       "slot": "_MainTex",
+       "commands": [
+        "combine texture alpha * primary"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "fallback": null,
+ "hasCompiledPrograms": true,
+ "compiledProfiles": [
+  "gles",
+  "gles3"
+ ],
+ "trailingBlob": "000000000000000001000000",
+ "problems": []
+}
