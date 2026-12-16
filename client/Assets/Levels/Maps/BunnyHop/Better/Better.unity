@@ -113409,6 +113409,408 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 19
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1006737326
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1006737328}
+  - component: {fileID: 1006737327}
+  m_Layer: 0
+  m_Name: BS614_LegacyLightmaps
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1006737327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1006737326}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd3bf1ebc21a4ea2b9876f86f52daa9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  lightmapColor: {fileID: 2800000, guid: 9662ef633c7769044a1ce01815eb5f4c, type: 3}
+  renderers:
+  - {fileID: 2174}
+  - {fileID: 2175}
+  - {fileID: 2176}
+  - {fileID: 2177}
+  - {fileID: 2178}
+  - {fileID: 2179}
+  - {fileID: 2180}
+  - {fileID: 2181}
+  - {fileID: 2182}
+  - {fileID: 2183}
+  - {fileID: 2184}
+  - {fileID: 2186}
+  - {fileID: 2187}
+  - {fileID: 2188}
+  - {fileID: 2189}
+  - {fileID: 2190}
+  - {fileID: 2191}
+  - {fileID: 2192}
+  - {fileID: 2193}
+  - {fileID: 2194}
+  - {fileID: 2195}
+  - {fileID: 2196}
+  - {fileID: 2197}
+  - {fileID: 2198}
+  - {fileID: 2199}
+  - {fileID: 2200}
+  - {fileID: 2201}
+  - {fileID: 2202}
+  - {fileID: 2203}
+  - {fileID: 2204}
+  - {fileID: 2205}
+  - {fileID: 2206}
+  - {fileID: 2207}
+  - {fileID: 2208}
+  - {fileID: 2209}
+  - {fileID: 2210}
+  - {fileID: 2211}
+  - {fileID: 2212}
+  - {fileID: 2213}
+  - {fileID: 2214}
+  - {fileID: 2215}
+  - {fileID: 2216}
+  - {fileID: 2217}
+  - {fileID: 2218}
+  - {fileID: 2220}
+  - {fileID: 2221}
+  - {fileID: 2222}
+  - {fileID: 2223}
+  - {fileID: 2224}
+  - {fileID: 2225}
+  - {fileID: 2226}
+  - {fileID: 2227}
+  - {fileID: 2229}
+  - {fileID: 2230}
+  - {fileID: 2231}
+  - {fileID: 2232}
+  - {fileID: 2235}
+  - {fileID: 2236}
+  - {fileID: 2237}
+  - {fileID: 2238}
+  - {fileID: 2239}
+  - {fileID: 2240}
+  - {fileID: 2241}
+  - {fileID: 2242}
+  - {fileID: 2243}
+  - {fileID: 2244}
+  - {fileID: 2245}
+  - {fileID: 2247}
+  - {fileID: 2248}
+  - {fileID: 2249}
+  - {fileID: 2250}
+  - {fileID: 2251}
+  - {fileID: 2252}
+  - {fileID: 2253}
+  - {fileID: 2255}
+  - {fileID: 2257}
+  - {fileID: 2258}
+  - {fileID: 2259}
+  - {fileID: 2260}
+  - {fileID: 2261}
+  - {fileID: 2262}
+  - {fileID: 2263}
+  - {fileID: 2264}
+  - {fileID: 2265}
+  - {fileID: 2266}
+  - {fileID: 2267}
+  - {fileID: 2268}
+  - {fileID: 2269}
+  - {fileID: 2270}
+  - {fileID: 2271}
+  - {fileID: 2272}
+  - {fileID: 2273}
+  - {fileID: 2274}
+  - {fileID: 2276}
+  - {fileID: 2277}
+  - {fileID: 2278}
+  - {fileID: 2279}
+  - {fileID: 2280}
+  - {fileID: 2281}
+  - {fileID: 2282}
+  - {fileID: 2283}
+  - {fileID: 2284}
+  - {fileID: 2285}
+  - {fileID: 2286}
+  - {fileID: 2287}
+  - {fileID: 2288}
+  - {fileID: 2289}
+  - {fileID: 2290}
+  - {fileID: 2291}
+  - {fileID: 2292}
+  - {fileID: 2293}
+  - {fileID: 2294}
+  - {fileID: 2295}
+  - {fileID: 2296}
+  - {fileID: 2297}
+  - {fileID: 2298}
+  - {fileID: 2299}
+  - {fileID: 2300}
+  - {fileID: 2301}
+  - {fileID: 2302}
+  - {fileID: 2303}
+  - {fileID: 2304}
+  - {fileID: 2305}
+  - {fileID: 2306}
+  - {fileID: 2307}
+  - {fileID: 2308}
+  - {fileID: 2309}
+  - {fileID: 2310}
+  - {fileID: 2311}
+  - {fileID: 2312}
+  - {fileID: 2313}
+  - {fileID: 2314}
+  - {fileID: 2315}
+  - {fileID: 2316}
+  - {fileID: 2317}
+  - {fileID: 2318}
+  - {fileID: 2319}
+  - {fileID: 2320}
+  - {fileID: 2321}
+  - {fileID: 2322}
+  - {fileID: 2323}
+  - {fileID: 2324}
+  - {fileID: 2325}
+  - {fileID: 2326}
+  - {fileID: 2327}
+  - {fileID: 2328}
+  - {fileID: 2329}
+  - {fileID: 2330}
+  - {fileID: 2331}
+  - {fileID: 2332}
+  - {fileID: 2333}
+  - {fileID: 2334}
+  - {fileID: 2335}
+  - {fileID: 2336}
+  - {fileID: 2337}
+  - {fileID: 2338}
+  - {fileID: 2339}
+  - {fileID: 2341}
+  - {fileID: 2342}
+  - {fileID: 2343}
+  - {fileID: 2344}
+  - {fileID: 2345}
+  - {fileID: 2346}
+  - {fileID: 2347}
+  - {fileID: 2348}
+  - {fileID: 2349}
+  - {fileID: 2350}
+  - {fileID: 2351}
+  - {fileID: 2352}
+  - {fileID: 2353}
+  - {fileID: 2354}
+  - {fileID: 2355}
+  - {fileID: 2356}
+  - {fileID: 2357}
+  - {fileID: 2358}
+  - {fileID: 2359}
+  - {fileID: 2360}
+  lightmapScaleOffsets:
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.025390623, y: 0.025390625, z: 0.64890623, w: 0.91160154}
+  - {x: 0.025390623, y: 0.025390625, z: 0.31882814, w: 0.9721484}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.025390623, y: 0.025390625, z: 0.2914844, w: 0.9721484}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.025390623, y: 0.025390625, z: 0.81785154, w: 0.23875}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  sourceManifest: 03_Better.json
+--- !u!4 &1006737328
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1006737326}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 34
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1060683276
 GameObject:
   m_ObjectHideFlags: 0

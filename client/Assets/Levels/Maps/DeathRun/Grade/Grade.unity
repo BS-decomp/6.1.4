@@ -94808,6 +94808,126 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 23
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &698030867
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 698030869}
+  - component: {fileID: 698030868}
+  m_Layer: 0
+  m_Name: BS614_LegacyLightmaps
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &698030868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 698030867}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd3bf1ebc21a4ea2b9876f86f52daa9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  lightmapColor: {fileID: 2800000, guid: 0b63ba4f7f1133d45a24d62336d2a671, type: 3}
+  renderers:
+  - {fileID: 1609}
+  - {fileID: 1611}
+  - {fileID: 1613}
+  - {fileID: 1614}
+  - {fileID: 1615}
+  - {fileID: 1617}
+  - {fileID: 1618}
+  - {fileID: 1619}
+  - {fileID: 1620}
+  - {fileID: 1621}
+  - {fileID: 1622}
+  - {fileID: 1623}
+  - {fileID: 1624}
+  - {fileID: 1625}
+  - {fileID: 1626}
+  - {fileID: 1627}
+  - {fileID: 1628}
+  - {fileID: 1629}
+  - {fileID: 1632}
+  - {fileID: 1633}
+  - {fileID: 1634}
+  - {fileID: 1635}
+  - {fileID: 1636}
+  - {fileID: 1639}
+  - {fileID: 1641}
+  - {fileID: 1642}
+  - {fileID: 1644}
+  - {fileID: 1645}
+  - {fileID: 1646}
+  - {fileID: 1647}
+  - {fileID: 1648}
+  - {fileID: 1651}
+  - {fileID: 1652}
+  - {fileID: 1653}
+  - {fileID: 1654}
+  - {fileID: 1655}
+  lightmapScaleOffsets:
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.045898438, y: 0.045898438, z: 0.06548828, w: 0.9297461}
+  - {x: 0.12011719, y: 0.12011719, z: 0.3528418, w: 0.48174804}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.46955422, w: 0.512523}
+  - {x: 0.045898438, y: 0.045898438, z: 0.40142578, w: 0.7725195}
+  - {x: 0.045898438, y: 0.045898438, z: 0.35552734, w: 0.7725195}
+  - {x: 0.025390625, y: 0.025390627, z: 0.42820314, w: 0.7465625}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.03125, y: 0.03125, z: 0.06578125, w: 0.9671484}
+  - {x: 0.03125, y: 0.03125, z: 0.44761717, w: 0.7728125}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.46955422, w: 0.50861675}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.47736672, w: 0.5047105}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.47736672, w: 0.50080425}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.03125, y: 0.03125, z: 0.43003905, w: 0.6741797}
+  - {x: 0.111328125, y: 0.111328125, z: 0.35421875, w: 0.59835935}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.47736672, w: 0.49689797}
+  - {x: 0.03125, y: 0.03125, z: 0.43785155, w: 0.54722655}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.47736672, w: 0.49299172}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.36816406, y: 0.3681641, z: -0.0073632817, w: 0.47798827}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.045898438, y: 0.045898438, z: 0.42779297, w: 0.70904297}
+  - {x: 0.03125, y: 0.03125, z: 0.43785155, w: 0.51597655}
+  - {x: 0.03125, y: 0.03125, z: 0.43785155, w: 0.48472655}
+  - {x: 0.06933594, y: 0.06933594, z: -0.0013867188, w: 0.92927736}
+  - {x: 0.045898438, y: 0.045898438, z: 0.4297461, w: 0.63677734}
+  - {x: 0.045898438, y: 0.045898438, z: 0.4297461, w: 0.59966797}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.47736672, w: 0.48908547}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.47736672, w: 0.48517922}
+  - {x: 0.07324219, y: 0.07324219, z: 0.35498047, w: 0.7084961}
+  sourceManifest: 16_Grade.json
+--- !u!4 &698030869
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 698030867}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 29
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &710087692
 GameObject:
   m_ObjectHideFlags: 0

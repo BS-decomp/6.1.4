@@ -19,6 +19,7 @@ using System.IO;
 using System.Reflection;
 using System.Security.Cryptography;
 using System.Text;
+using System.Text.RegularExpressions;
 using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -106,6 +107,45 @@ public static class BlockStrikeLightmapRecovery
         public Texture2D texture;
         public Renderer[] renderers;
         public ResolvedRenderer[] geometry;
+        public Dictionary<long, SavedMeshReference> savedMeshes;
+    }
+
+    class MapCounts
+    {
+        public int renderers;
+        public int found;
+        public int missing;
+        public int indexBad;
+        public int offsetBad;
+        public int atlasUvBad;
+        public int importBad;
+
+        public void Add(MapCounts other)
+        {
+            renderers += other.renderers;
+            found += other.found;
+            missing += other.missing;
+            indexBad += other.indexBad;
+            offsetBad += other.offsetBad;
+            atlasUvBad += other.atlasUvBad;
+            importBad += other.importBad;
+        }
+
+        public bool HasProblems
+        {
+            get
+            {
+                return missing != 0 || indexBad != 0 || offsetBad != 0 || atlasUvBad != 0 ||
+                    importBad != 0 || found != renderers;
+            }
+        }
+
+        public string Text()
+        {
+            return "renderers=" + renderers + " found=" + found + "/" + renderers +
+                " missing=" + missing + " indexBad=" + indexBad + " offsetBad=" + offsetBad +
+                " atlasUvBad=" + atlasUvBad + " importBad=" + importBad;
+        }
     }
 
     static string ProjectRoot
@@ -375,6 +415,7 @@ public static class BlockStrikeLightmapRecovery
         result.texture = texture;
         result.renderers = renderers;
         result.geometry = geometry;
+        result.savedMeshes = ReadSavedMeshReferences(info.manifest.scenePath);
         return result;
     }
 
@@ -456,20 +497,137 @@ public static class BlockStrikeLightmapRecovery
         foreach (MapInfo info in maps)
         {
             if (!seen.Add(info.texturePath)) continue;
-            TextureImporter importer = AssetImporter.GetAtPath(info.texturePath) as TextureImporter;
-            Require(importer != null, "Texture importer disappeared: " + info.texturePath);
             // Plain Default import on purpose: the "Lightmap" type re-encodes the pixels per
             // platform (RGBM on desktop, dLDR on mobile) while these PNGs are the original
             // Unity 4 dLDR data. Same reasoning as BS-decomp/3.7.0 docs/android-lightmap-overexposure.md.
-            if (importer.textureType == TextureImporterType.Default) continue;
-            importer.textureType = TextureImporterType.Default;
-            importer.SaveAndReimport();
-            changed++;
+            // BlockStrikeLightmapImportFix also sets sRGB/readable/mipmaps/uncompressed and
+            // canonicalizes the duplicated Unity 2021 platformSettings entry.
+            if (BlockStrikeLightmapImportFix.EnsurePlainImport(info.texturePath)) changed++;
         }
         return changed;
     }
 
-    static bool BindOne(MapInfo info)
+    // NGUI's Atlas3D scripts ([ExecuteInEditMode]) swap MeshFilter.sharedMesh for an in-memory
+    // "<name>_Atlas" mesh as soon as a legacy scene opens, so the live MeshFilter cannot tell us
+    // which mesh the scene file references. Check the serialized scene (the binding target):
+    // recovered static-batch meshes live under Assets/RecoveredGeometry/.
+    static bool HasAtlasUvInMesh(ResolvedMap resolved, long filterId)
+    {
+        SavedMeshReference reference;
+        if (resolved.savedMeshes == null || !resolved.savedMeshes.TryGetValue(filterId, out reference) ||
+            string.IsNullOrEmpty(reference.guid)) return false;
+        string path = AssetDatabase.GUIDToAssetPath(reference.guid);
+        return !string.IsNullOrEmpty(path) &&
+            path.Replace('\\', '/').StartsWith("Assets/RecoveredGeometry/", StringComparison.Ordinal);
+    }
+
+    static MapCounts InspectMap(MapInfo info, ResolvedMap resolved)
+    {
+        MapCounts counts = new MapCounts();
+        counts.renderers = info.lightmappedRecords.Count;
+        for (int i = 0; i < info.lightmappedRecords.Count; i++)
+        {
+            Record record = info.lightmappedRecords[i];
+            ResolvedRenderer geometry = i < resolved.geometry.Length ? resolved.geometry[i] : null;
+            if (geometry == null || geometry.renderer == null)
+            {
+                counts.missing++;
+                continue;
+            }
+            counts.found++;
+            Renderer renderer = geometry.renderer;
+            if (renderer.lightmapIndex != record.lightmapIndex) counts.indexBad++;
+            if (!Close(renderer.lightmapScaleOffset, V4(record.lightmapScaleOffset))) counts.offsetBad++;
+            if (HasAtlasUvInMesh(resolved, record.filterId) != record.staticBatched) counts.atlasUvBad++;
+        }
+        if (!BlockStrikeLightmapImportFix.IsPlainImport(info.texturePath)) counts.importBad++;
+        return counts;
+    }
+
+    static readonly Regex SceneBlockHeader = new Regex(@"^--- !u!(\d+) &(\d+)\s*$", RegexOptions.Compiled);
+    static readonly Regex MeshReference = new Regex(
+        @"^[ \t]*m_Mesh: \{fileID: (-?\d+)(?:, guid: ([0-9a-f]{32}), type: (\d+))?\}[ \t]*$",
+        RegexOptions.Compiled);
+
+    class SavedMeshReference
+    {
+        public long fileId;
+        public string guid;
+    }
+
+    static Dictionary<long, SavedMeshReference> ReadSavedMeshReferences(string scenePath)
+    {
+        var result = new Dictionary<long, SavedMeshReference>();
+        using (StreamReader reader = new StreamReader(ProjectFile(scenePath)))
+        {
+            int blockClass = 0;
+            long blockId = 0;
+            string line;
+            while ((line = reader.ReadLine()) != null)
+            {
+                Match header = SceneBlockHeader.Match(line);
+                if (header.Success)
+                {
+                    blockClass = int.Parse(header.Groups[1].Value);
+                    blockId = long.Parse(header.Groups[2].Value);
+                    continue;
+                }
+                if (blockClass != 33) continue;
+                Match mesh = MeshReference.Match(line);
+                if (!mesh.Success) continue;
+                SavedMeshReference reference = new SavedMeshReference();
+                reference.fileId = long.Parse(mesh.Groups[1].Value);
+                reference.guid = mesh.Groups[2].Success ? mesh.Groups[2].Value : null;
+                result[blockId] = reference;
+                blockClass = 0;
+            }
+        }
+        return result;
+    }
+
+    // Put the serialized mesh asset references back before SaveScene. Without this, SaveScene
+    // writes the in-memory Atlas3D meshes inline (--- !u!43) and replaces the original
+    // Assets/RecoveredGeometry (or original game mesh) GUID references. Inline references that
+    // were already in the saved file cannot be resolved to a GUID and are left untouched.
+    static void RestoreSavedMeshReferences(Scene scene, MapInfo info)
+    {
+        Dictionary<long, SavedMeshReference> saved = ReadSavedMeshReferences(info.manifest.scenePath);
+        int restored = 0;
+        int unresolved = 0;
+        int inlineKept = 0;
+        foreach (GameObject root in scene.GetRootGameObjects())
+        foreach (MeshFilter filter in root.GetComponentsInChildren<MeshFilter>(true))
+        {
+            SavedMeshReference reference;
+            if (!saved.TryGetValue(LocalId(filter), out reference)) continue;
+            if (string.IsNullOrEmpty(reference.guid))
+            {
+                inlineKept++;
+                continue;
+            }
+            string assetPath = AssetDatabase.GUIDToAssetPath(reference.guid);
+            Mesh asset = string.IsNullOrEmpty(assetPath) ? null : AssetDatabase.LoadAssetAtPath<Mesh>(assetPath);
+            if (asset == null)
+            {
+                unresolved++;
+                continue;
+            }
+            if (filter.sharedMesh != asset)
+            {
+                filter.sharedMesh = asset;
+                EditorUtility.SetDirty(filter);
+                restored++;
+            }
+        }
+        if (restored > 0)
+        {
+            Debug.Log("[BS614 Lightmaps] Restored " + restored + " saved mesh asset reference(s) in " +
+                info.manifest.sceneName + " before saving (unresolved=" + unresolved +
+                ", pre-existing inline=" + inlineKept + ").");
+        }
+    }
+
+    static bool BindOne(MapInfo info, out MapCounts counts)
     {
         ResolvedMap resolved = ResolveMap(info);
         Scene scene = resolved.scene;
@@ -505,6 +663,7 @@ public static class BlockStrikeLightmapRecovery
             EditorUtility.SetDirty(binder);
             EditorUtility.SetDirty(binder.gameObject);
             binder.Apply();
+            RestoreSavedMeshReferences(scene, info);
             EditorSceneManager.MarkSceneDirty(scene);
             Require(EditorSceneManager.SaveScene(scene), "Could not save bound scene " + info.manifest.sceneName + ".");
         }
@@ -512,6 +671,7 @@ public static class BlockStrikeLightmapRecovery
         {
             binder.Apply();
         }
+        counts = InspectMap(info, resolved);
         return changed;
     }
 
@@ -531,7 +691,7 @@ public static class BlockStrikeLightmapRecovery
 
     static void RestoreSceneSetup(SceneSetup[] setup)
     {
-        if (setup == null) return;
+        if (setup == null || Application.isBatchMode) return;
         try
         {
             EditorSceneManager.RestoreSceneManagerSetup(setup);
@@ -552,7 +712,7 @@ public static class BlockStrikeLightmapRecovery
     static int ValidateScenes(List<MapInfo> maps, bool interactive)
     {
         int bindersPresent = 0;
-        int importersDefault = 0;
+        int importersPlain = 0;
         for (int i = 0; i < maps.Count; i++)
         {
             MapInfo info = maps[i];
@@ -562,11 +722,11 @@ public static class BlockStrikeLightmapRecovery
             if (existing.Length == 1) bindersPresent++;
             TextureImporter importer = AssetImporter.GetAtPath(info.texturePath) as TextureImporter;
             Require(importer != null, "Texture importer disappeared: " + info.texturePath);
-            if (importer.textureType == TextureImporterType.Default) importersDefault++;
+            if (BlockStrikeLightmapImportFix.IsPlainImport(info.texturePath)) importersPlain++;
         }
         Debug.Log("[BS614 Lightmaps] Preflight detail: " + bindersPresent + "/" + maps.Count +
-            " scenes already carry LegacyLightmapBinder; " + importersDefault + "/" + maps.Count +
-            " lightmap textures already import as Default.");
+            " scenes already carry LegacyLightmapBinder; " + importersPlain + "/" + maps.Count +
+            " lightmap textures already import as plain Default (sRGB, uncompressed, readable, mipmaps).");
         return bindersPresent;
     }
 
@@ -579,7 +739,7 @@ public static class BlockStrikeLightmapRecovery
         {
             List<MapInfo> maps = LoadMaps();
             ValidateScenes(maps, interactive);
-            string message = "Preflight passed: " + maps.Count + " scenes, " +
+            string message = "Preflight passed: " + maps.Count + " manifests, " + maps.Count + " scenes, " +
                 ExpectedLightmappedRendererCount + " renderer bindings (" + ExpectedStaticBatchedCount +
                 " statically batched with identity scale/offset, " + ExpectedSingleCount +
                 " single with their original m_LightmapTilingOffset), one LightmapFar-0.png per scene.";
@@ -637,18 +797,35 @@ public static class BlockStrikeLightmapRecovery
             int importersChanged = SetLightmapImporters(maps);
             int scenesChanged = 0;
             int renderersBound = 0;
+            MapCounts totals = new MapCounts();
             for (int i = 0; i < maps.Count; i++)
             {
                 MapInfo info = maps[i];
                 Progress(interactive, "Bind legacy lightmaps", info.manifest.sceneName, (float)i / maps.Count);
-                if (BindOne(info)) scenesChanged++;
+                MapCounts counts;
+                if (BindOne(info, out counts)) scenesChanged++;
+                totals.Add(counts);
                 renderersBound += info.lightmappedRecords.Count;
+                if (counts.HasProblems)
+                    Debug.LogError("[BS614 Lightmaps] Bind check " + info.manifest.sceneName + ": " + counts.Text());
             }
             if (scenesChanged == 0 && importersChanged == 0)
             {
+                Require(!totals.HasProblems, "Lightmap bind check failed: " + totals.Text());
+                string createdBackup = receipt.backupRoot;
                 RestorePreviousReceipt(receipt);
+                try
+                {
+                    if (Directory.Exists(createdBackup)) Directory.Delete(createdBackup, true);
+                }
+                catch (Exception cleanup)
+                {
+                    Debug.LogWarning("[BS614 Lightmaps] Could not remove the unused no-op backup " +
+                        createdBackup + ": " + cleanup.Message);
+                }
                 completed = true;
-                string unchanged = "Lightmaps already bound: all " + renderersBound +
+                string unchanged = "Lightmaps already bound: " + totals.Text() + "; " + maps.Count +
+                    " scenes, " + renderersBound +
                     " renderer bindings and texture import settings already match. No files were changed; " +
                     "the previous Revert receipt was preserved.";
                 Debug.Log("[BS614 Lightmaps] " + unchanged);
@@ -656,11 +833,13 @@ public static class BlockStrikeLightmapRecovery
                     EditorUtility.DisplayDialog("Lightmaps already bound", unchanged, "OK");
                 return unchanged;
             }
+            Require(!totals.HasProblems, "Lightmap bind check failed: " + totals.Text());
             receipt.status = "complete";
             WriteReceipt(receipt);
             completed = true;
-            string result = "Binding complete: " + renderersBound + " renderers in " + maps.Count +
-                " scenes; " + importersChanged + " texture importers changed to Default; " +
+            string result = "Binding complete: " + totals.Text() + "; " + renderersBound + " renderers in " +
+                maps.Count + " scenes; " + importersChanged +
+                " texture importers changed to plain Default; " +
                 scenesChanged + " scene files changed. Backup: " + receipt.backupRoot;
             Debug.Log("[BS614 Lightmaps] " + result);
             if (interactive)
@@ -748,74 +927,95 @@ public static class BlockStrikeLightmapRecovery
     {
         List<MapInfo> maps = LoadMaps();
         int scenesChecked = 0;
-        int renderersChecked = 0;
         int identityOffsets = 0;
         int rectOffsets = 0;
+        MapCounts totals = new MapCounts();
+        var problems = new List<string>();
         foreach (MapInfo info in maps)
         {
             string name = info.manifest.sceneName;
             ResolvedMap resolved = ResolveMap(info);
             LegacyLightmapBinder[] existing = FindBinders(resolved.scene);
-            Require(existing.Length == 1, name + ": expected exactly one LegacyLightmapBinder, found " +
-                existing.Length + ". Run Bind ALL legacy lightmaps first.");
+            if (existing.Length != 1)
+            {
+                problems.Add(name + ": expected exactly one LegacyLightmapBinder, found " + existing.Length);
+                totals.renderers += info.lightmappedRecords.Count;
+                totals.missing += info.lightmappedRecords.Count;
+                continue;
+            }
             LegacyLightmapBinder binder = existing[0];
-            Require(binder.gameObject.activeSelf, name + ": binder object is inactive.");
-            Require(binder.enabled, name + ": binder component is disabled.");
-            Require(binder.gameObject.name == BinderObjectName,
-                name + ": binder object is named '" + binder.gameObject.name + "', expected " + BinderObjectName + ".");
-            Require(binder.lightmapColor == resolved.texture,
-                name + ": binder lightmapColor is not " + info.texturePath + ".");
-            Require(binder.sourceManifest == info.manifestFile,
-                name + ": binder sourceManifest is '" + binder.sourceManifest + "', expected " +
-                info.manifestFile + ".");
+            if (!binder.gameObject.activeSelf) problems.Add(name + ": binder object is inactive.");
+            if (!binder.enabled) problems.Add(name + ": binder component is disabled.");
+            if (binder.gameObject.name != BinderObjectName)
+                problems.Add(name + ": binder object is named '" + binder.gameObject.name +
+                    "', expected " + BinderObjectName + ".");
+            if (binder.lightmapColor != resolved.texture)
+                problems.Add(name + ": binder lightmapColor is not " + info.texturePath + ".");
+            if (binder.sourceManifest != info.manifestFile)
+                problems.Add(name + ": binder sourceManifest is '" + binder.sourceManifest +
+                    "', expected " + info.manifestFile + ".");
             int count = info.lightmappedRecords.Count;
-            Require(binder.renderers != null && binder.renderers.Length == count,
-                name + ": binder records " + (binder.renderers == null ? 0 : binder.renderers.Length) +
-                " renderers, manifest lists " + count + ".");
-            Require(binder.lightmapScaleOffsets != null && binder.lightmapScaleOffsets.Length == count,
-                name + ": binder records " +
-                (binder.lightmapScaleOffsets == null ? 0 : binder.lightmapScaleOffsets.Length) +
-                " scale/offsets, manifest lists " + count + ".");
+            if (binder.renderers == null || binder.renderers.Length != count ||
+                binder.lightmapScaleOffsets == null || binder.lightmapScaleOffsets.Length != count)
+            {
+                problems.Add(name + ": binder lists " +
+                    (binder.renderers == null ? 0 : binder.renderers.Length) + " renderers / " +
+                    (binder.lightmapScaleOffsets == null ? 0 : binder.lightmapScaleOffsets.Length) +
+                    " scale/offsets, manifest lists " + count + ".");
+                totals.renderers += count;
+                totals.missing += count;
+                continue;
+            }
             for (int i = 0; i < count; i++)
             {
                 Record record = info.lightmappedRecords[i];
-                Require(binder.renderers[i] == resolved.renderers[i],
-                    name + ": binder renderer " + i + " is not manifest renderer " + record.rendererId + ".");
-                Require(LocalId(binder.renderers[i]) == record.rendererId,
-                    name + ": binder renderer " + i + " local ID mismatch.");
-                Vector4 expected = V4(record.lightmapScaleOffset);
-                Require(Close(binder.lightmapScaleOffsets[i], expected),
-                    name + "/" + record.objectName + ": binder scale/offset differs from the manifest.");
+                if (binder.renderers[i] != resolved.renderers[i])
+                    problems.Add(name + ": binder renderer " + i + " is not manifest renderer " +
+                        record.rendererId + ".");
+                else if (LocalId(binder.renderers[i]) != record.rendererId)
+                    problems.Add(name + ": binder renderer " + i + " local ID mismatch.");
+                if (!Close(binder.lightmapScaleOffsets[i], V4(record.lightmapScaleOffset)))
+                    problems.Add(name + "/" + record.objectName +
+                        ": binder scale/offset differs from the manifest.");
             }
 
             binder.Apply();
 
             LightmapData[] data = LightmapSettings.lightmaps;
-            Require(data != null && data.Length == 1 && data[0] != null &&
-                    data[0].lightmapColor == resolved.texture,
-                name + ": LightmapSettings.lightmaps does not hold " + info.texturePath + " after Apply().");
-            Require(LightmapSettings.lightmapsMode == LightmapsMode.NonDirectional,
-                name + ": LightmapSettings.lightmapsMode is not NonDirectional after Apply().");
+            if (data == null || data.Length != 1 || data[0] == null ||
+                data[0].lightmapColor != resolved.texture)
+                problems.Add(name + ": LightmapSettings.lightmaps does not hold " +
+                    info.texturePath + " after Apply().");
+            if (LightmapSettings.lightmapsMode != LightmapsMode.NonDirectional)
+                problems.Add(name + ": LightmapSettings.lightmapsMode is not NonDirectional after Apply().");
+
+            MapCounts counts = InspectMap(info, resolved);
+            totals.Add(counts);
+            if (counts.HasProblems)
+                Debug.LogError("[BS614 Lightmaps] Verify " + name + ": " + counts.Text());
             for (int i = 0; i < count; i++)
             {
-                Record record = info.lightmappedRecords[i];
                 Renderer renderer = resolved.renderers[i];
-                Require(renderer.lightmapIndex == 0,
-                    name + "/" + record.objectName + ": lightmapIndex is " + renderer.lightmapIndex + ", expected 0.");
-                Require(Close(renderer.lightmapScaleOffset, V4(record.lightmapScaleOffset)),
-                    name + "/" + record.objectName + ": applied lightmapScaleOffset differs from the manifest.");
                 if (IsIdentity(renderer.lightmapScaleOffset)) identityOffsets++;
                 else rectOffsets++;
-                renderersChecked++;
             }
-            TextureImporter importer = AssetImporter.GetAtPath(info.texturePath) as TextureImporter;
-            Require(importer != null && importer.textureType == TextureImporterType.Default,
-                name + ": lightmap importer is not Default (" + info.texturePath + ").");
             scenesChecked++;
         }
-        string summary = "Verify passed: " + scenesChecked + " scenes, " + renderersChecked +
-            " renderers applied (" + identityOffsets + " identity, " + rectOffsets +
-            " original rectangle); LightmapSettings holds one texture per scene; importers are Default.";
+        Require(totals.renderers == ExpectedLightmappedRendererCount,
+            "Verify failed: expected " + ExpectedLightmappedRendererCount +
+            " manifest renderers, found " + totals.renderers + ".");
+        bool ok = scenesChecked == maps.Count && !totals.HasProblems && problems.Count == 0;
+        if (!ok)
+        {
+            Debug.LogError("[BS614 Lightmaps] Verify failed: " + totals.Text() +
+                "; problems=" + problems.Count);
+            foreach (string problem in problems) Debug.LogError("[BS614 Lightmaps] Verify problem: " + problem);
+            Require(false, "Verify failed: " + totals.Text() + " | " +
+                (problems.Count == 0 ? "counter mismatch" : string.Join("; ", problems.ToArray())));
+        }
+        string summary = "Verify passed: " + scenesChecked + "/" + maps.Count + " scenes, " +
+            totals.Text() + " (" + identityOffsets + " identity, " + rectOffsets +
+            " original rectangle); LightmapSettings holds one texture per scene; importers are plain Default.";
         Debug.Log("[BS614 Lightmaps] " + summary);
         return summary;
     }

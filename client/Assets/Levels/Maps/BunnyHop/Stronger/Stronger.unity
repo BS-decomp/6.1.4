@@ -100937,3 +100937,247 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 27
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2082560632
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2082560634}
+  - component: {fileID: 2082560633}
+  m_Layer: 0
+  m_Name: BS614_LegacyLightmaps
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2082560633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2082560632}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd3bf1ebc21a4ea2b9876f86f52daa9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  lightmapColor: {fileID: 2800000, guid: 10faea708f35b3946b369abfff1e5da3, type: 3}
+  renderers:
+  - {fileID: 1863}
+  - {fileID: 1864}
+  - {fileID: 1865}
+  - {fileID: 1866}
+  - {fileID: 1867}
+  - {fileID: 1868}
+  - {fileID: 1869}
+  - {fileID: 1870}
+  - {fileID: 1871}
+  - {fileID: 1872}
+  - {fileID: 1873}
+  - {fileID: 1874}
+  - {fileID: 1875}
+  - {fileID: 1876}
+  - {fileID: 1877}
+  - {fileID: 1878}
+  - {fileID: 1879}
+  - {fileID: 1880}
+  - {fileID: 1882}
+  - {fileID: 1883}
+  - {fileID: 1884}
+  - {fileID: 1885}
+  - {fileID: 1886}
+  - {fileID: 1887}
+  - {fileID: 1888}
+  - {fileID: 1889}
+  - {fileID: 1890}
+  - {fileID: 1891}
+  - {fileID: 1892}
+  - {fileID: 1893}
+  - {fileID: 1894}
+  - {fileID: 1895}
+  - {fileID: 1896}
+  - {fileID: 1897}
+  - {fileID: 1898}
+  - {fileID: 1899}
+  - {fileID: 1900}
+  - {fileID: 1901}
+  - {fileID: 1902}
+  - {fileID: 1903}
+  - {fileID: 1904}
+  - {fileID: 1905}
+  - {fileID: 1906}
+  - {fileID: 1907}
+  - {fileID: 1908}
+  - {fileID: 1909}
+  - {fileID: 1910}
+  - {fileID: 1912}
+  - {fileID: 1913}
+  - {fileID: 1914}
+  - {fileID: 1915}
+  - {fileID: 1916}
+  - {fileID: 1917}
+  - {fileID: 1918}
+  - {fileID: 1919}
+  - {fileID: 1920}
+  - {fileID: 1921}
+  - {fileID: 1922}
+  - {fileID: 1923}
+  - {fileID: 1924}
+  - {fileID: 1925}
+  - {fileID: 1926}
+  - {fileID: 1928}
+  - {fileID: 1929}
+  - {fileID: 1931}
+  - {fileID: 1932}
+  - {fileID: 1933}
+  - {fileID: 1934}
+  - {fileID: 1935}
+  - {fileID: 1936}
+  - {fileID: 1937}
+  - {fileID: 1938}
+  - {fileID: 1939}
+  - {fileID: 1941}
+  - {fileID: 1942}
+  - {fileID: 1943}
+  - {fileID: 1944}
+  - {fileID: 1945}
+  - {fileID: 1946}
+  - {fileID: 1947}
+  - {fileID: 1948}
+  - {fileID: 1949}
+  - {fileID: 1950}
+  - {fileID: 1951}
+  - {fileID: 1952}
+  - {fileID: 1953}
+  - {fileID: 1954}
+  - {fileID: 1955}
+  - {fileID: 1956}
+  - {fileID: 1957}
+  - {fileID: 1958}
+  - {fileID: 1961}
+  - {fileID: 1962}
+  - {fileID: 1963}
+  - {fileID: 1965}
+  - {fileID: 1966}
+  - {fileID: 1967}
+  - {fileID: 1968}
+  lightmapScaleOffsets:
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.030273438, y: 0.030273438, z: 0.23181641, w: 0.8158008}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  sourceManifest: 09_Stronger.json
+--- !u!4 &2082560634
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2082560632}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 29
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

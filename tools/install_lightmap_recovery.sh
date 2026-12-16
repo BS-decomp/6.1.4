@@ -22,6 +22,7 @@ script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 tool_dir="$script_dir/unity-editor"
 binder_source="$tool_dir/LegacyLightmapBinder.cs"
 editor_source="$tool_dir/BlockStrikeLightmapRecovery.cs"
+import_fix_source="$tool_dir/BlockStrikeLightmapImportFix.cs"
 manifest_source="$tool_dir/LightmapBinding"
 
 if [ -e "$root/Temp/UnityLockfile" ]; then
@@ -32,7 +33,7 @@ if [ ! -d "$root/Assets/Levels" ] || [ ! -d "$root/Assets/Scripts/Assembly-CShar
     echo "Not the expected Block Strike Unity project: $root" >&2
     exit 1
 fi
-for source in "$binder_source" "$editor_source" "$binder_source.meta" "$editor_source.meta"; do
+for source in "$binder_source" "$editor_source" "$import_fix_source" "$binder_source.meta" "$editor_source.meta" "$import_fix_source.meta"; do
     if [ ! -f "$source" ]; then
         echo "Missing installer source: $source" >&2
         exit 1
@@ -91,6 +92,7 @@ install_pair() {
 
 install_pair "$binder_source" "$root/Assets/Scripts/Assembly-CSharp/LegacyLightmapBinder.cs"
 install_pair "$editor_source" "$root/Assets/Editor/BlockStrikeRecovery/BlockStrikeLightmapRecovery.cs"
+install_pair "$import_fix_source" "$root/Assets/Editor/BlockStrikeRecovery/BlockStrikeLightmapImportFix.cs"
 
 manifest_destination="$root/Assets/Editor/BlockStrikeRecovery/LightmapBinding"
 for manifest in "${manifests[@]}"; do

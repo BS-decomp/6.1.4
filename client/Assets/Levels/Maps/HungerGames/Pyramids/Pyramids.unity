@@ -110307,3 +110307,407 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 33
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2095464924
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2095464926}
+  - component: {fileID: 2095464925}
+  m_Layer: 0
+  m_Name: BS614_LegacyLightmaps
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2095464925
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2095464924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd3bf1ebc21a4ea2b9876f86f52daa9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  lightmapColor: {fileID: 2800000, guid: bd4559c0a26f9454b8ac2c937e9edb92, type: 3}
+  renderers:
+  - {fileID: 2017}
+  - {fileID: 2018}
+  - {fileID: 2019}
+  - {fileID: 2020}
+  - {fileID: 2021}
+  - {fileID: 2022}
+  - {fileID: 2024}
+  - {fileID: 2025}
+  - {fileID: 2026}
+  - {fileID: 2027}
+  - {fileID: 2028}
+  - {fileID: 2029}
+  - {fileID: 2030}
+  - {fileID: 2031}
+  - {fileID: 2032}
+  - {fileID: 2033}
+  - {fileID: 2034}
+  - {fileID: 2035}
+  - {fileID: 2037}
+  - {fileID: 2039}
+  - {fileID: 2040}
+  - {fileID: 2041}
+  - {fileID: 2042}
+  - {fileID: 2043}
+  - {fileID: 2044}
+  - {fileID: 2045}
+  - {fileID: 2046}
+  - {fileID: 2047}
+  - {fileID: 2048}
+  - {fileID: 2049}
+  - {fileID: 2050}
+  - {fileID: 2051}
+  - {fileID: 2052}
+  - {fileID: 2053}
+  - {fileID: 2054}
+  - {fileID: 2055}
+  - {fileID: 2056}
+  - {fileID: 2057}
+  - {fileID: 2058}
+  - {fileID: 2059}
+  - {fileID: 2060}
+  - {fileID: 2061}
+  - {fileID: 2062}
+  - {fileID: 2064}
+  - {fileID: 2065}
+  - {fileID: 2066}
+  - {fileID: 2068}
+  - {fileID: 2069}
+  - {fileID: 2070}
+  - {fileID: 2071}
+  - {fileID: 2072}
+  - {fileID: 2073}
+  - {fileID: 2074}
+  - {fileID: 2075}
+  - {fileID: 2076}
+  - {fileID: 2077}
+  - {fileID: 2078}
+  - {fileID: 2079}
+  - {fileID: 2080}
+  - {fileID: 2081}
+  - {fileID: 2083}
+  - {fileID: 2084}
+  - {fileID: 2085}
+  - {fileID: 2086}
+  - {fileID: 2087}
+  - {fileID: 2088}
+  - {fileID: 2089}
+  - {fileID: 2090}
+  - {fileID: 2091}
+  - {fileID: 2092}
+  - {fileID: 2093}
+  - {fileID: 2094}
+  - {fileID: 2095}
+  - {fileID: 2096}
+  - {fileID: 2099}
+  - {fileID: 2100}
+  - {fileID: 2101}
+  - {fileID: 2102}
+  - {fileID: 2103}
+  - {fileID: 2104}
+  - {fileID: 2105}
+  - {fileID: 2106}
+  - {fileID: 2110}
+  - {fileID: 2111}
+  - {fileID: 2112}
+  - {fileID: 2113}
+  - {fileID: 2114}
+  - {fileID: 2116}
+  - {fileID: 2117}
+  - {fileID: 2118}
+  - {fileID: 2119}
+  - {fileID: 2120}
+  - {fileID: 2122}
+  - {fileID: 2123}
+  - {fileID: 2124}
+  - {fileID: 2125}
+  - {fileID: 2126}
+  - {fileID: 2128}
+  - {fileID: 2129}
+  - {fileID: 2131}
+  - {fileID: 2132}
+  - {fileID: 2133}
+  - {fileID: 2134}
+  - {fileID: 2135}
+  - {fileID: 2136}
+  - {fileID: 2137}
+  - {fileID: 2138}
+  - {fileID: 2139}
+  - {fileID: 2140}
+  - {fileID: 2141}
+  - {fileID: 2142}
+  - {fileID: 2143}
+  - {fileID: 2144}
+  - {fileID: 2146}
+  - {fileID: 2147}
+  - {fileID: 2148}
+  - {fileID: 2149}
+  - {fileID: 2151}
+  - {fileID: 2152}
+  - {fileID: 2153}
+  - {fileID: 2154}
+  - {fileID: 2155}
+  - {fileID: 2156}
+  - {fileID: 2157}
+  - {fileID: 2158}
+  - {fileID: 2159}
+  - {fileID: 2160}
+  - {fileID: 2161}
+  - {fileID: 2162}
+  - {fileID: 2163}
+  - {fileID: 2164}
+  - {fileID: 2165}
+  - {fileID: 2166}
+  - {fileID: 2167}
+  - {fileID: 2168}
+  - {fileID: 2169}
+  - {fileID: 2170}
+  - {fileID: 2171}
+  - {fileID: 2172}
+  - {fileID: 2173}
+  - {fileID: 2174}
+  - {fileID: 2175}
+  - {fileID: 2176}
+  - {fileID: 2178}
+  - {fileID: 2179}
+  - {fileID: 2180}
+  - {fileID: 2181}
+  - {fileID: 2183}
+  - {fileID: 2184}
+  - {fileID: 2186}
+  - {fileID: 2188}
+  - {fileID: 2189}
+  - {fileID: 2190}
+  - {fileID: 2192}
+  - {fileID: 2194}
+  - {fileID: 2195}
+  - {fileID: 2196}
+  - {fileID: 2197}
+  - {fileID: 2198}
+  - {fileID: 2199}
+  - {fileID: 2200}
+  - {fileID: 2201}
+  - {fileID: 2202}
+  - {fileID: 2203}
+  - {fileID: 2204}
+  - {fileID: 2206}
+  - {fileID: 2208}
+  - {fileID: 2210}
+  - {fileID: 2211}
+  - {fileID: 2212}
+  - {fileID: 2213}
+  - {fileID: 2214}
+  - {fileID: 2215}
+  - {fileID: 2216}
+  - {fileID: 2217}
+  - {fileID: 2218}
+  - {fileID: 2219}
+  - {fileID: 2220}
+  lightmapScaleOffsets:
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  sourceManifest: 24_Pyramids.json
+--- !u!4 &2095464926
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2095464924}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 36
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

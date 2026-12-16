@@ -111281,6 +111281,160 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 33
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1393302773
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1393302775}
+  - component: {fileID: 1393302774}
+  m_Layer: 0
+  m_Name: BS614_LegacyLightmaps
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1393302774
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1393302773}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd3bf1ebc21a4ea2b9876f86f52daa9f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  lightmapColor: {fileID: 2800000, guid: 872e5d7091a979b47ae9a12af3f45f06, type: 3}
+  renderers:
+  - {fileID: 1683}
+  - {fileID: 1684}
+  - {fileID: 1685}
+  - {fileID: 1686}
+  - {fileID: 1687}
+  - {fileID: 1688}
+  - {fileID: 1689}
+  - {fileID: 1690}
+  - {fileID: 1691}
+  - {fileID: 1692}
+  - {fileID: 1693}
+  - {fileID: 1694}
+  - {fileID: 1697}
+  - {fileID: 1698}
+  - {fileID: 1701}
+  - {fileID: 1702}
+  - {fileID: 1703}
+  - {fileID: 1704}
+  - {fileID: 1706}
+  - {fileID: 1707}
+  - {fileID: 1708}
+  - {fileID: 1709}
+  - {fileID: 1711}
+  - {fileID: 1712}
+  - {fileID: 1713}
+  - {fileID: 1715}
+  - {fileID: 1716}
+  - {fileID: 1717}
+  - {fileID: 1718}
+  - {fileID: 1719}
+  - {fileID: 1722}
+  - {fileID: 1723}
+  - {fileID: 1724}
+  - {fileID: 1727}
+  - {fileID: 1728}
+  - {fileID: 1729}
+  - {fileID: 1730}
+  - {fileID: 1731}
+  - {fileID: 1732}
+  - {fileID: 1733}
+  - {fileID: 1734}
+  - {fileID: 1735}
+  - {fileID: 1736}
+  - {fileID: 1737}
+  - {fileID: 1738}
+  - {fileID: 1740}
+  - {fileID: 1742}
+  - {fileID: 1743}
+  - {fileID: 1744}
+  - {fileID: 1745}
+  - {fileID: 1746}
+  - {fileID: 1747}
+  - {fileID: 1748}
+  lightmapScaleOffsets:
+  - {x: 0.09863281, y: 0.09863281, z: 0.8945117, w: -0.0019726565}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.38459328}
+  - {x: 0.083984375, y: 0.083984375, z: 0.79519534, w: 0.5178516}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.05859375, y: 0.05859375, z: 0.28398436, w: 0.8474609}
+  - {x: 0.11230469, y: 0.11230469, z: 0.5192383, w: 0.51728517}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.38068703}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.028320312, y: 0.028320312, z: 0.08439453, w: 0.95353514}
+  - {x: 0.11230469, y: 0.11230469, z: 0.3473633, w: 0.7956055}
+  - {x: 0.08691406, y: 0.08691406, z: -0.0017382813, w: 0.95236325}
+  - {x: 0.05859375, y: 0.05859375, z: 0.28398436, w: 0.7888672}
+  - {x: 0.083984375, y: 0.083984375, z: 0.7121875, w: 0.5178516}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.37678078}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.37287453}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.083984375, y: 0.083984375, z: 0.6291797, w: 0.5178516}
+  - {x: 0.08496094, y: 0.08496094, z: 0.89478517, w: 0.17798828}
+  - {x: 0.12597656, y: 0.12597656, z: 0.34708986, w: 0.6888867}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.083984375, y: 0.083984375, z: 0.4309375, w: 0.9035938}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.36896828}
+  - {x: 0.080078125, y: 0.080078125, z: 0.5198828, w: 0.62535155}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.05859375, y: 0.05859375, z: 0.28398436, w: 0.7302734}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.36506203}
+  - {x: 0.083984375, y: 0.083984375, z: 0.3479297, w: 0.9035938}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.36115578}
+  - {x: 0.080078125, y: 0.080078125, z: 0.87828124, w: 0.5179297}
+  - {x: 0.0146484375, y: 0.0146484375, z: 0.084667966, w: 0.9821289}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.35724953}
+  - {x: 0.08496094, y: 0.08496094, z: 0.89478517, w: 0.09498047}
+  - {x: 0.103515625, y: 0.103515625, z: 0.78015625, w: 0.22644532}
+  - {x: 0.05859375, y: 0.05859375, z: 0.28398436, w: 0.6716797}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.35334328}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 1, y: 1, z: 0, w: 0}
+  - {x: 0.0029296875, y: 0.0029296875, z: 0.34455422, w: 0.34943703}
+  - {x: 1, y: 1, z: 0, w: 0}
+  sourceManifest: 21_Stander.json
+--- !u!4 &1393302775
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1393302773}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 37
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1534566445
 GameObject:
   m_ObjectHideFlags: 0

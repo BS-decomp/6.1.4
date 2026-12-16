@@ -24,6 +24,7 @@ from pathlib import Path
 
 BLOCK = re.compile(r"(?m)^--- !u!(\d+) &(\d+)\s*$")
 GUID_META = re.compile(r"(?m)^guid: ([0-9a-f]{32})\s*$")
+BINDER_GUID = "bd3bf1ebc21a4ea2b9876f86f52daa9f"
 
 class AuditError(Exception):
     pass
@@ -99,12 +100,228 @@ def png_header(path):
 def texture_importer(meta_path):
     text = meta_path.read_text(errors="replace")
     settings = {}
-    for name in ("textureType", "sRGBTexture", "enableMipMap", "wrapU", "wrapV",
+    for name in ("textureType", "sRGBTexture", "enableMipMap", "isReadable", "wrapU", "wrapV",
                  "textureFormat", "maxTextureSize", "alphaUsage",
                  "applyGammaDecoding"):
         match = re.search(r"(?m)^[ \t]*" + name + r":[ \t]*(\S+)[ \t]*$", text)
         settings[name] = match.group(1) if match else None
+    settings["platformSettings"] = parse_platform_settings(text)
     return settings
+
+
+def parse_platform_settings(text):
+    lines = text.replace("\r\n", "\n").split("\n")
+    start = None
+    for i, line in enumerate(lines):
+        if line.strip() == "platformSettings:":
+            start = i + 1
+            break
+    if start is None:
+        return []
+    entries = []
+    current = None
+    for line in lines[start:]:
+        if not line.strip():
+            continue
+        if line.startswith("  ") and not line.startswith("  - ") and not line.startswith("    "):
+            break
+        if line.startswith("  - "):
+            if current is not None:
+                entries.append(current)
+            current = {}
+        if current is None:
+            continue
+        match = re.match(r"^[ \t-]+([A-Za-z0-9_]+):[ \t]*(.*?)[ \t]*$", line)
+        if match:
+            current[match.group(1)] = match.group(2)
+    if current is not None:
+        entries.append(current)
+    return entries
+
+
+def meta_problems(settings):
+    issues = []
+    expected = (("textureType", "0"), ("sRGBTexture", "1"), ("isReadable", "1"),
+                ("enableMipMap", "1"))
+    for name, want in expected:
+        got = settings.get(name)
+        if got != want:
+            issues.append(name + "=" + str(got) + " (expected " + want + ")")
+    entries = settings.get("platformSettings") or []
+    if len(entries) != 1:
+        issues.append("platformSettings entries=%d (expected 1 DefaultTexturePlatform)" % len(entries))
+    overridden = [entry for entry in entries if entry.get("overridden") != "0"]
+    if overridden:
+        issues.append("platformSettings overridden entries=%d (expected 0)" % len(overridden))
+    defaults = [entry for entry in entries if entry.get("buildTarget") == "DefaultTexturePlatform"]
+    if len(defaults) != 1:
+        issues.append("DefaultTexturePlatform entries=%d (expected 1)" % len(defaults))
+    elif defaults[0].get("textureCompression") != "0":
+        issues.append("DefaultTexturePlatform textureCompression=" +
+                      str(defaults[0].get("textureCompression")) + " (expected 0 Uncompressed)")
+    return issues
+
+
+def load_manifests(folder):
+    folder = Path(folder)
+    if not folder.is_dir():
+        raise AuditError("lightmap manifest folder not found: " + str(folder))
+    manifests = {}
+    for path in sorted(folder.glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        manifests[data["scenePath"]] = (path.name, data)
+    return manifests
+
+
+def binder_section(body, name):
+    match = re.search(r"(?m)^  " + re.escape(name) + r":[ \t]*$", body)
+    if not match:
+        return []
+    items = []
+    for line in body[match.end():].splitlines():
+        if not line.strip():
+            continue
+        if line.startswith("  ") and not line.startswith("  - "):
+            break
+        if line.startswith("  - "):
+            items.append(line[4:].strip())
+    return items
+
+
+def parse_binders(parts):
+    objects = parts.get(1, {})
+    binders = []
+    for block_id, body in parts.get(114, {}).items():
+        script = re.search(r"(?m)^[ \t]*m_Script: \{fileID: -?\d+, guid: ([0-9a-f]{32}), type: \d+\}", body)
+        if not script or script.group(1) != BINDER_GUID:
+            continue
+        go_id = ref(body, "m_GameObject")[0]
+        go_name = opt_field(objects.get(go_id, ""), "m_Name", "")
+        color = ref(body, "lightmapColor")
+        renderers = []
+        for item in binder_section(body, "renderers"):
+            match = re.match(r"\{fileID: (-?\d+)\}", item)
+            if match:
+                renderers.append(int(match.group(1)))
+        offsets = []
+        for item in binder_section(body, "lightmapScaleOffsets"):
+            match = re.match(r"\{x: ([^,]+), y: ([^,]+), z: ([^,]+), w: ([^}]+)\}", item)
+            if match:
+                try:
+                    offsets.append([float(value) for value in match.groups()])
+                except ValueError:
+                    offsets.append([])
+        binders.append({
+            "id": block_id,
+            "gameObjectId": go_id,
+            "gameObjectName": go_name,
+            "enabled": opt_field(body, "m_Enabled", "0") == "1",
+            "lightmapColorFileId": color[0],
+            "lightmapColorGuid": color[1],
+            "renderers": renderers,
+            "lightmapScaleOffsets": offsets,
+            "sourceManifest": opt_field(body, "sourceManifest", ""),
+        })
+    return binders
+
+
+def scene_rows_bound(client, scene_path, parts, manifest, index):
+    objects = parts.get(1, {})
+    filters = parts.get(33, {})
+    renderer_blocks = parts.get(23, {})
+    settings = next(iter(parts.get(157, {}).values()), "")
+    records = manifest["renderers"] if manifest else []
+    rec_by_renderer = {record["rendererId"]: record for record in records}
+
+    by_game_object = defaultdict(dict)
+    for filter_id, body in filters.items():
+        go = ref(body, "m_GameObject")[0]
+        by_game_object[go][33] = (filter_id, body)
+    for renderer_id, body in renderer_blocks.items():
+        go = ref(body, "m_GameObject")[0]
+        by_game_object[go][23] = (renderer_id, body)
+
+    rows = []
+    seen_renderers = set()
+    for go, components in by_game_object.items():
+        if 23 not in components:
+            continue
+        renderer_id, body = components[23]
+        name = opt_field(objects.get(go, ""), "m_Name", "")
+        subset_hex = opt_field(body, "m_SubsetIndices")
+        subsets = [value for (value,) in struct.iter_unpack("<I", bytes.fromhex(subset_hex))] if subset_hex else []
+        materials = re.findall(r"(?m)^[ \t]*- \{fileID: 2100000(?:, guid: ([0-9a-f]{32}), type: \d+)?\}", body)
+        filter_id = None
+        mesh_guid = None
+        if 33 in components:
+            filter_id, filter_body = components[33]
+            mesh_guid = ref(filter_body, "m_Mesh")[1]
+        mesh_path = index.get(mesh_guid) if mesh_guid else None
+        record = rec_by_renderer.get(renderer_id)
+        if record is not None:
+            seen_renderers.add(renderer_id)
+            index_value = 0
+            scale_offset = record["lightmapScaleOffset"]
+            uv2 = "atlas" if record["staticBatched"] else "rectangle"
+        else:
+            index_value = 255
+            scale_offset = None
+            uv2 = "none"
+        rows.append({
+            "rendererId": renderer_id,
+            "filterId": filter_id,
+            "gameObjectId": go,
+            "objectName": name,
+            "lightmapIndex": index_value,
+            "lightmapScaleOffset": scale_offset,
+            "subsets": subsets,
+            "meshGuid": mesh_guid,
+            "meshPath": mesh_path,
+            "vertexCount": 0,
+            "uv2": uv2,
+            "materials": materials,
+        })
+
+    scene_problems = []
+    for record in records:
+        renderer_id = record["rendererId"]
+        filter_id = record["filterId"]
+        if renderer_id not in seen_renderers:
+            scene_problems.append("manifest renderer %d (%s) is missing from the bound scene" %
+                                  (renderer_id, record["objectName"]))
+            rows.append({
+                "rendererId": renderer_id,
+                "filterId": filter_id,
+                "gameObjectId": None,
+                "objectName": record["objectName"],
+                "lightmapIndex": 0,
+                "lightmapScaleOffset": record["lightmapScaleOffset"],
+                "subsets": [],
+                "meshGuid": None,
+                "meshPath": None,
+                "vertexCount": 0,
+                "uv2": "missing",
+                "materials": [],
+            })
+        filter_body = filters.get(filter_id)
+        if filter_body is None:
+            scene_problems.append("manifest MeshFilter %d (%s) is missing from the bound scene" %
+                                  (filter_id, record["objectName"]))
+            continue
+        if 33 in by_game_object.get(ref(filter_body, "m_GameObject")[0], {}):
+            actual_filter_id = by_game_object[ref(filter_body, "m_GameObject")[0]][33][0]
+            if actual_filter_id != filter_id:
+                scene_problems.append("MeshFilter %d is not the component of the expected renderer" % filter_id)
+        mesh_guid = ref(filter_body, "m_Mesh")[1]
+        mesh_path = index.get(mesh_guid) if mesh_guid else None
+        recovered = bool(mesh_path and mesh_path.startswith("Assets/RecoveredGeometry/"))
+        if recovered != bool(record["staticBatched"]):
+            scene_problems.append(
+                "renderer %d (%s): mesh %s is %s but manifest staticBatched=%s" % (
+                    renderer_id, record["objectName"], mesh_path or (mesh_guid or "inline/missing"),
+                    "Assets/RecoveredGeometry" if recovered else "not Assets/RecoveredGeometry",
+                    str(bool(record["staticBatched"])).lower()))
+    return rows, settings, scene_problems
 
 
 def mesh_uv2(client, asset_path, subsets, scale_offset):
@@ -263,6 +480,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--client", default="client")
     parser.add_argument("--json")
+    parser.add_argument("--manifests",
+                        default=str(Path(__file__).resolve().parent / "unity-editor" / "LightmapBinding"))
     args = parser.parse_args()
 
     client = Path(args.client).resolve()
@@ -270,6 +489,7 @@ def main():
         raise SystemExit("not a Block Strike client folder: " + str(client))
 
     index, duplicates = guid_index(client)
+    manifests = load_manifests(args.manifests)
 
     material_shader = {}
     for path, asset in list(index.items()):
@@ -288,11 +508,65 @@ def main():
     shaders_used = Counter()
     lightmapped_renderers = 0
     lightmapped_scenes = 0
+    bound_scene_paths = set()
 
     for scene in scenes:
         rel = scene.relative_to(client).as_posix()
         name = scene.stem
-        rows, lightmaps, settings = scene_rows(client, scene, index)
+        text = scene.read_text(errors="replace")
+        parts = blocks(text)
+        binders = parse_binders(parts)
+        bound = bool(binders)
+        manifest_entry = manifests.get(rel)
+        manifest = None
+        if bound:
+            bound_scene_paths.add(rel)
+            binder = binders[0]
+            if len(binders) != 1:
+                problems.append(rel + ": found %d LegacyLightmapBinder components (expected 1)" % len(binders))
+            if not binder["enabled"]:
+                problems.append(rel + ": LegacyLightmapBinder component is disabled")
+            if binder["gameObjectName"] != "BS614_LegacyLightmaps":
+                problems.append(rel + ": binder object is named '" + binder["gameObjectName"] +
+                                "', expected BS614_LegacyLightmaps")
+            if manifest_entry is None:
+                problems.append(rel + ": LegacyLightmapBinder present but no lightmap manifest for this scene")
+            else:
+                manifest_file, manifest = manifest_entry
+                if manifest.get("scenePath") != rel:
+                    problems.append(rel + ": manifest scenePath is " + str(manifest.get("scenePath")))
+                if binder["sourceManifest"] != manifest_file:
+                    problems.append(rel + ": binder sourceManifest is '" + binder["sourceManifest"] +
+                                    "', expected " + manifest_file)
+                if binder["lightmapColorGuid"] != manifest.get("lightmapGuid"):
+                    problems.append(rel + ": binder lightmapColor guid " + str(binder["lightmapColorGuid"]) +
+                                    " != manifest lightmapGuid " + str(manifest.get("lightmapGuid")))
+                records = manifest.get("renderers", [])
+                expected_ids = [record["rendererId"] for record in records]
+                if binder["renderers"] != expected_ids:
+                    problems.append(rel + ": binder renderers do not match manifest renderer IDs in order "
+                                    "(binder=%d manifest=%d)" % (len(binder["renderers"]), len(expected_ids)))
+                expected_offsets = [record["lightmapScaleOffset"] for record in records]
+                if len(binder["lightmapScaleOffsets"]) != len(expected_offsets):
+                    problems.append(rel + ": binder has %d scale/offsets, manifest has %d" % (
+                        len(binder["lightmapScaleOffsets"]), len(expected_offsets)))
+                else:
+                    bad_offsets = 0
+                    for got, expected_offset in zip(binder["lightmapScaleOffsets"], expected_offsets):
+                        if len(got) != 4 or any(abs(a - b) > 1e-5 for a, b in zip(got, expected_offset)):
+                            bad_offsets += 1
+                    if bad_offsets:
+                        problems.append(rel + ": %d binder scale/offset values differ from manifest" % bad_offsets)
+            expected = scene.parent / name / "LightmapFar-0.png"
+            expected_rel = expected.relative_to(client).as_posix()
+            if manifest is not None and manifest.get("lightmapPath") != expected_rel:
+                problems.append(rel + ": manifest lightmapPath is " + str(manifest.get("lightmapPath")) +
+                                ", path convention says " + expected_rel)
+            rows, settings, bound_problems = scene_rows_bound(client, scene, parts, manifest, index)
+            problems.extend(rel + ": " + problem for problem in bound_problems)
+            lightmaps = [{"fileID": binder["lightmapColorFileId"], "guid": binder["lightmapColorGuid"]}]
+        else:
+            rows, lightmaps, settings = scene_rows(client, scene, index)
 
         expected = scene.parent / name / "LightmapFar-0.png"
         expected_rel = expected.relative_to(client).as_posix()
@@ -305,8 +579,8 @@ def main():
         importer_found = None
         if settings_paths and settings_paths[0]:
             png = settings_paths[0]
-        if png is None:
-            png = expected_rel if expected.is_file() else None
+        if png is None and expected.is_file():
+            png = expected_rel
         if png and (client / png).is_file():
             png_info = png_header(client / png)
             meta = Path(str(client / png) + ".meta")
@@ -337,9 +611,11 @@ def main():
             problems.append(rel + ": lightmap is " + png + ", path convention says " + expected_rel)
         if baked and png and not (client / png).is_file():
             problems.append(rel + ": referenced lightmap file missing: " + png)
-        if baked and importer and importer.get("textureType") not in ("0",):
-            problems.append(rel + ": lightmap importer textureType=" + str(importer.get("textureType")) +
-                            " (expected 0 Default), file " + str(png))
+        if baked and png and not importer_found:
+            problems.append(rel + ": lightmap .meta is missing: " + png + ".meta")
+        if baked and importer:
+            for issue in meta_problems(importer):
+                problems.append(rel + ": lightmap importer " + issue + ", file " + png)
         if not baked and png:
             problems.append(rel + ": no baked renderers but a lightmap file exists: " + png)
         if len(lightmaps) > 1:
@@ -348,16 +624,18 @@ def main():
             problems.append(rel + ": baked renderers but empty LightmapSettings.m_Lightmaps")
         if len(set(settings_guids)) != len(settings_guids):
             problems.append(rel + ": LightmapSettings lists the same texture twice")
-        for row in rows:
-            if row["lightmapIndex"] is not None and row["lightmapIndex"] < 254 and row["uv2"] != "atlas":
-                problems.append(rel + ": renderer %d (%s) has index %d but UV2 mode %s" % (
-                    row["rendererId"], row["objectName"], row["lightmapIndex"], row["uv2"]))
+        if not bound:
+            for row in rows:
+                if row["lightmapIndex"] is not None and row["lightmapIndex"] < 254 and row["uv2"] != "atlas":
+                    problems.append(rel + ": renderer %d (%s) has index %d but UV2 mode %s" % (
+                        row["rendererId"], row["objectName"], row["lightmapIndex"], row["uv2"]))
 
         nonzero_st = [row for row in baked if row["lightmapScaleOffset"] and
                       any(abs(a - b) > 1e-6 for a, b in zip(row["lightmapScaleOffset"], (1, 1, 0, 0)))]
         report.append({
             "scenePath": rel,
             "sceneName": name,
+            "bound": bound,
             "staticBatched": any(row["subsets"] for row in rows),
             "renderers": len(rows),
             "baked": len(baked),
@@ -373,12 +651,18 @@ def main():
             "png": png_info,
             "importer": importer,
             "importerMeta": importer_found,
-            "lightmapsMode": opt_field(settings, "m_LightmapsMode"),
+            "lightmapsMode": (str(manifest.get("lightmapsMode")) if bound and manifest is not None
+                              else opt_field(settings, "m_LightmapsMode")),
             "bakedColorSpace": opt_field(settings, "m_BakedColorSpace"),
             "textureSize": (opt_field(settings, "m_TextureWidth") + "x" + opt_field(settings, "m_TextureHeight")),
         })
 
+    for path in sorted(set(manifests) - bound_scene_paths):
+        problems.append(path + ": manifest exists but scene has no LegacyLightmapBinder")
+
     print("scenes: %d" % len(report))
+    print("legacy lightmap manifests: %d" % len(manifests))
+    print("scenes with LegacyLightmapBinder: %d" % len(bound_scene_paths))
     print("scenes with baked renderers: %d" % lightmapped_scenes)
     print("MeshRenderer blocks: %d" % sum(report_i["renderers"] for report_i in report))
     print("baked renderers (m_LightmapIndex < 254): %d" % lightmapped_renderers)
@@ -419,6 +703,8 @@ def main():
             "indexTotals": {str(key): value for key, value in index_totals.items()},
             "lightmappedScenes": lightmapped_scenes,
             "lightmappedRenderers": lightmapped_renderers,
+            "boundScenes": len(bound_scene_paths),
+            "manifests": len(manifests),
             "problems": problems,
             "duplicateGuids": duplicates,
         }, indent=1), encoding="utf-8")
