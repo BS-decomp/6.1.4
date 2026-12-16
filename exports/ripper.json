@@ -1,0 +1,107 @@
+{
+  "generated_utc": "2026-12-16T12:20:00Z",
+  "tool": {
+    "name": "AssetRipper",
+    "release": "2.0.0",
+    "asset": "AssetRipper_linux_x64.tar.xz",
+    "bytes": 30834604,
+    "sha256": "6f5d4352d36795b944243eb3ec790ec37dbca6d6756e52605bc8616e042d384e",
+    "version_string": "AssetRipper.GUI.Web 2.0.0+1ac666f47d8e9dedf96afb0b914c70d7656151ea",
+    "binary": "tools-binaries/AssetRipper/AssetRipper.GUI.Free",
+    "self_contained": true,
+    "interface": "headless web GUI only (no --input/--output); driven over HTTP: POST /LoadFolder, POST /Export/UnityProject, port 18999",
+    "release_digest_verified": true,
+    "fetch_script": "tools/get_assetripper.sh"
+  },
+  "input": {
+    "path": "recovered/6.1.4/apk/assets/bin/Data",
+    "files_in_data_dir": 694,
+    "level_files": 101,
+    "level_scene_bases": 73,
+    "split_level_parts": 50,
+    "sharedassets_files": 285,
+    "hash_named_bundles": 301,
+    "resS_streams": 0,
+    "managed_assemblies": 15,
+    "unity_version": "4.7.2f1",
+    "notes": [
+      "101 level* files are 73 distinct scenes: large levels are split into .splitN parts (50 such parts).",
+      "The 74th scene is the boot scene serialized inside mainData and referenced first by EditorBuildSettings.",
+      "No .lua files and no data.unity3d are shipped; the Lua sources reachable from Assets/Resources are TextAssets inside the bundles."
+    ]
+  },
+  "export": {
+    "path": "recovered/6.1.4/ripper-export/ExportedProject",
+    "bytes": 317189176,
+    "human": "329M on disk",
+    "files": 8514,
+    "started_utc": "2026-12-16T12:10:56Z",
+    "finished_utc": "2026-12-16T12:11:11Z",
+    "duration_seconds": 15,
+    "settings": {
+      "BundledAssetsExportMode": "Direct Export",
+      "ScriptContentLevel": "Level 2",
+      "ScriptExportMode": "Hybrid",
+      "ShaderExportMode": "Dummy Shader",
+      "SpriteExportMode": "Yaml",
+      "ImageExportFormat": "Png",
+      "AudioExportFormat": "Default",
+      "LightmapTextureExportFormat": "Yaml",
+      "TextExportMode": "Parse"
+    },
+    "setting_notes": [
+      "ScriptContentLevel 1 was tested as well: it yields dummy placeholder classes (no decompiled source), so Level 2 is required.",
+      "ScriptContentLevel 2 exposes a defect of the game's obfuscation: interfaces declare the same member twice (an obfuscated-named property plus get_/set_ methods with readable names), while the implementing classes use readable property names. The export therefore does not compile as-is; see docs/script-reconstruction.md."
+    ]
+  },
+  "counts": [
+    {
+      "metric": "scenes",
+      "actual": 74,
+      "reason": "73 level* scene bases from assets/bin/Data plus the boot scene stored in mainData; EditorBuildSettings lists exactly 74."
+    },
+    {
+      "metric": "meshes",
+      "actual": 2644,
+      "unit": ".asset files under Assets/Mesh"
+    },
+    {
+      "metric": "textures",
+      "actual": 338,
+      "unit": ".png files"
+    },
+    {
+      "metric": "materials",
+      "actual": 348,
+      "unit": "files under Assets/Material"
+    },
+    {
+      "metric": "shaders",
+      "actual": 46,
+      "unit": "files under Assets/Shader",
+      "reason": "Exported with ShaderExportMode=Dummy Shader: the APK carries shaders compiled only, so their source text cannot be recovered by the exporter and the files are placeholders. Real source has to come from bytecode decompilation or substitution."
+    },
+    {
+      "metric": "audio",
+      "actual": 44,
+      "unit": "files under Assets/AudioClip"
+    },
+    {
+      "metric": "prefabs",
+      "actual": 157,
+      "unit": ".prefab files"
+    },
+    {
+      "metric": "scripts",
+      "actual": 933,
+      "unit": ".cs files under Assets/Scripts/Assembly-CSharp"
+    },
+    {
+      "metric": "lua_textassets",
+      "actual": 11,
+      "bytes": 19904,
+      "unit": "Assets/Resources/**/*.lua.lua",
+      "reason": "xLua utility scripts (xlua/util.lua, perf/profiler.lua, perf/memory.lua, message_box.lua, coroutine tests, signatured1..3.lua). Game logic itself is C#."
+    }
+  ]
+}
