@@ -39,7 +39,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f85b62039b6becf225c989e025d94425, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  material: {fileID: 0}
+  material: {fileID: 2100000, guid: 034a5213a54c4dc4f87cf1c0a26185a0, type: 2}
   mSprites:
   - name: 0#Flask#1
     x: 0
