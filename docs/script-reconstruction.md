@@ -104,18 +104,26 @@ $ ls -l client/Library/ScriptAssemblies/Assembly-CSharp.dll
 `CS0252`/`CS0251` reference-vs-value comparisons — all decompiler artefacts of the
 original obfuscated control flow). They do not block compilation or scene loading.
 
-## What is still not proven, and the known runtime hazard
+## The `+= 0` loops
 
-**Infinite loops.** 286 loops in 115 files look like
+285 loops read `for (int i = 0; i < n; i += 0)`. They were audited against the IL of the
+original `Assembly-CSharp.dll` before touching anything, and the audit changed the
+conclusion: see [`loop-audit.md`](loop-audit.md).
 
-```csharp
-for (int i = 0; i < list.Count; i += 0)
-```
+* **154** of the **159** loops that could be matched contain the same `ldc.i4.0 ; add` in
+  the shipped binary. They are obfuscator filler that exists in the original game, and
+  they are left untouched — changing them would diverge from the original.
+* **5** loops really did lose their increment in the export. They were restored to `i++`,
+  with the matching IL loop recorded in the audit.
+* **126** loops could not be mapped to a specific IL loop automatically (ambiguous
+  candidates, no distinguishing signals, or method mapping failures). They were not
+  modified; guessing would silently change game logic.
 
-The increment is gone. The shipped binary obviously terminates these loops, so the
-increment was lost in the export. Until `i += 0` is replaced by a real increment, any code
-path that reaches such a loop will hang the game. **This is a real defect, not cosmetic**,
-and it is the next item to fix.
+## What is still not proven
+
+**Not runtime-verified.** Compilation is not gameplay: no scene has been played, no player
+build was made, and scene loading, prefab references and script GUIDs have not been
+audited.
 
 **Not runtime-verified.** Compilation is not gameplay. No scene has been played, no player
 build was made from this repository, and no parity claim is made. Scene loading, prefab

@@ -51,10 +51,10 @@ compile also needs an X display on this machine.
 
 ## What is known to be incomplete
 
-* **Infinite loops (real defect).** 286 loops in 115 script files lost their increment
-  during export and read `for (int i = 0; i < n; i += 0)`. Any code path reaching one of
-  them hangs. This is the next repair item; see
-  [`script-reconstruction.md`](script-reconstruction.md).
+* **`+= 0` loops.** 285 loops read `for (int i = 0; i < n; i += 0)`. They were audited
+  against the IL of the original assembly: 154 are identical in the shipped binary
+  (obfuscator filler), 5 were real export losses and are restored, 126 are not decidable
+  automatically and were left alone. See [`loop-audit.md`](loop-audit.md).
 * **Shaders.** 47 shader files were exported, but the APK carries most of them compiled
   only, so their source text cannot be recovered by the exporter. Recovery is deferred.
 * **Runtime.** No scene has been played and no player build has been made from this

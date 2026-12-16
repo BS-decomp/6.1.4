@@ -137,7 +137,7 @@ public class AccountWeaponStickers
 		AccountWeaponStickers accountWeaponStickers = new AccountWeaponStickers();
 		List<AccountWeaponStickerData> list = new List<AccountWeaponStickerData>();
 		int num = 1;
-		for (int i = 0; i < JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ.Length / 5; i += 0)
+		for (int i = 0; i < JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ.Length / 5; i++)
 		{
 			AccountWeaponStickerData accountWeaponStickerData = new AccountWeaponStickerData();
 			accountWeaponStickerData.Index = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ[num]);

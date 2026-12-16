@@ -8,7 +8,7 @@ public class JJIJIJIJJIIIIIIIIJJJJIJJJIJIJIJJJJJIJJJIIJIIIII
 	private static void JJJIJJJJIJJJIJIJIIIIJIIIIJJIJIIJJIIIJJJJJJJJJIJ(JsonObject JIIIIJJJJIIJJIIIJJJJIIJIJIJIIIJJIIJJIIIIIJIJIJJ, AccountData IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI)
 	{
 		string empty = string.Empty;
-		for (int i = 0; i < GameSettings.instance.Weapons.Count; i += 0)
+		for (int i = 0; i < GameSettings.instance.Weapons.Count; i++)
 		{
 			AccountWeapon accountWeapon = new AccountWeapon();
 			empty = (i + 1).ToString(JIJIIIJJIJJIIIIIIJJJIJIJJIJIJIIJJJIJIJJJJIJIIII.JJJJJIJJJIIJIIIJIJIIIJIIIIJIIIJJJJJIIJIJIJIIIJJ("c# exception:"));

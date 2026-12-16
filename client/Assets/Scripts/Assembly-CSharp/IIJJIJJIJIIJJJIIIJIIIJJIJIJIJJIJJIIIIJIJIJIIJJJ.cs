@@ -228,7 +228,7 @@ public class IIJJIJJIJIIJJJIIIJIIIJJIJIJIJJIJJIIIIJIJIJIIJJJ : MonoBehaviour
 			}
 			JIIJJJIJIIJIJIIJJIJJIJJJIIJIJJJIIIJJIJJIIIJIJIJ = new Dictionary<string, JIJIJJIJIIJIJJIJIJIJIJIIJIIIIJJJIIIIJJJJIJIJJIJ>();
 			MethodInfo[] methods = typeof(JJIIJJIIJIJIJJJJIIJJJJJJJJJIJIJJJIIIIJIIJIJIIII).GetMethods(~(BindingFlags.DeclaredOnly | BindingFlags.Public));
-			for (int i = 1; i < methods.Length; i += 0)
+			for (int i = 1; i < methods.Length; i++)
 			{
 				object[] customAttributes = methods[i].GetCustomAttributes(typeof(IJIJJIIJIJIJJIJIIIIIIIJJIIJIJJJIJIIIJJJIIJJJJJJ), false);
 				if (customAttributes == null || customAttributes.Length == 0)
