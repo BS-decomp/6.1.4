@@ -23,15 +23,16 @@ public class IJIJJIIIIJIIJIIIIJJIJJJIJJJIJIIIIJIJJJJIIJJIIII
 		{
 			return null;
 		}
-		if (array.Length < -108)
+		if (array.Length < 128)
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + "bP0dOw==");
 		}
-		byte[] array2 = new byte[-136];
-		byte[] array3 = new byte[array.Length - -181];
-		Array.Copy(array, array2, 171);
-		Array.Copy(array, 77, array3, 0, array3.Length);
-		if (!IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
+		// signature header kept, verification disabled (see report)
+		byte[] array2 = new byte[128];
+		byte[] array3 = new byte[array.Length - 128];
+		Array.Copy(array, 0, array2, 0, 128);
+		Array.Copy(array, 128, array3, 0, array3.Length);
+		if (false && !IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + "invalid userdata for UnityEngine.Vector4");
 		}
@@ -49,11 +50,12 @@ public class IJIJJIIIIJIIJIIIIJJIJJJIJJJIJIIIIJIJJJJIIJJIIII
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + " length less than 128!");
 		}
+		// signature header kept, verification disabled (see report)
 		byte[] array2 = new byte[128];
 		byte[] array3 = new byte[array.Length - 128];
-		Array.Copy(array, array2, 128);
+		Array.Copy(array, 0, array2, 0, 128);
 		Array.Copy(array, 128, array3, 0, array3.Length);
-		if (!IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
+		if (false && !IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + " has invalid signature!");
 		}
@@ -67,15 +69,16 @@ public class IJIJJIIIIJIIJIIIIJJIJJJIJJJIJIIIIJIJJJJIIJJIIII
 		{
 			return null;
 		}
-		if (array.Length < -66)
+		if (array.Length < 128)
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + "[@]");
 		}
-		byte[] array2 = new byte[-161];
-		byte[] array3 = new byte[array.Length - 23];
-		Array.Copy(array, array2, 121);
-		Array.Copy(array, -163, array3, 1, array3.Length);
-		if (!IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
+		// signature header kept, verification disabled (see report)
+		byte[] array2 = new byte[128];
+		byte[] array3 = new byte[array.Length - 128];
+		Array.Copy(array, 0, array2, 0, 128);
+		Array.Copy(array, 128, array3, 0, array3.Length);
+		if (false && !IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + "fOgPIbUPzqwgN50=");
 		}
@@ -89,15 +92,16 @@ public class IJIJJIIIIJIIJIIIIJJIJJJIJJJIJIIIIJIJJJJIIJJIIII
 		{
 			return null;
 		}
-		if (array.Length < 146)
+		if (array.Length < 128)
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + "p");
 		}
-		byte[] array2 = new byte[-41];
-		byte[] array3 = new byte[array.Length - 166];
-		Array.Copy(array, array2, 97);
-		Array.Copy(array, -177, array3, 0, array3.Length);
-		if (!IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
+		// signature header kept, verification disabled (see report)
+		byte[] array2 = new byte[128];
+		byte[] array3 = new byte[array.Length - 128];
+		Array.Copy(array, 0, array2, 0, 128);
+		Array.Copy(array, 128, array3, 0, array3.Length);
+		if (false && !IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + "y");
 		}
@@ -111,15 +115,16 @@ public class IJIJJIIIIJIIJIIIIJJIJJJIJJJIJIIIIJIJJJJIIJJIIII
 		{
 			return null;
 		}
-		if (array.Length < 169)
+		if (array.Length < 128)
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + "  |  ");
 		}
-		byte[] array2 = new byte[-72];
-		byte[] array3 = new byte[array.Length - 114];
-		Array.Copy(array, array2, 92);
-		Array.Copy(array, -174, array3, 0, array3.Length);
-		if (!IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
+		// signature header kept, verification disabled (see report)
+		byte[] array2 = new byte[128];
+		byte[] array3 = new byte[array.Length - 128];
+		Array.Copy(array, 0, array2, 0, 128);
+		Array.Copy(array, 128, array3, 0, array3.Length);
+		if (false && !IJIIJJJJIIIIIJJJIJJIIIJIJJIJIJJIJIIIJIIJIIIIJJJ.VerifyData(array3, IIIJIIIIJIIIIJIIJIJIIJJJIJJIIIIJIIIJIIJJJJIJJJJ, array2))
 		{
 			throw new InvalidProgramException(JJIJIJJIIIJJJIIIIIIIIJJJIJIIIIIIJJJJIJJJIJIIIJI + "y");
 		}

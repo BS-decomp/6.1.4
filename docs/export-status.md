@@ -1,8 +1,8 @@
 # Export status — Block Strike 6.1.4
 
-**Status: not started.** No export has been produced. Nothing below is guessed: the table
-holds facts measured from the shipped APK, and no parity with the original build is
-claimed.
+**Status: export done, project compiles with 0 errors in Unity 2021.3.45f2; runtime not
+verified.** Nothing below is guessed: every number was measured from this APK and this
+export, and no parity with the original build is claimed.
 
 ## Ground truth
 
@@ -16,26 +16,53 @@ claimed.
 | Scripting backend | Mono (`lib/armeabi-v7a/libmono.so`) |
 | ABI | `armeabi-v7a` only |
 | Managed assemblies | 15 under `assets/bin/Data/Managed/` |
-| Target editor | Unity 2021.3.45f2, revision `88f88f591b2e` — provisional |
+| Target editor | Unity 2021.3.45f2, revision `88f88f591b2e` |
 
-The target editor is provisional: it is the version the 5.0.5 recovery settled on, and it
-may change once this version's export has actually been measured.
+## Export (measured)
 
-## Known specifics of this version
+AssetRipper **2.0.0** (Linux x64, pinned by `tools/get_assetripper.sh`) produced the
+project in a single run:
 
-- Only the 32-bit native slice is shipped. There is no `arm64-v8a`, so a 64-bit build has
+| Metric | Value |
+| --- | --- |
+| Exported files | 8 514 |
+| Exported size | 317 189 176 bytes |
+| Run time | 15 s |
+| Scenes | 74 |
+| Decompiled C# files | 933 |
+| Shader files | 47 |
+| Managed assemblies kept in `Assets/` | 10 |
+| Lua `TextAsset`s | 11 (19 904 bytes) |
+
+`ScriptContentLevel` **2** is required: at level 1 the exporter emits dummy class bodies
+that cannot compile. The full run record is in `exports/ripper.json`.
+
+## Import and compilation
+
+The project opens in Unity 2021.3.45f2 and compiles with **0 errors** and 628 warnings.
+`Assembly-CSharp.dll` is produced (3 345 920 bytes). The script repairs that were needed,
+with the exact numbers at each step, are documented in
+[`script-reconstruction.md`](script-reconstruction.md).
+
+Unity on this Ubuntu release needs compatibility libraries (the system ships newer
+`libxml2`, `libicu`, `libssl` than the editor expects); see
+[`environment.md`](environment.md) for the `LD_LIBRARY_PATH` used, and note that a batch
+compile also needs an X display on this machine.
+
+## What is known to be incomplete
+
+* **Infinite loops (real defect).** 286 loops in 115 script files lost their increment
+  during export and read `for (int i = 0; i < n; i += 0)`. Any code path reaching one of
+  them hangs. This is the next repair item; see
+  [`script-reconstruction.md`](script-reconstruction.md).
+* **Shaders.** 47 shader files were exported, but the APK carries most of them compiled
+  only, so their source text cannot be recovered by the exporter. Recovery is deferred.
+* **Runtime.** No scene has been played and no player build has been made from this
+  repository. Scene loading, prefab references and script GUIDs have not been audited.
+* **Online play.** Photon (`Photon3Unity3D.dll`, `libPhotonSocketPlugin.so`) depends on
+  services outside the recovered project.
+* **Lua.** xLua is embedded (`lib/armeabi-v7a/libxlua.so`); 11 Lua assets were exported,
+  but the full Lua surface is unknown, so some logic may not live in `Assembly-CSharp` at
+  all.
+* **32-bit only.** The APK ships only the `armeabi-v7a` native slice. A 64-bit build has
   to be produced from the recovered project; it cannot be extracted.
-- **xLua is embedded** (`lib/armeabi-v7a/libxlua.so`). In the shipped APK there are no
-  `.lua` files and no `data.unity3d`, so where the Lua scripts live is still unknown.
-  This has to be traced before the export can be called complete: part of the logic may
-  not be in `Assembly-CSharp.dll` at all.
-- Online play goes through **Photon** (`Photon3Unity3D.dll`, `libPhotonSocketPlugin.so`).
-  Those services sit outside the recovered project and cannot be recovered here.
-
-## Next steps
-
-1. Unpack the APK and inventory `assets/bin/Data`: scenes, shaders, textures, audio.
-2. Decompile `Assembly-CSharp.dll` and check it for Lua hooks and bootstrap code.
-3. Export with AssetRipper, then migrate the project to the target Unity version.
-4. Replace this section with measured numbers: scene count, manifest hashes, diff against
-   the original build.

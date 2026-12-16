@@ -746,7 +746,7 @@ namespace BestHTTP
 			{
 			default:
 			{
-				int num;
+				int num = (headerValues[0] == "deflate") ? 1 : 0;
 				if (num == 1)
 				{
 					stream = new DeflateStream(streamToDecode, CompressionMode.Decompress);
@@ -808,7 +808,7 @@ namespace BestHTTP
 			decompressorInputStream.Position = 0L;
 			if (decompressorGZipStream == null)
 			{
-				decompressorGZipStream = new GZipStream(decompressorInputStream, CompressionMode.Decompress, CompressionLevel.Default, true);
+				decompressorGZipStream = new GZipStream(decompressorInputStream, CompressionMode.Decompress, BestHTTP.Decompression.Zlib.CompressionLevel.Default, true);
 				decompressorGZipStream.FlushMode = FlushType.Sync;
 			}
 			if (decompressorOutputStream == null)

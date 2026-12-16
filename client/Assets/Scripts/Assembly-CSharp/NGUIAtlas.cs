@@ -479,4 +479,56 @@ public class NGUIAtlas : ScriptableObject, IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIII
 			}
 		}
 	}
+
+	// Интерфейс IUISprite объявляет аксессоры методами — реализуем их явно, чтобы не конфликтовать с одноимёнными свойствами.
+
+	Material IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_spriteMaterial()
+	{
+		return spriteMaterial;
+	}
+
+	void IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.set_spriteMaterial(Material value)
+	{
+		spriteMaterial = value;
+	}
+
+	List<UISpriteData> IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_spriteList()
+	{
+		return spriteList;
+	}
+
+	void IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.set_spriteList(List<UISpriteData> value)
+	{
+		spriteList = value;
+	}
+
+	Texture IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_texture()
+	{
+		return texture;
+	}
+
+	float IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_pixelSize()
+	{
+		return pixelSize;
+	}
+
+	void IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.set_pixelSize(float value)
+	{
+		pixelSize = value;
+	}
+
+	bool IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_premultipliedAlpha()
+	{
+		return premultipliedAlpha;
+	}
+
+	IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_replacement()
+	{
+		return replacement;
+	}
+
+	void IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.set_replacement(IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ value)
+	{
+		replacement = value;
+	}
 }

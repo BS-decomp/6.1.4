@@ -80,7 +80,7 @@ public class IJJIJIJJJIJIIIIIIIJJJIJJJJIJJJIIJIIJJJJJJIJIIIJ : JJIIJIIIJIIJJIIJI
 		{
 			return false;
 		}
-		Collider collider = base.collider;
+		Collider collider = (Collider)base.GetComponent<Collider>();
 		if ((bool)collider && collider.enabled)
 		{
 			return true;
@@ -161,7 +161,7 @@ public class IJJIJIJJJIJIIIIIIIJJJIJJJJIJJJIIJIIJJJJJJIJIIIJ : JJIIJIIIJIIJJIIJI
 		{
 			return false;
 		}
-		Collider collider = base.collider;
+		Collider collider = (Collider)base.GetComponent<Collider>();
 		if ((bool)collider && collider.enabled)
 		{
 			return true;
@@ -176,7 +176,7 @@ public class IJJIJIJJJIJIIIIIIIJJJIJJJJIJJJIIJIIJJJJJJIJIIIJ : JJIIJIIIJIIJJIIJI
 		{
 			return;
 		}
-		Collider collider = base.collider;
+		Collider collider = (Collider)base.GetComponent<Collider>();
 		if (collider != null)
 		{
 			collider.enabled = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
@@ -251,7 +251,7 @@ public class IJJIJIJJJIJIIIIIIIJJJIJJJJIJJJIIJIIJJJJJJIJIIIJ : JJIIJIIIJIIJJIIJI
 		{
 			return;
 		}
-		Collider collider = base.collider;
+		Collider collider = (Collider)base.GetComponent<Collider>();
 		if (collider != null)
 		{
 			collider.enabled = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
@@ -306,7 +306,7 @@ public class IJJIJIJJJIJIIIIIIIJJJIJJJJIJJJIIJIIJJJJJJIJIIIJ : JJIIJIIIJIIJJIIJI
 		{
 			return;
 		}
-		Collider collider = base.collider;
+		Collider collider = (Collider)base.GetComponent<Collider>();
 		if (collider != null)
 		{
 			collider.enabled = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;

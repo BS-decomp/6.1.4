@@ -31,7 +31,7 @@ public class JJIJJIJJIIIJIIJIJJJJIJJIIIIIIIJIJJJIIIJJJIJJJIJ : MonoBehaviour
 	[SpecialName]
 	public void JJJJJIIIJJIJIIJIJJIIJIIIJJIJJJIJJIJIIJIIIIIIJIJ(bool IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
 	{
-		Collider collider = base.collider;
+		Collider collider = (Collider)base.GetComponent<Collider>();
 		if ((bool)collider && collider.enabled != IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
 		{
 			collider.enabled = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
@@ -90,7 +90,7 @@ public class JJIJJIJJIIIJIIJIJJJJIJJIIIIIIIJIJJJIIIJJJIJJJIJ : MonoBehaviour
 	[SpecialName]
 	public bool JJIJIIIJJJJJJIJJJJIJIIIJIJJJJJIIJIJJJIIJJIIIJIJ()
 	{
-		Collider collider = base.collider;
+		Collider collider = (Collider)base.GetComponent<Collider>();
 		return !collider || collider.enabled;
 	}
 
@@ -168,7 +168,7 @@ public class JJIJJIJJIIIJIIJIJJJJIJJIIIIIIIJIJJJIIIJJJIJJJIJ : MonoBehaviour
 
 	public bool IIJIJIJIJJIJIJJJJJJJJJIIJJJJIIJIJJJIIIIIIIJIJJI()
 	{
-		Collider collider = base.collider;
+		Collider collider = (Collider)base.GetComponent<Collider>();
 		return (bool)collider && collider.enabled;
 	}
 
@@ -186,7 +186,7 @@ public class JJIJJIJJIIIJIIJIJJJJIJJIIIIIIIJIJJJIIIJJJIJJJIJ : MonoBehaviour
 
 	public void JIIJJIJIJIIIIJIJIJJJJJIIIJJJJJIIJJIIIIIIIJJJJJJ(bool IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
 	{
-		Collider collider = base.collider;
+		Collider collider = (Collider)base.GetComponent<Collider>();
 		if ((bool)collider && collider.enabled != IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
 		{
 			collider.enabled = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;

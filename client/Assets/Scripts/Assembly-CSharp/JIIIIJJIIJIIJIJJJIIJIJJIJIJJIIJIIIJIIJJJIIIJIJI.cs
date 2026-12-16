@@ -286,7 +286,7 @@ public class JIIIIJJIIJIIJIJJJIIJIJJIJIJJIIJIIIJIIJJJIIIJIJI
 				{
 				default:
 				{
-					int num;
+					int num = 1;
 					if (num == 0)
 					{
 						if (IIIJJIIIJIIJJIIIIIJJIIJJIJJJJIJJJJJIIIIJJJJJIJJ == null)
@@ -412,7 +412,7 @@ public class JIIIIJJIIJIIJIJJJIIJIJJIJIJJIIJIIIJIIJJJIIIJIJI
 				{
 				default:
 				{
-					int num;
+					int num = 1;
 					if (num == 0)
 					{
 						if (IIIJJIIIJIIJJIIIIIJJIIJJIJJJJIJJJJJIIIIJJJJJIJJ == null)
@@ -487,7 +487,7 @@ public class JIIIIJJIIJIIJIJJJIIJIJJIJIJJIIJIIIJIIJJJIIIJIJI
 				{
 				default:
 				{
-					int num;
+					int num = 1;
 					if (num == 0)
 					{
 						if (IIIJJIIIJIIJJIIIIIJJIIJJIJJJJIJJJJJIIIIJJJJJIJJ == null)

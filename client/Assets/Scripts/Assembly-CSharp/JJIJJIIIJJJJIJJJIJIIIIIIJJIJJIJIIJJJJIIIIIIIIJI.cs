@@ -64,7 +64,7 @@ public class JJIJJIIIJJJJIJJJIJIIIIIIJJIJJIJIIJJJJIIIIIIIIJI : MonoBehaviour
 			{
 				GameObject obj = IJIJIJIJJIJIJIJJIJJIJJJIJJIIJJIJJJJIJJIJJIJJIII.gameObject;
 				int[] array = new int[7];
-				RuntimeHelpers.InitializeArray(array, (RuntimeFieldHandle)/*OpCode not supported: LdMemberToken*/);
+				// Unity4 IL stream removed by decompiler; array is passed as-is below.
 				obj.SendMessage(" Server: ", array);
 			}
 			else

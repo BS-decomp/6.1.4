@@ -828,4 +828,161 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 		bMSymbol.spriteName = JIJJIJIJJJJIIIIIJJIJJIIIJJJJIJIJIIIJIIJIJJJJJIJ;
 		JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
 	}
+
+	// Интерфейс IFont объявляет аксессоры методами — реализуем их явно, чтобы не конфликтовать с одноимёнными свойствами.
+
+	BMFont JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_bmFont()
+	{
+		return bmFont;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_bmFont(BMFont value)
+	{
+		bmFont = value;
+	}
+
+	int JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_texWidth()
+	{
+		return texWidth;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_texWidth(int value)
+	{
+		texWidth = value;
+	}
+
+	int JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_texHeight()
+	{
+		return texHeight;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_texHeight(int value)
+	{
+		texHeight = value;
+	}
+
+	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_hasSymbols()
+	{
+		return hasSymbols;
+	}
+
+	List<BMSymbol> JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_symbols()
+	{
+		return symbols;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_symbols(List<BMSymbol> value)
+	{
+		symbols = value;
+	}
+
+	IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_atlas()
+	{
+		return atlas;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_atlas(IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ value)
+	{
+		atlas = value;
+	}
+
+	Material JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_material()
+	{
+		return material;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_material(Material value)
+	{
+		material = value;
+	}
+
+	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_premultipliedAlphaShader()
+	{
+		return premultipliedAlphaShader;
+	}
+
+	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_packedFontShader()
+	{
+		return packedFontShader;
+	}
+
+	Texture2D JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_texture()
+	{
+		return texture;
+	}
+
+	Rect JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_uvRect()
+	{
+		return uvRect;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_uvRect(Rect value)
+	{
+		uvRect = value;
+	}
+
+	string JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_spriteName()
+	{
+		return spriteName;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_spriteName(string value)
+	{
+		spriteName = value;
+	}
+
+	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_isValid()
+	{
+		return isValid;
+	}
+
+	int JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_defaultSize()
+	{
+		return defaultSize;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_defaultSize(int value)
+	{
+		defaultSize = value;
+	}
+
+	UISpriteData JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_sprite()
+	{
+		return sprite;
+	}
+
+	JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_replacement()
+	{
+		return replacement;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_replacement(JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII value)
+	{
+		replacement = value;
+	}
+
+	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_isDynamic()
+	{
+		return isDynamic;
+	}
+
+	Font JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_dynamicFont()
+	{
+		return dynamicFont;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_dynamicFont(Font value)
+	{
+		dynamicFont = value;
+	}
+
+	FontStyle JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_dynamicFontStyle()
+	{
+		return dynamicFontStyle;
+	}
+
+	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_dynamicFontStyle(FontStyle value)
+	{
+		dynamicFontStyle = value;
+	}
 }

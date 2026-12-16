@@ -511,7 +511,7 @@ public class IIJJJJIIJJJJIIJIJIIIJJJIJJIJIIJIIIJJIIJIJIIIIJJ : MonoBehaviour
 		if (JIIJIIIJJIIIIJJIJIIJIIIJIIJJIIIIIIIJIIIIJIJIJJI == -1)
 		{
 			RuntimePlatform platform = Application.platform;
-			JIIJIIIJJIIIIJJIJIIJIIIJIIJJIIIIIIIJIIIIJIJIJJI = (((platform == RuntimePlatform.OSXDashboardPlayer || platform == (RuntimePlatform)(-80)) && SystemInfo.graphicsShaderLevel < -15 && SystemInfo.graphicsDeviceVersion.Contains("\n")) ? 1 : 0);
+			JIIJIIIJJIIIIJJIJIIJIIIJIIJJIIIIIIIJIIIIJIJIJJI = (((platform == (RuntimePlatform)(-1) || platform == (RuntimePlatform)(-80)) && SystemInfo.graphicsShaderLevel < -15 && SystemInfo.graphicsDeviceVersion.Contains("\n")) ? 1 : 0);
 		}
 		if (IIIIJJJIJJIIJJJIIIIIIIIJJIJJIJIJIJIJJJIJJJJIIIJ == null)
 		{

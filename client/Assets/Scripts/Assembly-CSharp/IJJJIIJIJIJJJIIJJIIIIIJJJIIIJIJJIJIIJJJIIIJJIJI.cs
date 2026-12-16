@@ -172,9 +172,9 @@ public class IJJJIIJIJIJJJIIJJIIIIIJJJIIIJIJJIJIIJJJIIIJJIJI : IJJJJJJIIJIIJJJJI
 		if (mFG != null)
 		{
 			mFG.JJJJIJJIJJIIIJJJIIIJJIIIIIJJJIJIIJIJJIJJJJIIIII(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
-			if (mFG.collider != null)
+			if (mFG.GetComponent<Collider>() != null)
 			{
-				mFG.collider.enabled = mFG.JIJJIJJJIJIIIJIIIJJIJIIIJIIJIIIJIIJIIIIIJJIIJJI() > 0.001f;
+				((Collider)mFG.GetComponent<Collider>()).enabled = mFG.JIJJIJJJIJIIIJIIIJJIJIIIJIIJIIIJIIJIIIIIJJIIJJI() > 0.001f;
 			}
 			else if (mFG.GetComponent<Collider2D>() != null)
 			{
@@ -184,9 +184,9 @@ public class IJJJIIJIJIJJJIIJJIIIIIJJJIIIJIJJIJIIJJJIIIJJIJI : IJJJJJJIIJIIJJJJI
 		if (mBG != null)
 		{
 			mBG.JJJJIJJIJJIIIJJJIIIJJIIIIIJJJIJIIJIJJIJJJJIIIII(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
-			if (mBG.collider != null)
+			if (mBG.GetComponent<Collider>() != null)
 			{
-				mBG.collider.enabled = mBG.JIJJIJJJIJIIIJIIIJJIJIIIJIIJIIIJIIJIIIIIJJIIJJI() > 0.001f;
+				((Collider)mBG.GetComponent<Collider>()).enabled = mBG.JIJJIJJJIJIIIJIIIJJIJIIIJIIJIIIJIIJIIIIIJJIIJJI() > 0.001f;
 			}
 			else if (mBG.GetComponent<Collider2D>() != null)
 			{
@@ -201,9 +201,9 @@ public class IJJJIIJIJIJJJIIJJIIIIIJJJIIIJIJJIJIIJJJIIIJJIJI : IJJJJJJIIJIIJJJJI
 		if (component != null)
 		{
 			component.JJJJIJJIJJIIIJJJIIIJJIIIIIJJJIJIIJIJJIJJJJIIIII(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
-			if (component.collider != null)
+			if (component.GetComponent<Collider>() != null)
 			{
-				component.collider.enabled = component.JIJJIJJJIJIIIJIIIJJIJIIIJIIJIIIJIIJIIIIIJJIIJJI() > 0.001f;
+				((Collider)component.GetComponent<Collider>()).enabled = component.JIJJIJJJIJIIIJIIIJJIJIIIJIIJIIIJIIJIIIIIJJIIJJI() > 0.001f;
 			}
 			else if (component.GetComponent<Collider2D>() != null)
 			{

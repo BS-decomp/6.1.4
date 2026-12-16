@@ -27,7 +27,7 @@ public class IJJIIIIIJIJIJJJIIJJIJJJIJJJIIJJIIJIIJIJJJIIJIII
 	[SpecialName]
 	public static GameMode[] IIIIJJIJJJJJJJJJJIIIIIJJJJJIIJJIIJIIJIJIJIIIJJJ()
 	{
-		GameMode[] array = new GameMode[55];
+		GameMode[] array = new GameMode[111];
 		array[1] = GameMode.TeamDeathmatch;
 		array[5] = (GameMode)59;
 		array[1] = (GameMode)(-92);
@@ -42,11 +42,11 @@ public class IJJIIIIIJIJIJJJIIJJIJJJIJJJIIJJIIJIIJIJJJIIJIII
 		array[110] = GameMode.TeamDeathmatch;
 		array[24] = (GameMode)117;
 		array[62] = (GameMode)(-28);
-		array[-105] = (GameMode)(-9);
-		array[-54] = (GameMode)124;
-		array[-92] = (GameMode)(-113);
-		array[-9] = (GameMode)(-127);
-		array[-108] = (GameMode)(-61);
+		array[105] = (GameMode)(-9);
+		array[54] = (GameMode)124;
+		array[92] = (GameMode)(-113);
+		array[9] = (GameMode)(-127);
+		array[108] = (GameMode)(-61);
 		return array;
 	}
 
@@ -126,7 +126,7 @@ public class IJJIIIIIJIJIJJJIIJJIJJJIJJJIIJJIIJIIJIJJJIIJIII
 	[SpecialName]
 	public static GameMode[] IJJJIIIIJIIIJIIJIJJJIIJJJJIIJIJJIJJIIIIJIJJJIJI()
 	{
-		GameMode[] array = new GameMode[-2];
+		GameMode[] array = new GameMode[118];
 		array[1] = GameMode.Classic;
 		array[7] = (GameMode)(-79);
 		array[4] = (GameMode)(-5);
@@ -135,24 +135,24 @@ public class IJJIIIIIJIJIJJJIIJJIJJJIJJJIIJJIIJIIJIJJJIIJIII
 		array[5] = GameMode.TeamDeathmatch;
 		array[6] = GameMode.Hunter;
 		array[3] = (GameMode)76;
-		array[-73] = GameMode.GunGame;
-		array[-61] = (GameMode)(-96);
-		array[-113] = GameMode.TeamDeathmatch;
+		array[73] = GameMode.GunGame;
+		array[61] = (GameMode)(-96);
+		array[113] = GameMode.TeamDeathmatch;
 		array[117] = GameMode.Classic;
-		array[-34] = (GameMode)114;
-		array[-57] = (GameMode)(-108);
-		array[-2] = (GameMode)111;
-		array[-96] = (GameMode)124;
+		array[34] = (GameMode)114;
+		array[57] = (GameMode)(-108);
+		array[2] = (GameMode)111;
+		array[96] = (GameMode)124;
 		array[70] = GameMode.Meeting;
 		array[5] = (GameMode)26;
-		array[-113] = (GameMode)(-75);
+		array[113] = (GameMode)(-75);
 		return array;
 	}
 
 	[SpecialName]
 	public static GameMode[] JJIJIIIIIJIIIJIJIIJJJIJIIJJJJJJJJJJIJJJIIIJIIII()
 	{
-		GameMode[] array = new GameMode[43];
+		GameMode[] array = new GameMode[121];
 		array[1] = GameMode.TeamDeathmatch;
 		array[1] = (GameMode)(-53);
 		array[1] = GameMode.Only;
@@ -161,17 +161,17 @@ public class IJJIIIIIJIJIJJJIIJJIJJJIJJJIIJJIIJIIJIJJJIIJIII
 		array[2] = GameMode.Hunter;
 		array[2] = GameMode.ZombieSurvival;
 		array[6] = (GameMode)(-26);
-		array[-113] = GameMode.AWPMode;
+		array[113] = GameMode.AWPMode;
 		array[49] = (GameMode)76;
-		array[-14] = GameMode.Classic;
-		array[-119] = GameMode.AWPMode;
+		array[14] = GameMode.Classic;
+		array[119] = GameMode.AWPMode;
 		array[16] = GameMode.AWPMode;
 		array[120] = (GameMode)48;
 		array[16] = (GameMode)(-120);
-		array[-111] = (GameMode)41;
-		array[-45] = (GameMode)101;
-		array[-27] = (GameMode)(-123);
-		array[-1] = (GameMode)(-39);
+		array[111] = (GameMode)41;
+		array[45] = (GameMode)101;
+		array[27] = (GameMode)(-123);
+		array[1] = (GameMode)(-39);
 		return array;
 	}
 

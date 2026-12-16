@@ -853,7 +853,7 @@ public class IJIJJJJIJIJIJJJIIJIJIJJJJIJIIIJIJIIIJIIJIIIJJII : IJJJJJJIIJIIJJJJI
 				else
 				{
 					BoxCollider2D component2 = jJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII2.GetComponent<BoxCollider2D>();
-					component2.center = vector3;
+					component2.offset = vector3;
 					component2.size = vector4;
 				}
 			}
@@ -1279,7 +1279,7 @@ public class IJIJJJJIJIJIJJJIIJIJIJJJJIJIIIJIJIIIJIIJIIIJJII : IJJJJJJIIJIIJJJJI
 				else
 				{
 					BoxCollider2D component2 = jJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII2.GetComponent<BoxCollider2D>();
-					component2.center = vector3;
+					component2.offset = vector3;
 					component2.size = vector4;
 				}
 			}

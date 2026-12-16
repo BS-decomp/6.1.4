@@ -104,7 +104,7 @@ namespace BSCM
 			hash = GetBundleHash(fileNameWithoutExtension);
 			bundleUrl = GetBundleUrl(fileNameWithoutExtension);
 			UnloadBundle();
-			bundle = AssetBundle.CreateFromMemoryImmediate(binary);
+			bundle = AssetBundle.LoadFromMemory(binary);
 		}
 
 		public static void UnloadBundle()

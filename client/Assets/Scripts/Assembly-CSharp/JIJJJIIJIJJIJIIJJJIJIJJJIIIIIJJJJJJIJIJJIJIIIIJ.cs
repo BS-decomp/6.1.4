@@ -195,7 +195,7 @@ public class JIJJJIIJIJJIJIIJJJIJIJJJIIIIIJJJJJJIJIJJIJIIIIJ : IIIIJJJIIIIJJIIIJ
 		}
 	}
 
-	public override float alpha
+	public override float IJIIJIJIJJIJIIJJJJIJIIJJIIJIJJIJIJIIIJJJJIIIJJJ
 	{
 		get
 		{
@@ -718,7 +718,7 @@ public class JIJJJIIJIJJIJIIJJJIJIJJJIIIIIJJJJJJIJIJJIJIIIIJ : IIIIJJJIIIIJJIIIJ
 
 	public bool JIIJIIIIJJJIIIJJIJIJIIJIJJIJJIIJIJIJIIJJIJJJIIJ()
 	{
-		BoxCollider boxCollider = base.collider as BoxCollider;
+		BoxCollider boxCollider = base.GetComponent<Collider>() as BoxCollider;
 		if (boxCollider != null)
 		{
 			return true;

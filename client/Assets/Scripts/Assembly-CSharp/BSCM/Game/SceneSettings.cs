@@ -137,16 +137,6 @@ namespace BSCM.Game
 			{
 				array5[num].enabled = false;
 			}
-			GUIText[] array6 = UnityEngine.Object.FindObjectsOfType<GUIText>();
-			for (int num2 = 0; num2 < array6.Length; num2++)
-			{
-				array6[num2].enabled = false;
-			}
-			GUITexture[] array7 = UnityEngine.Object.FindObjectsOfType<GUITexture>();
-			for (int num3 = 0; num3 < array7.Length; num3++)
-			{
-				array7[num3].enabled = false;
-			}
 			Camera[] array8 = UnityEngine.Object.FindObjectsOfType<Camera>();
 			for (int num4 = 0; num4 < array8.Length; num4++)
 			{
@@ -249,11 +239,6 @@ namespace BSCM.Game
 			for (int num15 = 0; num15 < array13.Length; num15++)
 			{
 				array13[num15].enabled = false;
-			}
-			ParticleRenderer[] array14 = UnityEngine.Object.FindObjectsOfType<ParticleRenderer>();
-			for (int num16 = 0; num16 < array14.Length; num16++)
-			{
-				array14[num16].enabled = false;
 			}
 			SpriteRenderer[] array15 = UnityEngine.Object.FindObjectsOfType<SpriteRenderer>();
 			for (int num17 = 0; num17 < array15.Length; num17++)
