@@ -31,3 +31,6 @@ Thumbs.db
 
 # Downloaded binaries (AssetRipper, compat libs)
 tools-binaries/
+
+# Tool caches
+.cache/
