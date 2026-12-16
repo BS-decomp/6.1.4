@@ -1,0 +1,749 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  - 114: {fileID: 11405782}
+  - 114: {fileID: 11461526}
+  m_Layer: 0
+  m_Name: Hands
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3926e86fb2697599099ed313bbfa47f1, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  JIJIIIJIIIIJIIIIIJJIIJIIJIJJJJJIIIIIJJIIIJJIJIJ: 0
+  IIJIJJJIIIJJJIIJIIIIJJIJIJIIIIIJIIJIIJJIJJJIJJJ:
+  - TypeName: vp_FPWeapon
+    Name: Default
+    TextAsset: {fileID: 0}
+    StatesToBlock:
+  JJIJJIIJIIIJIIIIJJJIIJJIIJJIJJJJJIJIJIIJIJIJIJJ: []
+  IJJJJJIJJJJIIIIIIJJJIJIIJIJJIIJJJJJJJIIIJIIIJJJ: []
+  IIJJJJJIIIIIJIIIJJJIJJIIJJJJJIJIJJIJJIJIJJIIIJI:
+  - {fileID: 0}
+  - {fileID: 0}
+  JIJIIIIJJJIIJJJJIIJJJJJIIJIJJJIJIIJIIIJIJJIIJJI:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  IJIJJIJIJIIIIJJIJIJJJIIIJJJJIIIIIJIIIIJJJIJJJII:
+  - {fileID: 0}
+  IIJIJJIIIJJIJIJJIJJIJJJJIIIJJJIJIIJJJIIIIJJJJJI: 0
+  IJJJIJJIJIIIJJIJJIJIIJJJIIJIJJIJIIIJJIJIIIJIJII: 0
+  IIJJJIJJIJIJJIIJJIIIIJJJIIIIIIJIIJIJJJIJIIIJIII: {fileID: 0}
+  IIIIIIJIIJJJJIJJJJJJJJIIIIJJJIJJJIJIIJIJIJJIJJJ: {fileID: 0}
+  JIIJIJJJJJIIIJIJIJJIJJJJJJJIJJJJJJJJIIIJIJJJIJJ:
+    cryptoKey: -714729042
+    hiddenValue:
+      b1: 174
+      b2: 25
+      b3: 102
+      b4: 234
+    fakeValue: 0.5
+    inited: 1
+  IJIIJJIIJIJJIIJIJJJIJJJJIIIIIIJJIIIJIJIJIJJJIJI:
+    cryptoKey: -94281148
+    hiddenValue:
+      b1: 68
+      b2: 98
+      b3: 17
+      b4: 184
+    fakeValue: 60
+    inited: 1
+  IJIJIIIIIJJIIJJJJIIJJJIIIIIIJIIIJIIIJJJIIJIIIJJ:
+    cryptoKey: -862242222
+    hiddenValue:
+      x: -256316072
+      y: -1917109678
+    fakeValue: {x: 0.01, y: 10}
+    inited: 1
+  IIIJJJJIJJIJJIIJJJIJJIJIIJIJIJIJIJJIJJJIIJIIJJI:
+    cryptoKey: 1063479584
+    hiddenValue:
+      b1: 32
+      b2: 105
+      b3: 227
+      b4: 0
+    fakeValue: 1
+    inited: 1
+  PositionOffset:
+    cryptoKey: -873029210
+    hiddenValue:
+      x: -168871876
+      y: 1991929195
+      z: 1967493781
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  IIIIIJIIJIJIIIJIJIJIJIIIJJJJIJJJIIJIJIJJIIJJJIJ:
+    cryptoKey: 1090232796
+    hiddenValue:
+      b1: 214
+      b2: 118
+      b3: 216
+      b4: 124
+    fakeValue: 0
+    inited: 1
+  JIIIIJJIIJIIJJIJIIIJJJJJJJJIIJJJJJJIJJJIIJJJJJJ:
+    cryptoKey: -327143076
+    hiddenValue:
+      b1: 92
+      b2: 49
+      b3: 0
+      b4: 210
+    fakeValue: 0
+    inited: 1
+  IIJJIJJJIJIJJIIIJIIIIJIIIJJJIIIJIIJJIJIIJJIJIIJ:
+    cryptoKey: 1483093790
+    hiddenValue:
+      b1: 30
+      b2: 55
+      b3: 230
+      b4: 103
+    fakeValue: 0
+    inited: 1
+  JJIJIJJIJJIIJJJIIJIIIJIIIIJIJJIIIIIIIIIJIIJIIJJ:
+    cryptoKey: -1225779354
+    hiddenValue:
+      b1: 108
+      b2: 192
+      b3: 211
+      b4: 138
+    fakeValue: 0
+    inited: 1
+  JIIJJJIJJIIIJIJJJIIIIIIJJJIIIJJJIJJJJJIJIJJIJII:
+    cryptoKey: 1968014496
+    hiddenValue:
+      b1: 160
+      b2: 132
+      b3: 205
+      b4: 75
+    fakeValue: 0
+    inited: 1
+  IIIJIIJIIIJIJJIIIJIJIIJIJIIJIJIIJJJIIIIIJJJIIIJ:
+    cryptoKey: 1815177358
+    hiddenValue:
+      b1: 189
+      b2: 91
+      b3: 66
+      b4: 83
+    fakeValue: 0
+    inited: 1
+  IJJJJIIJJIJJJJIJJIJJJJIJIJIIJIJJIJJIJJJIIJJJJII:
+    cryptoKey: -871389782
+    hiddenValue:
+      b1: 103
+      b2: 105
+      b3: 3
+      b4: 243
+    fakeValue: 0
+    inited: 1
+  IJIJIIIIJJJIJJJIIIJJIJJJIJIJIJIIJIJIIJJJIJJJJJI:
+    cryptoKey: 1967111792
+    hiddenValue:
+      b1: 255
+      b2: 124
+      b3: 74
+      b4: 72
+    fakeValue: 0
+    inited: 1
+  JIJJJJIIIIJIJJIJJIJJJJJIIIJJIJIJJIJIJJIIIJIIJII:
+    cryptoKey: -1722775762
+    hiddenValue: -1722775761
+    fakeValue: 0
+    inited: 1
+  JJIIJIIIJIJIIJJIJIIJIJJIIIJJIJIIIIIJJJIJIIIJJJI:
+    cryptoKey: 1694485406
+    hiddenValue:
+      x: 1543490462
+      y: 1539296158
+      z: 1543490462
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  IJIIJIIJIJIJJJIJIIJJJIJIJIIIJIJJIJJJIIIIJIIIJIJ:
+    cryptoKey: 2109843064
+    hiddenValue:
+      x: 1138245602
+      y: 1133341365
+      z: -1017626654
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  IIJIIJJIIJJJIJIJJIIJIJIJJIIJJJJJJJIJJIJIJIIJIJJ:
+    cryptoKey: -1705255368
+    hiddenValue:
+      x: -1705255368
+      y: -1705255368
+      z: -1705255368
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  IIJIJJIJJJIIJIIIIIJJJJJJJJIJJJIIIJIIIJJIJIJJIII:
+    cryptoKey: -1897731806
+    hiddenValue:
+      b1: 34
+      b2: 233
+      b3: 98
+      b4: 177
+    fakeValue: 0
+    inited: 1
+  IIJIIJIJIJJIIIJIJJIJJIJJIJJJIJIJIIIJJIIJIIIIJJI:
+    cryptoKey: 563037702
+    hiddenValue:
+      b1: 6
+      b2: 70
+      b3: 71
+      b4: 96
+    fakeValue: 0
+    inited: 1
+  RotationOffset:
+    cryptoKey: 260930462
+    hiddenValue:
+      x: 260930462
+      y: 260930462
+      z: 260930462
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  JJIIJJIIIJIIIJIJIJJJJIIIIJJJJJJJJJJJJJJIIIJJIII:
+    cryptoKey: 1619363594
+    hiddenValue:
+      b1: 0
+      b2: 80
+      b3: 166
+      b4: 92
+    fakeValue: 0
+    inited: 1
+  IIJJJIJIJIIJIIJIIJJJIJIIIIIIJJJJIIJIJIJJJJIJIII:
+    cryptoKey: 1953107230
+    hiddenValue:
+      b1: 30
+      b2: 13
+      b3: 234
+      b4: 74
+    fakeValue: 0
+    inited: 1
+  IJJJJJJJJIIJIIIJIJIJJJJIJJIJIJIJIJJJIJIJIIIJIII:
+    cryptoKey: -476896396
+    hiddenValue:
+      b1: 126
+      b2: 244
+      b3: 176
+      b4: 223
+    fakeValue: 0
+    inited: 1
+  IIJIIIJJJJJJJJIJJIIIJJIJJIIJJIIIJJJIJIJJJJJIIJI:
+    cryptoKey: -735753962
+    hiddenValue:
+      b1: 22
+      b2: 73
+      b3: 165
+      b4: 234
+    fakeValue: 0
+    inited: 1
+  IJIIJIJIIJJJIJJJIIJJIIIJIJIJIIIIIJJJIJIJIJIIIJJ:
+    cryptoKey: -1567675166
+    hiddenValue:
+      b1: 209
+      b2: 31
+      b3: 252
+      b4: 157
+    fakeValue: 0
+    inited: 1
+  JIJJJIIJIIIIJIJIIJIJJJIJIIJJIJJIIIIJJIIJJJIIJJJ:
+    cryptoKey: 358741446
+    hiddenValue:
+      b1: 198
+      b2: 245
+      b3: 225
+      b4: 43
+    fakeValue: 0
+    inited: 1
+  IIIIJJIIJIJJIIIJIJJIJIJIJJIIIJJIIIIIJIIIJIIIIJJ:
+    cryptoKey: 821484672
+    hiddenValue:
+      b1: 128
+      b2: 220
+      b3: 246
+      b4: 48
+    fakeValue: 0
+    inited: 1
+  IJJIJJJJIIJJJIIJIIJJIIIIJIJJIIJIJJJJJJIIIIIJIJI:
+    cryptoKey: -2139868734
+    hiddenValue: -2139868733
+    fakeValue: 0
+    inited: 1
+  JIJJIIIJIJIJJJJIIJJIIJJJJIJJIJIJIJIJIJJIJIIIJJI:
+    cryptoKey: -1619277510
+    hiddenValue:
+      x: -1594111686
+      y: -1605830135
+      z: -1619277510
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  JJIIJJIJIJIIJIJIJIIJIIIJIIIIIIJJJJJJIIJJIIJJIJI:
+    cryptoKey: 460373850
+    hiddenValue:
+      x: 636036800
+      y: 619757402
+      z: 615563098
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  JIJIJIJJJJJIIIJJIJJIIJIJJJJJIIIJJIJJJJIJJIIJIJJ:
+    cryptoKey: -1203110978
+    hiddenValue:
+      x: -2016805954
+      y: 122289086
+      z: 2013920190
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  IJIIJIIJIIJIJJJJIIIJJIJJIJIJJJIIJIIIIJIIJIIJJJI:
+    cryptoKey: 217362588
+    hiddenValue:
+      b1: 156
+      b2: 176
+      b3: 244
+      b4: 51
+    fakeValue: 0
+    inited: 1
+  IJJJJIJJJJJJJIIIJIIJJIIJJIIJIIJJJIIJIIJJJJJJJJJ:
+    cryptoKey: -2040643572
+    hiddenValue:
+      b1: 12
+      b2: 64
+      b3: 222
+      b4: 185
+    fakeValue: 0
+    inited: 1
+  IIIIIIJJIIJIIJJIIIJJIIJJIJJIJIIIIJIJIJJIIJJIIIJ:
+    cryptoKey: 95020690
+    hiddenValue:
+      b1: 146
+      b2: 230
+      b3: 217
+      b4: 68
+    fakeValue: 0
+    inited: 1
+  JJIIJIJJJJJJJJJJIJIJIJJIJJIJJJIIIJIIJIJJJJJIJIJ:
+    cryptoKey: 909107362
+    hiddenValue:
+      b1: 162
+      b2: 224
+      b3: 47
+      b4: 54
+    fakeValue: 0
+    inited: 1
+  IJJJIIJIIIIIJJJIIIJIJIIJJIJJIIIIJJIJIIIJJIIJJII:
+    cryptoKey: -1184244118
+    hiddenValue:
+      x: -1184244118
+      y: -1184244118
+    fakeValue: {x: 0, y: 0}
+    inited: 1
+  JJJIJJIJJIJIIJIJJIIJIJIJJJIIIJJIIJJJJJIIJJIIJIJ:
+    cryptoKey: -847523978
+    hiddenValue:
+      b1: 118
+      b2: 207
+      b3: 251
+      b4: 243
+    fakeValue: 0.25
+    inited: 1
+  JIIJJJJIIJJIIIJIIIIIJJIJIJJJJIIJIJJJIIJJJJIIJIJ:
+    cryptoKey: 393565612
+    hiddenValue:
+      b1: 97
+      b2: 153
+      b3: 57
+      b4: 42
+    fakeValue: 0.05
+    inited: 1
+  IIJIIIIIIIJJIIIJJJIIIIJJJIIIJIJIJJJJIJIJIIJIIJJ:
+    cryptoKey: -1517026022
+    hiddenValue:
+      x: -1693186790
+      y: -1517026022
+      z: -443284198
+    fakeValue: {x: 0.25, y: 0, z: 2}
+    inited: 1
+  JJIIJIIJIIJIJJJIIJJIIIIIIIJIJJJIIJJJIJIIIIJIJJI:
+    cryptoKey: 1015479386
+    hiddenValue:
+      x: 50789466
+      y: 2089221210
+      z: 1015479386
+      w: 1015479386
+    fakeValue: {x: 1, y: 2, z: 0, w: 0}
+    inited: 1
+  IIJIJIIIIJIJJJIIIIJJIJJIIIJIJJJJIJJIJJIJIJJIIII:
+    cryptoKey: 1229034946
+    hiddenValue:
+      x: 1977762504
+      y: 1977762504
+      z: 1229034946
+      w: 1229034946
+    fakeValue: {x: 0.02, y: 0.02, z: 0, w: 0}
+    inited: 1
+  IJIJJIIIIIJIIJJIIJJIIIIJIJJJIIJIJIJJJIIJJJJJIJI:
+    cryptoKey: -314084572
+    hiddenValue:
+      x: -314084572
+      y: 1473919606
+      z: 1473919606
+    fakeValue: {x: 0, y: -0.0012, z: -0.0012}
+    inited: 1
+  IJJJIJIJIIJJJIIIJJJIJIJJJIIJJJIIIJIIIIIIIJJIIII:
+    cryptoKey: -1677639948
+    hiddenValue:
+      x: -1677639948
+      y: -1677639948
+      z: -1677639948
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  JIJJJJIJJJJIIIIIIJIIJIJJIJJJJIJIIIIIIJJIIIJJIJI:
+    cryptoKey: 413216636
+    hiddenValue: 413216632
+    fakeValue: 4
+    inited: 1
+  JJIJIJJJJJJIJJIJIJJIJJIIIJJJIJJJJJJJJIJJIJIIJIJ:
+    cryptoKey: 88933728
+    hiddenValue:
+      b1: 96
+      b2: 5
+      b3: 77
+      b4: 5
+    fakeValue: 0
+    inited: 1
+  IIIIIIIJJIJJJJJJJIJJIJIIIJIJJJIJJIJJIJIIJIIJIII:
+    cryptoKey: -1064243048
+    hiddenValue:
+      b1: 152
+      b2: 240
+      b3: 144
+      b4: 192
+    fakeValue: 0
+    inited: 1
+  IJJIJJJIJIJJIJJIIJJJIIIJIJJIJIJJIIIIIJJJIIJJIJI:
+    cryptoKey: -2008261900
+    hiddenValue:
+      b1: 244
+      b2: 90
+      b3: 76
+      b4: 136
+    fakeValue: 0
+    inited: 1
+  JJIIIJIJJJJJJJJIIJIIIIIJIIJJJJIJJJIJJJIJIJJIJIJ:
+    cryptoKey: 227362058
+    hiddenValue:
+      b1: 10
+      b2: 69
+      b3: 13
+      b4: 50
+    fakeValue: 1
+    inited: 1
+  IJJIIJIJIIJJIJIJIIJJJIIIJJIJJJIIJIIIIIJJIIIIIIJ: []
+  JIIIIIIJJIJJIJIIJJJIIIIJIJIIJJJIIJJJIIIIIIJIJIJ: {x: 2.5, y: 7.5}
+  JIJJIJJJIJIJJJIIJJIIIJIIIIJJIJIIIJJIIIIJIIJIIJI:
+    cryptoKey: 693045534
+    hiddenValue:
+      x: 693045534
+      y: -1764816610
+      z: 693045534
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  JIJIIJIJJIJIJJJJJJJIIIJIIIJJIIJJIJJJIIJIIJJIIJI:
+    cryptoKey: 545856308
+    hiddenValue:
+      x: 1655249716
+      y: 545856308
+      z: 545856308
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  IIIJIIJIIIIIIIJJIJJJIIIJIIIJIIIJJIJJIJJIIIIIJII:
+    cryptoKey: 1797902484
+    hiddenValue:
+      x: 1429227790
+      y: -698016679
+      z: -711269465
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  JJJIIIIIJIIIIJIJIJIJJJIIJJJJIJIIIJJJIJIJIIJJJJI:
+    cryptoKey: 1595069690
+    hiddenValue:
+      x: 1595069690
+      y: 1595069690
+      z: 1595069690
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+--- !u!114 &11405782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 823d70b3bbab3c6450e0b98d545fa000, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  IJIIJJIJJJJIIIIIIIJJJIJJIJIJJIIIIJJIJJIIIJIJJII:
+    weapon: 0
+    skin: 0
+    stickers:
+    firestat: 0
+    team: 0
+    handSkin: 0
+  JIJIJJIIJJIIIIIJIIIIJJIJIJJIJIIIJIIIJIIJJJIJIII:
+    RecoilPosition:
+      cryptoKey: -526055914
+      hiddenValue:
+        x: -526055914
+        y: -526055914
+        z: -526055914
+      fakeValue: {x: 0, y: 0, z: 0}
+      inited: 1
+    RecoilRotation:
+      cryptoKey: 1230228492
+      hiddenValue:
+        x: 1230228492
+        y: 1230228492
+        z: 1230228492
+      fakeValue: {x: 0, y: 0, z: 0}
+      inited: 1
+  IIJJIJIJJIJJJIJIJIJJJIJIJJIJJIIIIJIJIIJJJIJIJIJ:
+    Enabled:
+      cryptoKey: 184
+      hiddenValue: 152
+      fakeValue: 0
+      fakeValueChanged: 0
+      inited: 1
+    Delay:
+      cryptoKey: 1678098538
+      hiddenValue:
+        b1: 167
+        b2: 12
+        b3: 73
+        b4: 90
+      fakeValue: 0
+      inited: 1
+    Duration:
+      cryptoKey: -60748032
+      hiddenValue:
+        b1: 0
+        b2: 15
+        b3: 97
+        b4: 195
+      fakeValue: 0
+      inited: 1
+    Force:
+      cryptoKey: 794927256
+      hiddenValue: 794927268
+      fakeValue: 0
+      inited: 1
+    Position:
+      cryptoKey: -931180756
+      hiddenValue:
+        x: -931180756
+        y: -931180756
+        z: -931180756
+      fakeValue: {x: 0, y: 0, z: 0}
+      inited: 1
+    Rotation:
+      cryptoKey: 598254592
+      hiddenValue:
+        x: 598254592
+        y: 598254592
+        z: 598254592
+      fakeValue: {x: 0, y: 0, z: 0}
+      inited: 1
+  IJJJIIJJIIIJIIJIJIJIJIIJIJJIJJJIJIJIJJJJJJJIJJJ:
+    ReloadPosition:
+      cryptoKey: 837727680
+      hiddenValue:
+        x: 837727680
+        y: 837727680
+        z: 837727680
+      fakeValue: {x: 0, y: 0, z: 0}
+      inited: 1
+    ReloadRotation:
+      cryptoKey: 213601858
+      hiddenValue:
+        x: 213601858
+        y: 213601858
+        z: 213601858
+      fakeValue: {x: 0, y: 0, z: 0}
+      inited: 1
+  JJIJIJJJJIIIIJIIJIIJIIIJIIJJIIJJJJIJJIIIJJJIIJJ:
+    Enabled:
+      cryptoKey: 15
+      hiddenValue: 29
+      fakeValue: 1
+      fakeValueChanged: 0
+      inited: 1
+    Delay:
+      cryptoKey: 1103597766
+      hiddenValue:
+        b1: 11
+        b2: 92
+        b3: 139
+        b4: 124
+      fakeValue: 0.05
+      inited: 1
+    DelayForce:
+      cryptoKey: 851554116
+      hiddenValue: 851554115
+      fakeValue: 7
+      inited: 1
+    DelayPosition:
+      cryptoKey: -1230896454
+      hiddenValue:
+        x: -1971202640
+        y: -1230896454
+        z: 176281008
+      fakeValue: {x: 0.01, y: 0, z: -0.01}
+      inited: 1
+    DelayRotation:
+      cryptoKey: 876536636
+      hiddenValue:
+        x: -180427972
+        y: 1954472764
+        z: 1950278460
+      fakeValue: {x: -8, y: 3, z: 2}
+      inited: 1
+    AttackDuration:
+      cryptoKey: 1780339826
+      hiddenValue:
+        b1: 232
+        b2: 77
+        b3: 4
+        b4: 84
+      fakeValue: 0.15
+      inited: 1
+    AttackForce:
+      cryptoKey: 666825282
+      hiddenValue: 666825287
+      fakeValue: 5
+      inited: 1
+    AttackPosition:
+      cryptoKey: 422466552
+      hiddenValue:
+        x: 422466552
+        y: 422466552
+        z: 422466552
+      fakeValue: {x: 0, y: 0, z: 0}
+      inited: 1
+    AttackRotation:
+      cryptoKey: -593618324
+      hiddenValue:
+        x: -1667360148
+        y: 484317804
+        z: 1662917228
+      fakeValue: {x: 2, y: -3, z: -1}
+      inited: 1
+  IIJJJJIJJIJJJJIJJIIJJJIIJIJJIIIIJJIIJJJIJIJIJII:
+    Enabled:
+      cryptoKey: 0
+      hiddenValue: 0
+      fakeValue: 0
+      fakeValueChanged: 0
+      inited: 0
+    RightWeapon: {fileID: 0}
+    LeftWeapon: {fileID: 0}
+    RightMuzzle:
+      enabled: 1
+      transform: {fileID: 0}
+      meshRenderer: {fileID: 0}
+    LeftMuzzle:
+      enabled: 1
+      transform: {fileID: 0}
+      meshRenderer: {fileID: 0}
+    Toogle: 0
+  IJIIJJIIJJIIJIJIJJJIJIJIIJJIIJJIJJIIIIIJJIJJJIJ:
+    Active: 0
+    HidePrefab: {fileID: 0}
+    List:
+    - Duration: 1
+      Position: {x: 0.2, y: -0.2, z: 0.1}
+      Rotation: {x: -45, y: -60, z: 0}
+    DefaultPosition: 0
+  JIIIIJIJIIJIIIIIJJIIIJJIJJIIIIIJJJJJJIIIIIIJJJJ:
+    Enabled: 0
+    Target: {fileID: 0}
+    Counters: []
+  IJJJIJIIIJIIJIJIJJIIIIJIJJJIJJIIIJJIIJIJIIIJJJI: []
+  JJIIJIJJIJJIJIJJIJIJJIJJIJIJIIIJJIIJIIJIIJIJIIJ:
+    Enable: 0
+    DoubleWeapon: 0
+    Prefabs: []
+  JIIIJIJJIIIJIIJIJIJIJIIJIJIJJIJJJIJIIJIIIJJJIJI:
+    Enabled: 0
+    Prefab:
+    Position: {x: 0, y: 0, z: 0}
+    Force: 150
+  JIIIJJIIIJIJIJJIJIIJIJJIJIIJJIJIIIIJIJJIJJJIJJI:
+    enabled: 0
+    transform: {fileID: 0}
+    meshRenderer: {fileID: 0}
+  IJIIIJJJIJIJJJJIJJIIJJIIIIIJJJIJIJIJJJIIIIJIIJJ: {fileID: 11409266}
+  JJIJJJIJJIIJIJJJIJJIJJJIIIIIJJJIJIIJIJJJJJIIIJI:
+    cryptoKey: 68
+    hiddenValue: 86
+    fakeValue: 1
+    fakeValueChanged: 0
+    inited: 1
+  JJIJJIIIIJJJIIIJJIJJJIIJIIJIIIIIJJIJIJIIJIJJJIJ: []
+  JJJIIIJJJJJIJJIJJIJJIIIJJIIJIIJJIIJJIIIJJIIIIII: []
+  IJJJJIJJIJJJIIJIJJJIJIJIIIIIIJIJJIJIIIJJJIIJJJI: {fileID: 11461526}
+--- !u!114 &11461526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c2ae071fefefcdf10b2f3589b70b008, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

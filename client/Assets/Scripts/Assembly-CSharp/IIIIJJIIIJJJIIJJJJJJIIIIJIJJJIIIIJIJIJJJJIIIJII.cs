@@ -1,0 +1,73 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Events;
+
+public static class IIIIJJIIIJJJIIJJJJJJIIIIJIJJJIIIIJIJIJJJJIIIJII
+{
+	[JIJIJJIJIJJJIIIIJIJJIJIJJIJJIIIJJJIIJIJIJJJIIJJ(IIIIJJJJIJIJJJIJJIIIIJJIIIJIIJJJIJIIJJIJJJJIIJJ.No)]
+	public static List<Type> IIIJIIIIIJIIIJJJJJIJJIIIIJIJIIJJJIIIJJJIJJIJIJI = new List<Type>
+	{
+		typeof(object),
+		typeof(UnityEngine.Object),
+		typeof(Vector2),
+		typeof(Vector3),
+		typeof(Vector4),
+		typeof(Quaternion),
+		typeof(Color),
+		typeof(Ray),
+		typeof(Bounds),
+		typeof(Ray2D),
+		typeof(Time),
+		typeof(GameObject),
+		typeof(Component),
+		typeof(Behaviour),
+		typeof(Transform),
+		typeof(Resources),
+		typeof(TextAsset),
+		typeof(Keyframe),
+		typeof(AnimationCurve),
+		typeof(AnimationClip),
+		typeof(MonoBehaviour),
+		typeof(ParticleSystem),
+		typeof(SkinnedMeshRenderer),
+		typeof(Renderer),
+		typeof(WWW),
+		typeof(List<int>),
+		typeof(Action<string>),
+		typeof(Debug)
+	};
+
+	[JJIJJIJJJJJIJIIJJJIJIJIIJIIIJJIJJJJIJIJJJJJJJII]
+	public static List<Type> IIIIJJJIIJIJIIJIJIJIIIIJJIJJJIJJJIIJIJJJJJIJJII = new List<Type>
+	{
+		typeof(Action),
+		typeof(Func<double, double, double>),
+		typeof(Action<string>),
+		typeof(Action<double>),
+		typeof(UnityAction),
+		typeof(IEnumerator)
+	};
+
+	[IJIIJIIIIJJJIIJJIJIJJJJJIIJJJIJJJIJJJIIIIIJJJII]
+	public static List<List<string>> IIJJJIJJIIIIIJIJJJIIJIIIIIIJJJJIJIJIJIIIJJJJJII = new List<List<string>>
+	{
+		new List<string> { "UnityEngine.WWW", "movie" },
+		new List<string> { "UnityEngine.Texture2D", "alphaIsTransparency" },
+		new List<string> { "UnityEngine.Security", "GetChainOfTrustValue" },
+		new List<string> { "UnityEngine.CanvasRenderer", "onRequestRebuild" },
+		new List<string> { "UnityEngine.Light", "areaSize" },
+		new List<string> { "UnityEngine.AnimatorOverrideController", "PerformOverrideClipListCleanup" },
+		new List<string> { "UnityEngine.Application", "ExternalEval" },
+		new List<string> { "UnityEngine.GameObject", "networkView" },
+		new List<string> { "UnityEngine.Component", "networkView" },
+		new List<string> { "System.IO.FileInfo", "GetAccessControl", "System.Security.AccessControl.AccessControlSections" },
+		new List<string> { "System.IO.FileInfo", "SetAccessControl", "System.Security.AccessControl.FileSecurity" },
+		new List<string> { "System.IO.DirectoryInfo", "GetAccessControl", "System.Security.AccessControl.AccessControlSections" },
+		new List<string> { "System.IO.DirectoryInfo", "SetAccessControl", "System.Security.AccessControl.DirectorySecurity" },
+		new List<string> { "System.IO.DirectoryInfo", "CreateSubdirectory", "System.String", "System.Security.AccessControl.DirectorySecurity" },
+		new List<string> { "System.IO.DirectoryInfo", "Create", "System.Security.AccessControl.DirectorySecurity" },
+		new List<string> { "UnityEngine.MonoBehaviour", "runInEditMode" }
+	};
+}

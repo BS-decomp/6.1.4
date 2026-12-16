@@ -1,0 +1,6 @@
+public enum IJJJIIIIIJIIIIJIIIJIJJJIIJIJIJIIIJJJJIJJIIIJIJJ
+{
+	Code = 0,
+	Eval = 1,
+	Text = 2
+}
