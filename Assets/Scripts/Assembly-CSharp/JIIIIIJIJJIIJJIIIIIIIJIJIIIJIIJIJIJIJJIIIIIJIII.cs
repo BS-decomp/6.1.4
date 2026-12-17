@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+public static class JIIIIIJIJJIIJJIIIIIIIJIJIIIJIIJIJIJIJJIIIIIJIII
+{
+	[JIJIJJIJIJJJIIIIJIJJIJIJJIJJIIIJJJIIJIJIJJJIIJJ(IIIIJJJJIJIJJJIJJIIIIJJIIIJIIJJJIJIIJJIJJJJIIJJ.No)]
+	public static List<Type> IIIJIIIIIJIIIJJJJJIJJIIIIJIJIIJJJIIIJJJIJJIJIJI
+	{
+		get
+		{
+			return IJJJIIIIIIIIIJJJIJIJIIJJIJJIIJIIJJIJIIIIJIJJJJI();
+		}
+	}
+
+	public static List<Type> IJJJIIIIIIIIIJJJIJIJIIJJIJJIIJIIJJIJIIIIJIJJJJI()
+	{
+		List<Type> list = new List<Type>();
+		list.Add(typeof(WaitForSeconds));
+		list.Add(typeof(WWW));
+		return list;
+	}
+}

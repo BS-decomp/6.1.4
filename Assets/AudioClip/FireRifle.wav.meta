@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 207020f6b88baf6459a36fc9c07b8f74
+timeCreated: 1797397865
+licenseType: Free
+AudioImporter:
+  serializedVersion: 4
+  name:
+  format: 2
+  quality: 0
+  stream: 1
+  3D: 1
+  forceToMono: 0
+  useHardware: 0
+  loopable: 0
+  output:
+    previewData: []
+    importedType: 0
+  userData:

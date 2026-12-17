@@ -1,0 +1,441 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 479954}
+  - 114: {fileID: 11409266}
+  m_Layer: 0
+  m_Name: StickersManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &479954
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!114 &11409266
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30867cf9c12d14caff0a3f63e6454417, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  JIJIJIIIIJJIIIJIIIJIIIIJJIJJJIIJIIIIJIJJJIIIIJI: 00000000000000000000000000000000000000000100000001000000010000000100000002000000020000000000000001000000000000000000000002000000020000000100000002000000020000000100000002000000020000000200000001000000020000000200000001000000020000000100000000000000000000000100000001000000010000000200000002000000020000000200000002000000020000000200000002000000020000000200000002000000010000000200000002000000010000000000000002000000010000000200000002000000000000000200000002000000020000000100000002000000020000000000000001000000
+  JIJIJIIJIJIJJIIJJJJJIIJIJIJJJIIIIIJIJIJIJIJJJJJ:
+  - cryptoKey: -1311554714
+    hiddenValue: -1311554714
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -932096156
+    hiddenValue: -932096155
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 809850014
+    hiddenValue: 809850012
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 666400544
+    hiddenValue: 666400547
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -1472445604
+    hiddenValue: -1472445608
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1762011816
+    hiddenValue: 1762011821
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 774561732
+    hiddenValue: 774561730
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -1361033228
+    hiddenValue: -1361033229
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1496052462
+    hiddenValue: 1496052454
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -2088138112
+    hiddenValue: -2088138103
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -910617608
+    hiddenValue: -910617614
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1514279786
+    hiddenValue: 1514279777
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -926960108
+    hiddenValue: -926960104
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -445019128
+    hiddenValue: -445019131
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -4046582
+    hiddenValue: -4046588
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -368616148
+    hiddenValue: -368616157
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1843211332
+    hiddenValue: 1843211348
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -12886110
+    hiddenValue: -12886093
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -690623680
+    hiddenValue: -690623662
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1052380030
+    hiddenValue: 1052380013
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 456902504
+    hiddenValue: 456902524
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1297226006
+    hiddenValue: 1297225987
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 227859288
+    hiddenValue: 227859278
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -938895906
+    hiddenValue: -938895927
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 925135350
+    hiddenValue: 925135342
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1224867408
+    hiddenValue: 1224867401
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 192211672
+    hiddenValue: 192211650
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1984180800
+    hiddenValue: 1984180827
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 2077395172
+    hiddenValue: 2077395192
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 745828056
+    hiddenValue: 745828037
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 53655670
+    hiddenValue: 53655656
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -425571340
+    hiddenValue: -425571349
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -64738410
+    hiddenValue: -64738378
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1218843308
+    hiddenValue: 1218843277
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -99453094
+    hiddenValue: -99453064
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -1102725690
+    hiddenValue: -1102725659
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -956869362
+    hiddenValue: -956869334
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 2041105966
+    hiddenValue: 2041105931
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 462889330
+    hiddenValue: 462889300
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 707861546
+    hiddenValue: 707861517
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 165471912
+    hiddenValue: 165471872
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 231810284
+    hiddenValue: 231810245
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -1879456630
+    hiddenValue: -1879456608
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -394200836
+    hiddenValue: -394200873
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -514280
+    hiddenValue: -514252
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 930917678
+    hiddenValue: 930917635
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1504426408
+    hiddenValue: 1504426374
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -2062298604
+    hiddenValue: -2062298565
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -1488091962
+    hiddenValue: -1488091914
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -2026433712
+    hiddenValue: -2026433695
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 927914392
+    hiddenValue: 927914410
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -699095866
+    hiddenValue: -699095819
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1880588114
+    hiddenValue: 1880588134
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 105039070
+    hiddenValue: 105039083
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -1186996040
+    hiddenValue: -1186996082
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -168580166
+    hiddenValue: -168580211
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1280125900
+    hiddenValue: 1280125940
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1738490352
+    hiddenValue: 1738490313
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: -1381630010
+    hiddenValue: -1381629956
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 1777763732
+    hiddenValue: 1777763759
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 571397530
+    hiddenValue: 571397542
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 880939412
+    hiddenValue: 880939433
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 323561088
+    hiddenValue: 323561150
+    fakeValue: 0
+    inited: 1
+  - cryptoKey: 829797282
+    hiddenValue: 829797277
+    fakeValue: 0
+    inited: 1
+  IJIIJJJIJJIIIJIJIJIIIIJIJIJIIJIIJJIIIJJJIIJIJIJ:
+  - Flask
+  - Cherry
+  - Sandwich
+  - Flask 2
+  - Fox
+  - Fox 2
+  - Lunar Wolf
+  - Conciliator
+  - Zombie
+  - I See You
+  - Pepe Frog
+  - Pixel Glasses
+  - Mystic Cat
+  - LOL
+  - Flavor
+  - Berserk
+  - SAN1C
+  - Demon Knight
+  - Escimo
+  - Turbo Killer
+  - UZI
+  - Skull
+  - 1337
+  - Eye
+  - Jester
+  - Killer
+  - Rexenator
+  - Your Death
+  - Chucky
+  - Earth
+  - Whiskers
+  - YO
+  - Spicy
+  - Treant
+  - Insignia
+  - Retrowave
+  - DIE
+  - Dude
+  - Sinister
+  - Question Yellow
+  - Question Green
+  - Question Blue
+  - Teddy
+  - Blue Knuckles
+  - Red Knuckles
+  - Rick
+  - Woody
+  - Wasteland
+  - Sparta
+  - Sunny Smile
+  - Husky
+  - Viking
+  - Lunar Smile
+  - Capitan The Cat
+  - Pumpkin
+  - Bird
+  - Pump King
+  - Skull The Skill
+  - Venom
+  - Just A Car
+  - Raccoon
+  - BADSANTA
+  - Electro
+  - Knight
+  JJIIJJIJJIJJIJJIIIIIJJIIJJJIJJIJJIJJJIJIJIIIJII:
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0

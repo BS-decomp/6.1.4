@@ -1,0 +1,145 @@
+using System.Collections.Generic;
+using ExitGames.Client.Photon;
+
+public class IIIJJIJIIJJIJIJIJIIIIJJIIIIIIJIIIIIIIJIJJIIJIJJ : IJIIIJJIJIJIIIJJJJJJJJJJIIIIJJIJJJIJIIIIJJJIIJI, IJIJIIJIIIJJIIJIJJIJIJJIJIJIJJJJJJIJIJJIIJJJIIJ
+{
+	public virtual void OnLeftRoom()
+	{
+	}
+
+	public virtual void OnPhotonInstantiate(IJJIJJIIJIJIIIJJIIIIIIJJJIJIJIIIIIJIJIJIJIIIIII JIJJIIIIJIJIIJJIIIJIIIJJJIIJIIIIJJJIIJIJJIJIJII)
+	{
+	}
+
+	public virtual void OnPhotonJoinRoomFailed(object[] IJJJJIIJJIIIIJJIJJJIJIJIIIIIIJJIIJJIJIIIJIJIJIJ)
+	{
+	}
+
+	public virtual void OnDisconnectedFromPhoton()
+	{
+	}
+
+	public virtual void OnPhotonRandomJoinFailed(object[] IJJJJIIJJIIIIJJIJJJIJIJIIIIIIJJIIJJIJIIIJIJIJIJ)
+	{
+	}
+
+	public virtual void OnMasterClientSwitched(IIIIIJJJJIJIJJJIJJIJIJIIIJJJIJJIJIJJJJIJJIIJJII IJJJIJJIJJIIJJJIJJIIJIIIIIIIIIIIJIJIIIJJJJJJJJI)
+	{
+	}
+
+	public virtual void OnPhotonPlayerPropertiesChanged(object[] IIIJJJJIIIJIJJIJIIJIJJJIJJJIJIJJJIIIJIIJIJIIIJI)
+	{
+	}
+
+	public virtual void OnCustomAuthenticationFailed(string JIIIIIJJIIIIJJJJIIIIJIJJJIJJIJIIJJIIIJIJJIIIIII)
+	{
+	}
+
+	public virtual void IJIJJJJJJIJJJJJIIJIIJJIJJJIJJJIIJJJIIIJJJJIIIII()
+	{
+	}
+
+	public virtual void OnFailedToConnectToPhoton(DisconnectCause IIJIJIJIIJIIJIIIIJIJIJIJJIIIIJJIIIIJIIJIJIIJIII)
+	{
+	}
+
+	public virtual void OnPhotonCreateRoomFailed(object[] IJJJJIIJJIIIIJJIJJJIJIJIIIIIIJJIIJJIJIIIJIJIJIJ)
+	{
+	}
+
+	public virtual void IIIIJIJIIIIIIIIIIJIJIJIIIJIJIJJJIIJIIIJIJIIJJJI(object[] IJJJJIIJJIIIIJJIJJJIJIJIIIIIIJJIIJJIJIIIJIJIJIJ)
+	{
+	}
+
+	public virtual void OnOwnershipRequest(object[] IIIJIIJJIJIIIIIJIIJJIIJIIIIJIJIIJJJJIJJJIJIJJIJ)
+	{
+	}
+
+	public virtual void OnCreatedRoom()
+	{
+	}
+
+	public virtual void OnReceivedRoomListUpdate()
+	{
+	}
+
+	public virtual void OnJoinedRoom()
+	{
+	}
+
+	public virtual void OnLeftLobby()
+	{
+	}
+
+	public virtual void OnPhotonCustomRoomPropertiesChanged(Hashtable JJIJIIJJIJIJIJJIIJIJJIJJJIIIJJIJJJIIIIJIIJJJJJI)
+	{
+	}
+
+	public virtual void OnConnectedToMaster()
+	{
+	}
+
+	public virtual void OnPhotonMaxCccuReached()
+	{
+	}
+
+	public virtual void OnLobbyStatisticsUpdate()
+	{
+	}
+
+	public virtual void OnJoinedLobby()
+	{
+	}
+
+	public virtual void OnConnectionFail(DisconnectCause IIJIJIJIIJIIJIIIIJIJIJIJJIIIIJJIIIIJIIJIJIIJIII)
+	{
+	}
+
+	public virtual void OnCustomAuthenticationResponse(Dictionary<string, object> IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI)
+	{
+	}
+
+	public virtual void IIIJIIIIJJJJIJIIIIJIJIJJIJJJJJIIJIIJJJJIJIJJJJJ()
+	{
+	}
+
+	public virtual void IJIIIJJJJJJIIJIIIJJIIIIIJJJIJIJJIJJIJJJIIIIJJJJ(IIIIIJJJJIJIJJJIJJIJIJIIIJJJIJJIJIJJJJIJJIIJJII IJJIJJIIJIIJIIJJJJJJJJIJJJJJIJJIIJJIJJJIIJJJJII)
+	{
+	}
+
+	public virtual void IJIJJJJJJJJJIJIJJIJJJIIJIIIJIJIIJIIJJJIIIJJJJII(object[] IJJJJIIJJIIIIJJIJJJIJIJIIIIIIJJIIJJIJIIIJIJIJIJ)
+	{
+	}
+
+	public virtual void OnConnectedToPhoton()
+	{
+	}
+
+	public virtual void OnPhotonPlayerDisconnected(IIIIIJJJJIJIJJJIJJIJIJIIIJJJIJJIJIJJJJIJJIIJJII IJJIJJIIJIIJIIJJJJJJJJIJJJJJIJJIIJJIJJJIIJJJJII)
+	{
+	}
+
+	public virtual void OnPhotonPlayerConnected(IIIIIJJJJIJIJJJIJJIJIJIIIJJJIJJIJIJJJJIJJIIJJII IIJJJJIIIJIJJJIIJJIJJIIJJIIJJIJIIIJJIJJJJJJIJII)
+	{
+	}
+
+	public virtual void JJIIIIIJJJIJIJJJJIIIIIIIJIJIIIJIJJIJJJJIIJJIJII(string JIIIIIJJIIIIJJJJIIIIJIJJJIJJIJIIJJIIIJIJJIIIIII)
+	{
+	}
+
+	public virtual void IIIIIJIJJJJJJJIIJJIJJIJIIIJIJIIJIJJIIIIJJJIIJJI()
+	{
+	}
+
+	public virtual void IIIIJJJIIJJJJIIJIJJJIJIIJIJIIIIJIIJIJJJIJJJJIJJ(object[] JJIIIJJIJIIIJIJJJIIIIIIJJJJJJIJJIIIIJJIJJIJIIIJ)
+	{
+	}
+
+	public virtual void OnWebRpcResponse(OperationResponse IIIJIJIIIJIIJJJJIJJJIJIIJJIIIIJJIIJIJJJIIIJJIJJ)
+	{
+	}
+
+	public virtual void OnUpdatedFriendList()
+	{
+	}
+}

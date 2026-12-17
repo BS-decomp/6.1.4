@@ -1,0 +1,5 @@
+using System;
+
+public class JIJJIIIJIIIJIIIIJJIIJIIJIJIJIIIJJIIIIIIJIIIIJJI : Attribute
+{
+}

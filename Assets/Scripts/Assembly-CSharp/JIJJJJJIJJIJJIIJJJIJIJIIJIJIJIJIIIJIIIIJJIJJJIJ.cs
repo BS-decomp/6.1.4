@@ -1,0 +1,131 @@
+using UnityEngine;
+using UnityEngine.Events;
+
+[AddComponentMenu("")]
+public abstract class JIJJJJJIJJIJJIIJJJIJIJIIJIJIJIJIIIJIIIIJJIJJJIJ : MonoBehaviour
+{
+	protected const string JJJIIJJJIJIJIIIJIJIJJJJIJJJIIJJIIJJIJIJIJIJIJJI = "Anti-Cheat Toolkit Detectors";
+
+	protected const string IJJIIJJJJJIJIJIIIIIIIJIIIJIJJJJJJJJIIJJJJJIIIJI = "Code Stage/Anti-Cheat Toolkit/";
+
+	protected const string IJJJJIIIJIIIJIJIJIIIIIJIJJJIIJIJIIJJJJJJIIIIIJJ = "GameObject/Create Other/Code Stage/Anti-Cheat Toolkit/";
+
+	protected static GameObject JJIJIJIIJIJJIIIIIJJJJJJJIIJIIJIJJJJJIJIJIIIJIJJ;
+
+	[Tooltip("Automatically start detector. Detection Event will be called on detection.")]
+	public bool IIIIIIIJJJIIJIJIIIJJJJIIIIJIIJJIJIIJIJJIIJJJIJI = true;
+
+	[Tooltip("Detector will survive new level (scene) load if checked.")]
+	public bool JIIIIJJIIJIIJIIIJIJJIIIIJJJJIJJIIJIIIIIIIJJJJJI = true;
+
+	[Tooltip("Automatically dispose Detector after firing callback.")]
+	public bool JJJJIIJIIIIJJIIIIJJIJIJIIIIIIJJJJIJIJIJJIJJIIIJ = true;
+
+	[SerializeField]
+	protected UnityEvent detectionEvent;
+
+	protected UnityAction JIIJJIIIJIIJIIJJJJJJIJIIIJIJJIJIIJJJJIIJIIIJJJI;
+
+	[SerializeField]
+	protected bool detectionEventHasListener;
+
+	protected bool JJJIJJJJIIJIIIIJIJJJIIJJJJIIJJJIIIIJIJIJJIJJJII;
+
+	protected bool JIJIJIJIJIIIJIIJJJIJJJIIJJJJJIIJJJJIIIJJJJJIJII;
+
+	private void Start()
+	{
+		if (JJIJIJIIJIJJIIIIIJJJJJJJIIJIIJIJJJJJIJIJIIIJIJJ == null && base.gameObject.name == "Anti-Cheat Toolkit Detectors")
+		{
+			JJIJIJIIJIJJIIIIIJJJJJJJIIJIIJIJJJJJIJIJIIIJIJJ = base.gameObject;
+		}
+		if (IIIIIIIJJJIIJIJIIIJJJJIIIIJIIJJIJIIJIJJIIJJJIJI && !JIJIJIJIJIIIJIIJJJIJJJIIJJJJJIIJJJJIIIJJJJJIJII)
+		{
+			IIJIJIJJIIIIIJIIJJJIJIIIIIIJJJIJIJJIJIIIJJIIIJJ();
+		}
+	}
+
+	private void OnEnable()
+	{
+		if (JIJIJIJIJIIIJIIJJJIJJJIIJJJJJIIJJJJIIIJJJJJIJII && (detectionEventHasListener || JIIJJIIIJIIJIIJJJJJJIJIIIJIJJIJIIJJJJIIJIIIJJJI != null || JIIJJIIJJIIJJJJIJJIJJIIIIJJJIJJIIIIIIIIJIIIJIJI()))
+		{
+			JJIJIIIIJJJJJIIJJIIJJIJJJJJIIIJIIIIIIJJJJJJJJJI();
+		}
+	}
+
+	private void OnDisable()
+	{
+		if (JIJIJIJIJIIIJIIJJJIJJJIIJJJJJIIJJJJIIIJJJJJIJII)
+		{
+			IJJJJJJIJJJJJJIJIJJJIJIJIIIIIIIIJJIJJIIJJJJIIIJ();
+		}
+	}
+
+	private void OnApplicationQuit()
+	{
+		IJIIIJJJIJIIJJIJIIIIJJIIIIIJIIIJJJJJJJJJIJJJIII();
+	}
+
+	protected virtual void OnDestroy()
+	{
+		IIIIIIIIJIIJIIIJJIJIJJIJIIIIJIJIJJIIIJIJIIJJIIJ();
+		if (base.transform.childCount == 0 && GetComponentsInChildren<Component>().Length <= 2)
+		{
+			Object.Destroy(base.gameObject);
+		}
+		else if (base.name == "Anti-Cheat Toolkit Detectors" && GetComponentsInChildren<JIJJJJJIJJIJJIIJJJIJIJIIJIJIJIJIIIJIIIIJJIJJJIJ>().Length <= 1)
+		{
+			Object.Destroy(base.gameObject);
+		}
+	}
+
+	protected virtual bool IIIIIIIJIIIJJIIIJIIJJIJIIJJJJJJJJIJJIJJJJJJIIJJ(JIJJJJJIJJIJJIIJJJIJIJIIJIJIJIJIIIJIIIIJJIJJJIJ IJIJIJIJJIJIJIJJIJJIJJJIJJIIJJIJJJJIJJIJJIJJIII, string JIIJIJIJIJIIJIIIIJIIIIIIIJJJJJIJJIJIIIJJIIIIJIJ)
+	{
+		if (IJIJIJIJJIJIJIJJIJJIJJJIJJIIJJIJJJJIJJIJJIJJIII != null && IJIJIJIJJIJIJIJJIJJIJJJIJJIIJJIJJJJIJJIJJIJJIII != this && IJIJIJIJJIJIJIJJIJJIJJJIJJIIJJIJJJJIJJIJJIJJIII.JIIIIJJIIJIIJIIIJIJJIIIIJJJJIJJIIJIIIIIIIJJJJJI)
+		{
+			Debug.LogWarning("[ACTk] " + base.name + ": self-destroying, other instance already exists & only one instance allowed!", base.gameObject);
+			Object.Destroy(this);
+			return false;
+		}
+		Object.DontDestroyOnLoad(base.gameObject);
+		return true;
+	}
+
+	protected virtual void IJIIIJJJIJIIJJIJIIIIJJIIIIIJIIIJJJJJJJJJIJJJIII()
+	{
+		Object.Destroy(this);
+	}
+
+	protected virtual bool JIIJJIIJJIIJJJJIJJIJJIIIIJJJIJJIIIIIIIIJIIIJIJI()
+	{
+		return false;
+	}
+
+	internal virtual void JJIIIJJIJJIIJJIJIIJIJJJIIJIIJJIJIJIIIJJIJIIJJJI()
+	{
+		if (JIIJJIIIJIIJIIJJJJJJIJIIIJIJJIJIIJJJJIIJIIIJJJI != null)
+		{
+			JIIJJIIIJIIJIIJJJJJJIJIIIJIJJIJIIJJJJIIJIIIJJJI();
+		}
+		if (detectionEventHasListener)
+		{
+			detectionEvent.Invoke();
+		}
+		if (JJJJIIJIIIIJJIIIIJJIJIJIIIIIIJJJJIJIJIJJIJJIIIJ)
+		{
+			IJIIIJJJIJIIJJIJIIIIJJIIIIIJIIIJJJJJJJJJIJJJIII();
+		}
+		else
+		{
+			IIIIIIIIJIIJIIIJJIJIJJIJIIIIJIJIJJIIIJIJIIJJIIJ();
+		}
+	}
+
+	protected abstract void IIJIJIJJIIIIIJIIJJJIJIIIIIIJJJIJIJJIJIIIJJIIIJJ();
+
+	protected abstract void IIIIIIIIJIIJIIIJJIJIJJIJIIIIJIJIJJIIIJIJIIJJIIJ();
+
+	protected abstract void IJJJJJJIJJJJJJIJIJJJIJIJIIIIIIIIJJIJJIIJJJJIIIJ();
+
+	protected abstract void JJIJIIIIJJJJJIIJJIIJJIJJJJJIIIJIIIIIIJJJJJJJJJI();
+}

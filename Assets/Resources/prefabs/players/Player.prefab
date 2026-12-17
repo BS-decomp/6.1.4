@@ -1,0 +1,1468 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &147589
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 461526}
+  - 143: {fileID: 14354010}
+  - 114: {fileID: 11419550}
+  - 114: {fileID: 11484216}
+  - 114: {fileID: 11443158}
+  - 114: {fileID: 11431434}
+  - 82: {fileID: 8270521}
+  - 82: {fileID: 8296012}
+  - 114: {fileID: 11477035}
+  m_Layer: 0
+  m_Name: Player
+  m_TagString: Player
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!1 &179954
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 403859}
+  - 20: {fileID: 2069566}
+  - 81: {fileID: 8188124}
+  - 114: {fileID: 11424449}
+  - 114: {fileID: 11491323}
+  - 114: {fileID: 11469143}
+  m_Layer: 0
+  m_Name: FPSCamera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &109266
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 459786}
+  - 20: {fileID: 2034467}
+  - 114: {fileID: 11472700}
+  m_Layer: 0
+  m_Name: WeaponCamera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &105782
+GameObject:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_Component:
+  - 4: {fileID: 469857}
+  - 65: {fileID: 6544804}
+  - 54: {fileID: 5455190}
+  - 114: {fileID: 11476054}
+  m_Layer: 30
+  m_Name: Trigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &461526
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 403859}
+  - {fileID: 469857}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+--- !u!143 &14354010
+CharacterController:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Height: 1.49
+  m_Radius: 0.3
+  m_SlopeLimit: 45
+  m_StepOffset: 0.3
+  m_SkinWidth: 0.0799908
+  m_MinMoveDistance: 0
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &11419550
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d61c9f0f7d3962966d58e1ccd1b34e70, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  JIJIIIJIIIIJIIIIIJJIIJIIJIJJJJJIIIIIJJIIIJJIJIJ: 0
+  IIJIJJJIIIJJJIIJIIIIJJIJIJIIIIIJIIJIIJJIJJJIJJJ:
+  - TypeName: vp_FPController
+    Name: Default
+    TextAsset: {fileID: 0}
+    StatesToBlock:
+  JJIJJIIJIIIJIIIIJJJIIJJIIJJIJJJJJIJIJIIJIJIJIJJ: []
+  IJJJJJIJJJJIIIIIIJJJIJIIJIJJIIJJJJJJJIIIJIIIJJJ: []
+  IIJJJJJIIIIIJIIIJJJIJJIIJJJJJIJIJJIJJIJIJJIIIJI: []
+  JIJIIIIJJJIIJJJJIIJJJJJIIJIJJJIJIIJIIIJIJJIIJJI: []
+  IJIJJIJIJIIIIJJIJIJJJIIIJJJJIIIIIJIIIIJJJIJJJII: []
+  IIIIJJIJJJIIJJIIIIJJJJIJIJJJJIIJIJIJIJIJJIJIJJI: {fileID: 11424449}
+  JJJJJJIJIIIJJJIIIJJIIJIIIJJIIIJJIJIIIJIIIJIIJII: {fileID: 0}
+  IIIJIJJJIIJJJIJJJJIIJIIJIIIIIIIJJJIJJJJIJIIIJIJ:
+    defaultValue: 0.18
+    hiddenValue: 8.18
+    randomValue: 8
+    inited: 1
+  IIJIIJIJJIJJJIJIJIJJJIIJIJIJIJJJIJJIIIIJJIIJIIJ:
+    defaultValue: 0.17
+    hiddenValue: 8.17
+    randomValue: 8
+    inited: 1
+  IIIIIIIIIJIIJIJIIIJIJJIJIJJIIJIJIJJJJJIIIJIJJII:
+    defaultValue: 0.9
+    hiddenValue: 8.9
+    randomValue: 8
+    inited: 1
+  JJIIJJJJIJIJJIIIJJJJIJIIIIJIIIJJIJJIJIJIJJJJIJJ:
+    defaultValue: 0.35
+    hiddenValue: 8.35
+    randomValue: 8
+    inited: 1
+  IJIIJIJJJIIJJIJIJIJIJJJIJJIIJIIJIJIJJJJIJIIIIIJ:
+    defaultValue: 1
+    hiddenValue: 9
+    randomValue: 8
+    inited: 1
+  IIIIJIIIIIIIIIIJIIIIIIIJJIJJIJJIIIJIIIJJJIJIJII:
+    defaultValue: 1
+    hiddenValue: 9
+    randomValue: 8
+    inited: 1
+  IJJJJIIJJIJJJIIJJIIJIIJJJJJIJIJIJIIIJJIJJIJJJJI:
+    cryptoKey: 0
+    hiddenValue: 0
+    fakeValue: 0
+    fakeValueChanged: 0
+    inited: 0
+  JIIJJJIJJJIJIJJJJJIJIIJIIJJJJJIJJJIJJJJIJIJIJII:
+    defaultValue: 0.15
+    hiddenValue: 3.15
+    randomValue: 3
+    inited: 1
+  JJIJJJIJJIIIIJIJIJJIJIJIIIJIJIIIIJIIIJIIJJIJJIJ:
+    defaultValue: 1.1
+    hiddenValue: 4.1
+    randomValue: 3
+    inited: 1
+  IJJJJIIJJIIIIIIJIIIJJIIJIIJJIJIJIIIJJJIIJIIIIIJ:
+    cryptoKey: 158
+    hiddenValue: 190
+    fakeValue: 0
+    fakeValueChanged: 0
+    inited: 1
+  IJIIJIIIJJIJIIIIJJIJIIJIIIIIJJIIIIIIJIJJJJIJIJJ:
+    defaultValue: 1.05
+    hiddenValue: 9.05
+    randomValue: 8
+    inited: 1
+  JIJIIJJJIJIJIJIIIJJIJIIIIIJIJIJJIJIJJIJJIJJJJII:
+    defaultValue: 0.2
+    hiddenValue: 8.2
+    randomValue: 8
+    inited: 1
+  JIIIIJJIJJJJIJJIIJIJIJJJJJIIIIIIIJIJJIJJIJJJIJJ:
+    defaultValue: 45
+    hiddenValue: 53
+    randomValue: 8
+    inited: 1
+  JIJJIIJJIJIJJJJJIIIIIJIJIJJIJIJIIJJIIIIIJIJIIJI:
+    defaultValue: 0.15
+    hiddenValue: 8.15
+    randomValue: 8
+    inited: 1
+  JJIJIIIIJJJJIIIJJJIJJIJIIJJIJIJJIIIJJIJIJJIJJIJ:
+    defaultValue: 0
+    hiddenValue: 8
+    randomValue: 8
+    inited: 1
+  JIIJJIIIJIIJIIJIIJIIIIJJJIJIIJIIJIIIJIIJJJJJIJJ:
+    defaultValue: 0
+    hiddenValue: 8
+    randomValue: 8
+    inited: 1
+  JJIJIIJIIJJJIJJIIIJJIIIIJJJIJJIIJIIJIIIJJIIJJJJ: 0
+--- !u!114 &11484216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd54e1a01c3d863d41fb853cd0ae14cf, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  JJIIIIJIJIJIJJIIJJIJIIIJJJJIIIIIIIJJIJIIIIIIIIJ:
+    cryptoKey: 1715711435
+    hiddenValue: 1715711535
+    fakeValue: -1715711335
+    inited: 1
+  IIJJJIIIIJJJIJIIIIJIIJIJIIJIJIJJJJJJIIJIJIIJIJJ: 0
+  IIIIJIIJIIIJIIIJJJIIIJIJJIJIJJJIJJJIIIJIIIJIIIJ:
+    cryptoKey: -1119960602
+    hiddenValue:
+      b1: 10
+      b2: 144
+      b3: 6
+      b4: 131
+    fakeValue: 0
+    inited: 1
+  IJJJJJJJJJJJJIIJIIIIJJIIJJIIIJIJIIIIIJJJIIJJIII: 1
+  IJIIJIIJJIIJIJIJIIIIIJJJIJIIIIIJJIIJJJJIJJJJJJI: 0
+  JJIIJJJJIIJJJIIJJIJIIIJIJJIIJIJJJIIJIIIJJIIJIII: 1
+  IIIJJIIIIIJIIJIJJIJJJIJIJIJJIJIIJIJJIIIIJJIJIJJ: 1
+  JJJIIIIIIJIJJJIIJIIIIJJIIJIIIIJIJJJJIIJIIJJJIJJ: 0
+  JJIIJJJIIIJJJJIJIJJIIIJJIIIIJIIJIIIJIJJJJJJIJIJ: 0
+  IJJIJJJJJJJIIJJJIIJIIJJJIIJIJIJIJIIJIJJIIIIJIII:
+    cryptoKey: -1730433312
+    hiddenValue: -1730433312
+    fakeValue: 0
+    inited: 1
+  JJIIJJJJJIIJJIIJJJJIIJJIJJJJJIIIIJIJIIJIIIIJJIJ: 0
+  IJIJJJIJIIJJJIJIIIJJIJJJIJJIIIIJIJJIJIJIIJJJJJJ:
+    cryptoKey: 1757044562
+    hiddenValue: 1757044662
+    fakeValue: -1757044462
+    inited: 1
+  IIJIIJIJIIJIIIIIJJIIIJJJJJJJJJJJJJJJJIJJIJIJIII: 0
+  JIJIJJIJIJJJJJIIIJIIIIIJIJIJJIJIIIJJIJJIIJIJIJJ: 0
+  IJJJIIJIIJIJJIIJJJIJJIJJJIIIJIJJIJJJJIJJIIJJIJJ: 0
+  JIJIJIIJJJJJIIIIIJJIIIJIIIIIIJJIJIIIJIIIIJIIIJI: 0
+  JIJJIIIIJJJJJJJIJIJIIIIIIJIIJJIIJIIJIJIIIIJIJJI: {fileID: 11419550}
+  IIIIJJIJJJIIJJIIIIJJJJIJIJJJJIIJIJIJIJIJJIJIJJI: {fileID: 11424449}
+  IIIJJIIJJJJIJJIIJIJJJJIIJIIIIJIJIIIJJJIIJJJIIII: {fileID: 461526}
+  IJIJJJIIJJJJIJJIJJJIIJJIJIIIJIIIJIIJIIIJIIIIIJJ: {fileID: 2069566}
+  IIJJJIIIJIIJJIJJJIIJIIJJIJJIIIJJIIIJJJIIIIJJJJJ: {fileID: 2034467}
+  IJJJJJJIJJJJIIIJJJJIIJIIIJIJJJIIIIIIJIJIJJJJJIJ: {fileID: 11443158}
+  IIIIIIJIIJJJJIJJJJJJJJIIIIJJJIJJJIJIIJIJIJJIJJJ: {fileID: 0}
+  JIJIIIIIJIIJIIJIJJIJIJJIJJJJJIIIJIJJIJJIIJJIJJI:
+  - {fileID: 8300000, guid: 08512c14733445d4fa519285a08ce416, type: 3}
+  - {fileID: 8300000, guid: 2b5b4d61877ca92478f31abe05565fef, type: 3}
+  - {fileID: 8300000, guid: d15be0d8425c3264aa6eb7b8c567888b, type: 3}
+  JIIJIJJIIIJIIJIJIIJJJJIIIJIJJJJIIIIJIJJIIIIIIIJ: {x: 0, y: 0}
+  JJIIJIIJIIJJJIIIJJIIJJJJJJJJJIJIIJJIIJIIIIJJIJI: {x: 0, y: 0}
+  IJIJJJJIJIJIIJIJJJIIJJIJJJJJJIIIJIIIJIIIIIIJJJI: 0
+  IJIJJIJIJJIIJIIJJIJJJJIIIIJJJJIIJIJIJJIJIIIJJII: 0
+  JJJIIIIJIIIJJIIIJIJIIJIJIIJJIIJIIJJJIJJIJJIIJJI:
+    cryptoKey: -1554600830
+    hiddenValue:
+      b1: 130
+      b2: 172
+      b3: 118
+      b4: 226
+    fakeValue: 0
+    inited: 1
+  JJIIJJIIJJJIIIIJJIIIIIJJJIJIJJIJIJJIJJJIIJJIJIJ: 0
+  JJIJJJIIJIJJIIIJJIJJJJJJJIIIJIIJJIJIJIIJJJIJIIJ: 30
+  IIIIIIJIJIIIIIJIIIJIIJJJIJJIJIIJJIJIIIJIIIJJJJI: 0
+  IIIIJJIJIIJJJIJIIJJJIIJJJJJJIIJIIIJJIJJJJIJJJJI:
+    cryptoKey: 1848127376
+    hiddenValue:
+      b1: 93
+      b2: 227
+      b3: 228
+      b4: 80
+    fakeValue: 0
+    inited: 1
+  JJIJJIIIJJIJIIJIIJIIJIJIIJJIJJJJIJIIJIJJIIJIJII:
+    cryptoKey: -366128374
+    hiddenValue:
+      b1: 10
+      b2: 83
+      b3: 141
+      b4: 170
+    fakeValue: 0
+    inited: 1
+  IJJJIIJIIIIIJIJIJJIJJJJIIIIIIJIJIIIJJJJJIIJIJIJ:
+    cryptoKey: -1823089546
+    hiddenValue:
+      b1: 118
+      b2: 220
+      b3: 85
+      b4: 172
+    fakeValue: 0
+    inited: 1
+  JIIJIJIJIJIJJJJJIJIIJJJJJJJJJIJJJJIIIIIJJJJJIJI:
+    cryptoKey: 989740380
+    hiddenValue:
+      b1: 176
+      b2: 108
+      b3: 198
+      b4: 4
+    fakeValue: 0
+    inited: 1
+  IJIJIJIJJJIIJJJJIJIIJJJIJIJIJIIIIJIIIIIIJJJIJJJ: 0
+  JJJIIJJIIIJIJJJJIIIIIIIIIIJJJIJJIIJJJJIJJJIIIJJ:
+    cryptoKey: -1939549870
+    hiddenValue:
+      b1: 82
+      b2: 209
+      b3: 100
+      b4: 204
+    fakeValue: 0
+    inited: 1
+  JJIJIJIIIJJIIJIJIIJIJJIIIJIJJJIJJIJJJIIJIIJIJJJ:
+    cryptoKey: 1678941652
+    hiddenValue:
+      b1: 212
+      b2: 157
+      b3: 226
+      b4: 38
+    fakeValue: 0
+    inited: 1
+  IJJJJJIJIIIJJJIIJJJIJIIJIJIIIIIJJJIIJIJJJJJJIII: {fileID: 8270521}
+  IJJJJIJJIJJJIIJIJJJIJIJIIIIIIJIJJIJIIIJJJIIJJJI: {fileID: 11477035}
+--- !u!114 &11443158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63c2ce81932c9cc34f6fdd4d23de88a9, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  JJJIJIIJJIIIJJIJJIIJIIJJJIJIJJIJIJIJIJIJJIJJIII: 1
+  IJIJJIIJJJIJIJJIJIIIIIIIIIJIJIJIJJJJIJJIIIIIJIJ: 1
+  JIJJIJJIJJJJIJIIJJJIJJJIJIIJIJIJIIIJJJIJIIJJJJJ: 1
+  IIIJIJJIJIJJIJJJIJJJIJIJJIJJJJIIIJJJIJIJJJIIJII: 0
+  IIJIIJIJJJJJIJJJIIJIIJIJIJIIIIIIIIJIJIJJJIIJIII: 0
+  JIJJJIIIIJIIIJIIIIJIIIJJJJIJIJJJJJJIJJJIIIIIIJI: 0
+  IJJJIJJIIIJIJJIJJIIIJJJJIIIIJIIIIJJIJJJIIJJJJJI: 0
+  JJJIJJJIIIIIJJIJJIJJIJIIJJIIJJJJIJJJJIJIJJIJJJI: 0
+  IJJJIIIIJJJJJIIIJIIJJJIJIIJIJJIJIJJJJJIIIIJIIJJ:
+    Enabled: 0
+    CustomData: 0
+    ID:
+      cryptoKey: 69374228
+      hiddenValue: 69374228
+      fakeValue: 0
+      inited: 1
+    CanFire: 0
+    FireUp: 0
+    Name:
+      cryptoKey: 0000000000000000000000
+      hiddenValue:
+      fakeValue:
+      inited: 1
+    FaceDamage:
+      cryptoKey: -31108838
+      hiddenValue: -31108838
+      fakeValue: 0
+      inited: 1
+    BodyDamage:
+      cryptoKey: -1085138384
+      hiddenValue: -1085138384
+      fakeValue: 0
+      inited: 1
+    HandDamage:
+      cryptoKey: -1525774612
+      hiddenValue: -1525774612
+      fakeValue: 0
+      inited: 1
+    LegDamage:
+      cryptoKey: 124716048
+      hiddenValue: 124716048
+      fakeValue: 0
+      inited: 1
+    FireRate:
+      cryptoKey: -1137980316
+      hiddenValue:
+        b1: 100
+        b2: 204
+        b3: 43
+        b4: 188
+      fakeValue: 0
+      inited: 1
+    Accuracy:
+      cryptoKey: -1177715140
+      hiddenValue:
+        b1: 60
+        b2: 126
+        b3: 205
+        b4: 185
+      fakeValue: 0
+      inited: 1
+    FireAccuracy:
+      cryptoKey: 2051386504
+      hiddenValue:
+        b1: 136
+        b2: 172
+        b3: 69
+        b4: 122
+      fakeValue: 0
+      inited: 1
+    FireBullets:
+      cryptoKey: 184781572
+      hiddenValue: 184781572
+      fakeValue: 0
+      inited: 1
+    ReloadTime:
+      cryptoKey: -1826425504
+      hiddenValue:
+        b1: 96
+        b2: 245
+        b3: 34
+        b4: 147
+      fakeValue: 0
+      inited: 1
+    ReloadWarning:
+      cryptoKey: 0
+      hiddenValue: 0
+      fakeValue: 0
+      inited: 0
+    Distance:
+      cryptoKey: -673351696
+      hiddenValue:
+        b1: 240
+        b2: 119
+        b3: 221
+        b4: 215
+      fakeValue: 0
+      inited: 1
+    Mass:
+      cryptoKey: -327657852
+      hiddenValue:
+        b1: 132
+        b2: 86
+        b3: 120
+        b4: 236
+      fakeValue: 0
+      inited: 1
+    Scope: 0
+    ScopeSize:
+      cryptoKey: 1513273144
+      hiddenValue: 1513273144
+      fakeValue: 0
+      inited: 1
+    ScopeSensitivity:
+      cryptoKey: 1748950902
+      hiddenValue:
+        b1: 118
+        b2: 223
+        b3: 62
+        b4: 104
+      fakeValue: 0
+      inited: 1
+    ScopeRecoil:
+      cryptoKey: 93474594
+      hiddenValue:
+        b1: 34
+        b2: 79
+        b3: 146
+        b4: 5
+      fakeValue: 0
+      inited: 1
+    ScopeAccuracy:
+      cryptoKey: 813127690
+      hiddenValue:
+        b1: 10
+        b2: 88
+        b3: 119
+        b4: 48
+      fakeValue: 0
+      inited: 1
+    Scope2: 0
+    Scope2Size:
+      cryptoKey: -1048289356
+      hiddenValue: -1048289356
+      fakeValue: 0
+      inited: 1
+    Scope2Sensitivity:
+      cryptoKey: 1342836850
+      hiddenValue:
+        b1: 114
+        b2: 16
+        b3: 10
+        b4: 80
+      fakeValue: 0
+      inited: 1
+    FireSound: 0
+    ReloadSound: 0
+    Ammo:
+      cryptoKey: -610809100
+      hiddenValue: -610809100
+      fakeValue: 0
+      inited: 1
+    AmmoTotal:
+      cryptoKey: 2134424002
+      hiddenValue: 2134424002
+      fakeValue: 0
+      inited: 1
+    AmmoMax:
+      cryptoKey: 666730928
+      hiddenValue: 666730928
+      fakeValue: 0
+      inited: 1
+    Skin:
+      cryptoKey: 964886520
+      hiddenValue: 964886520
+      fakeValue: 0
+      inited: 1
+    FireStat:
+      cryptoKey: 598736652
+      hiddenValue: 598736684
+      fakeValue: 0
+      inited: 1
+    Stickers: []
+    LastFire: 0
+    Script: {fileID: 0}
+  JIIIJIIJIJIJIJIIJJJJIIIJJIIIIIJJIJIIJJJJIJJIJJJ:
+    Enabled: 0
+    CustomData: 0
+    ID:
+      cryptoKey: 379160524
+      hiddenValue: 379160524
+      fakeValue: 0
+      inited: 1
+    CanFire: 0
+    FireUp: 0
+    Name:
+      cryptoKey: 00000000000000000000
+      hiddenValue:
+      fakeValue:
+      inited: 1
+    FaceDamage:
+      cryptoKey: 617488560
+      hiddenValue: 617488560
+      fakeValue: 0
+      inited: 1
+    BodyDamage:
+      cryptoKey: -1141031636
+      hiddenValue: -1141031636
+      fakeValue: 0
+      inited: 1
+    HandDamage:
+      cryptoKey: 956384744
+      hiddenValue: 956384744
+      fakeValue: 0
+      inited: 1
+    LegDamage:
+      cryptoKey: 907045016
+      hiddenValue: 907045016
+      fakeValue: 0
+      inited: 1
+    FireRate:
+      cryptoKey: 1284845356
+      hiddenValue:
+        b1: 44
+        b2: 47
+        b3: 149
+        b4: 76
+      fakeValue: 0
+      inited: 1
+    Accuracy:
+      cryptoKey: 2106732734
+      hiddenValue:
+        b1: 190
+        b2: 48
+        b3: 146
+        b4: 125
+      fakeValue: 0
+      inited: 1
+    FireAccuracy:
+      cryptoKey: 1785645842
+      hiddenValue:
+        b1: 18
+        b2: 203
+        b3: 110
+        b4: 106
+      fakeValue: 0
+      inited: 1
+    FireBullets:
+      cryptoKey: 644525476
+      hiddenValue: 644525476
+      fakeValue: 0
+      inited: 1
+    ReloadTime:
+      cryptoKey: -595887246
+      hiddenValue:
+        b1: 114
+        b2: 123
+        b3: 123
+        b4: 220
+      fakeValue: 0
+      inited: 1
+    ReloadWarning:
+      cryptoKey: 0
+      hiddenValue: 0
+      fakeValue: 0
+      inited: 0
+    Distance:
+      cryptoKey: 678199204
+      hiddenValue:
+        b1: 164
+        b2: 127
+        b3: 108
+        b4: 40
+      fakeValue: 0
+      inited: 1
+    Mass:
+      cryptoKey: 1512569370
+      hiddenValue:
+        b1: 26
+        b2: 250
+        b3: 39
+        b4: 90
+      fakeValue: 0
+      inited: 1
+    Scope: 0
+    ScopeSize:
+      cryptoKey: -2101345714
+      hiddenValue: -2101345714
+      fakeValue: 0
+      inited: 1
+    ScopeSensitivity:
+      cryptoKey: 2003038192
+      hiddenValue:
+        b1: 240
+        b2: 239
+        b3: 99
+        b4: 119
+      fakeValue: 0
+      inited: 1
+    ScopeRecoil:
+      cryptoKey: -1452487640
+      hiddenValue:
+        b1: 40
+        b2: 204
+        b3: 108
+        b4: 169
+      fakeValue: 0
+      inited: 1
+    ScopeAccuracy:
+      cryptoKey: -1275634836
+      hiddenValue:
+        b1: 108
+        b2: 91
+        b3: 247
+        b4: 179
+      fakeValue: 0
+      inited: 1
+    Scope2: 0
+    Scope2Size:
+      cryptoKey: 1452953378
+      hiddenValue: 1452953378
+      fakeValue: 0
+      inited: 1
+    Scope2Sensitivity:
+      cryptoKey: 2090534040
+      hiddenValue:
+        b1: 152
+        b2: 4
+        b3: 155
+        b4: 124
+      fakeValue: 0
+      inited: 1
+    FireSound: 0
+    ReloadSound: 0
+    Ammo:
+      cryptoKey: 1664735236
+      hiddenValue: 1664735236
+      fakeValue: 0
+      inited: 1
+    AmmoTotal:
+      cryptoKey: -971624226
+      hiddenValue: -971624226
+      fakeValue: 0
+      inited: 1
+    AmmoMax:
+      cryptoKey: -2128567566
+      hiddenValue: -2128567566
+      fakeValue: 0
+      inited: 1
+    Skin:
+      cryptoKey: -1359874368
+      hiddenValue: -1359874368
+      fakeValue: 0
+      inited: 1
+    FireStat:
+      cryptoKey: 1721885724
+      hiddenValue: 1721885756
+      fakeValue: 0
+      inited: 1
+    Stickers: []
+    LastFire: 0
+    Script: {fileID: 0}
+  JJJJIIJJIJIIJJJJJJJIIIIIJIJJIJJJIJIJIIIIIJIIIIJ:
+    Enabled: 0
+    CustomData: 0
+    ID:
+      cryptoKey: -988680810
+      hiddenValue: -988680810
+      fakeValue: 0
+      inited: 1
+    CanFire: 0
+    FireUp: 0
+    Name:
+      cryptoKey: 0000000000000000000000
+      hiddenValue:
+      fakeValue:
+      inited: 1
+    FaceDamage:
+      cryptoKey: -357738840
+      hiddenValue: -357738840
+      fakeValue: 0
+      inited: 1
+    BodyDamage:
+      cryptoKey: 1309812858
+      hiddenValue: 1309812858
+      fakeValue: 0
+      inited: 1
+    HandDamage:
+      cryptoKey: 431422132
+      hiddenValue: 431422132
+      fakeValue: 0
+      inited: 1
+    LegDamage:
+      cryptoKey: 9642074
+      hiddenValue: 9642074
+      fakeValue: 0
+      inited: 1
+    FireRate:
+      cryptoKey: -723300580
+      hiddenValue:
+        b1: 28
+        b2: 79
+        b3: 227
+        b4: 212
+      fakeValue: 0
+      inited: 1
+    Accuracy:
+      cryptoKey: -22816442
+      hiddenValue:
+        b1: 70
+        b2: 217
+        b3: 163
+        b4: 254
+      fakeValue: 0
+      inited: 1
+    FireAccuracy:
+      cryptoKey: -1426880354
+      hiddenValue:
+        b1: 158
+        b2: 136
+        b3: 243
+        b4: 170
+      fakeValue: 0
+      inited: 1
+    FireBullets:
+      cryptoKey: 331304126
+      hiddenValue: 331304126
+      fakeValue: 0
+      inited: 1
+    ReloadTime:
+      cryptoKey: -542800864
+      hiddenValue:
+        b1: 32
+        b2: 132
+        b3: 165
+        b4: 223
+      fakeValue: 0
+      inited: 1
+    ReloadWarning:
+      cryptoKey: 768258534
+      hiddenValue: 768258534
+      fakeValue: 0
+      inited: 1
+    Distance:
+      cryptoKey: -224598656
+      hiddenValue:
+        b1: 128
+        b2: 229
+        b3: 156
+        b4: 242
+      fakeValue: 0
+      inited: 1
+    Mass:
+      cryptoKey: 138643638
+      hiddenValue:
+        b1: 182
+        b2: 136
+        b3: 67
+        b4: 8
+      fakeValue: 0
+      inited: 1
+    Scope: 0
+    ScopeSize:
+      cryptoKey: -1368347704
+      hiddenValue: -1368347704
+      fakeValue: 0
+      inited: 1
+    ScopeSensitivity:
+      cryptoKey: -1199506664
+      hiddenValue:
+        b1: 24
+        b2: 251
+        b3: 128
+        b4: 184
+      fakeValue: 0
+      inited: 1
+    ScopeRecoil:
+      cryptoKey: 1080335644
+      hiddenValue:
+        b1: 28
+        b2: 157
+        b3: 100
+        b4: 64
+      fakeValue: 0
+      inited: 1
+    ScopeAccuracy:
+      cryptoKey: -2087163882
+      hiddenValue:
+        b1: 22
+        b2: 104
+        b3: 152
+        b4: 131
+      fakeValue: 0
+      inited: 1
+    Scope2: 0
+    Scope2Size:
+      cryptoKey: 576223004
+      hiddenValue: 576223004
+      fakeValue: 0
+      inited: 1
+    Scope2Sensitivity:
+      cryptoKey: -362731732
+      hiddenValue:
+        b1: 44
+        b2: 39
+        b3: 97
+        b4: 234
+      fakeValue: 0
+      inited: 1
+    FireSound: 0
+    ReloadSound: 0
+    Ammo:
+      cryptoKey: -143011408
+      hiddenValue: -143011408
+      fakeValue: 0
+      inited: 1
+    AmmoTotal:
+      cryptoKey: -1835898636
+      hiddenValue: -1835898636
+      fakeValue: 0
+      inited: 1
+    AmmoMax:
+      cryptoKey: 1768434772
+      hiddenValue: 1768434772
+      fakeValue: 0
+      inited: 1
+    Skin:
+      cryptoKey: -1769611938
+      hiddenValue: -1769611938
+      fakeValue: 0
+      inited: 1
+    FireStat:
+      cryptoKey: -378016114
+      hiddenValue: -378016114
+      fakeValue: 0
+      inited: 1
+    Stickers: []
+    LastFire: 0
+    Script: {fileID: 0}
+  IIIJIJIIJIJIIIJIJIIJIIIJJIIIIJIJJIJJJJJJJJIJIII: 0
+  JIJIIIJIJJJIIJJJJJIIJIJIIJIIIIJIIJJJJIJIIIJJJJI: 1000
+  IJIIIJIIIJJIIJIJJJJJJJJJIJJJJIJJJJJJIJJJIJJJJII: {fileID: 11431434}
+  JJIIIJIJJJIJIJJIIIJJJJIJIIIIIIIIJIIIJJIJJIJIIII:
+    serializedVersion: 2
+    m_Bits: 1063256059
+  IJIJJJIIJJJJIJJIJJJIIJJIJIIIJIIIJIIJIIIJIIIIIJJ: {fileID: 2069566}
+  JJIIIIIJJJJJJIIIIJJJIJJJJIIIIIJIIJIJIIJJJIJIJIJ: {fileID: 2034467}
+  IJJJJIJJIJJJIIJIJJJIJIJIIIIIIJIJJIJIIIJJJIIJJJI: {fileID: 11477035}
+--- !u!114 &11431434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7b4645cfe1bd906d7d71a94cb747b6d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  JIJJJJJJIIJIIIJIIJJIJIJIJJJJIJIIJIJIJIJIIJJIJJJ: {fileID: 8296012}
+  JIJJIIJIIJJIIJIJIJJIIJIIIIJJIIJIJIIJIJIIJIIIJII: {fileID: 8300000, guid: 7dc77b0d2b17dad43a6f90455e491a9b, type: 3}
+  JJIIJJIIJIIJIJIJJIJJIIIIJIJIIJIIIIIJIIJJJJIIIII: {fileID: 8300000, guid: 70dc928de1b4a2945abdde2605716c3f, type: 3}
+  IIIIIIIJJJJIIJJJIIIJIJJIJJJJJIIIJJJJJIJIJIJJIJJ: {fileID: 8300000, guid: 6885f122e66fc7444a73b65f3b9cf1f4, type: 3}
+  IJJJIJJIIJIJJJJJJJJIIJJJIIIJJJIIJJIIIJIIIIJIIII: {fileID: 8300000, guid: 64f131e1cffa55a4ea3abd6567ef843b, type: 3}
+  IIIIIJJJJIIJIJIJJIJIIIJJIIIJIJIIJJIJJIJIJIJIIJI: {fileID: 8300000, guid: 259b96f0dd5119845ae1ce62dc95294a, type: 3}
+  JIIIJJIJIJIIIIJJIJJJJIIIIJJJJIIJIJJJJJIIIIJIJII: {fileID: 8300000, guid: 62617f809ef412047aaa0b8f6341a9b0, type: 3}
+  JIIIIJJIJIIIJIIIIJJJJJIJJIJIJIIIJIJIJIJJIIJJJII: {fileID: 8300000, guid: 207020f6b88baf6459a36fc9c07b8f74, type: 3}
+  JIJJIIJJIJIJJIJJJJJJJIIJJIIJJJIJIJIJIJJIJIIJIII: {fileID: 8300000, guid: 9c74540dbff63ee41890b99762b0441a, type: 3}
+  JJJIJJIJIIIIIIJJIIJJJJIJIJJJIJJJJJIJIIJJIJIIIII: {fileID: 8300000, guid: 4f32927aea05a2444b068c58b2d3e05c, type: 3}
+  JJIJIIIJIJIJIJIJIJIJJJIJJJJIIIIIJIIJJJIIIJIIIJJ: {fileID: 8300000, guid: 19e0649ed9722dc47814a96d8a9e3327, type: 3}
+  JIIJJIJIIJJJJJIJIJJIJIIIJJIIIIIJJIIJIJIJIJIJIII: {fileID: 8300000, guid: 58aa6f7db3e147440851b092698a8bd7, type: 3}
+  IJJIIIJIIJIIJIIIJIJJJJIJJIJIJIIJIJJIJIJJJJJJIJJ: {fileID: 8300000, guid: 03bff06afde0dce43b83b899ad72b3ec, type: 3}
+  IJIJJJJJIIJJJIJIJIIIJIIJIJJIJJIIIIJJIIJIIIJJJII: {fileID: 8300000, guid: 17d1704cd2c19f045b513d83f3294195, type: 3}
+  IIJJJIIIIIIJJIIJJJJIIIIIJIIJJJJIJJJIJJIJIIIJIIJ: {fileID: 8300000, guid: 97b457df751cef741be1f7c0783caabe, type: 3}
+--- !u!82 &8270521
+AudioSource:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.5
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    - time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+--- !u!82 &8296012
+AudioSource:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 100
+  Pan2D: 0
+  rolloffMode: 2
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0.01
+      value: 1
+      inSlope: -100.03985
+      outSlope: -100.03985
+      tangentMode: 0
+    - time: 0.02
+      value: 0.5
+      inSlope: -25.009962
+      outSlope: -25.009962
+      tangentMode: 0
+    - time: 0.04
+      value: 0.25
+      inSlope: -6.2524905
+      outSlope: -6.2524905
+      tangentMode: 0
+    - time: 0.072665036
+      value: 0.125
+      inSlope: -1.5631226
+      outSlope: -1.5631226
+      tangentMode: 0
+    - time: 0.15755501
+      value: 0.05269608
+      inSlope: -0.39078066
+      outSlope: -0.39078066
+      tangentMode: 0
+    - time: 0.317555
+      value: 0.021446079
+      inSlope: -0.097695164
+      outSlope: -0.097695164
+      tangentMode: 0
+    - time: 0.64
+      value: 0.012357026
+      inSlope: -0.024423791
+      outSlope: -0.024423791
+      tangentMode: 0
+    - time: 1
+      value: 0.00019607786
+      inSlope: -0.010003992
+      outSlope: -0.010003992
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+--- !u!114 &11477035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 147589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c2ae071fefefcdf10b2f3589b70b008, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!4 &403859
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 179954}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 459786}
+  m_Father: {fileID: 461526}
+  m_RootOrder: 0
+--- !u!20 &2069566
+Camera:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 179954}
+  m_Enabled: 1
+  m_ClearFlags: 3
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0.019607844}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.01
+  far clip plane: 200
+  field of view: 60
+  orthographic: 0
+  orthographic size: 100
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4292837375
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_HDR: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!81 &8188124
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 179954}
+  m_Enabled: 1
+--- !u!114 &11424449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 179954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f83c2b431bd9256270461e3c51e09ce5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  JIJIIIJIIIIJIIIIIJJIIJIIJIJJJJJIIIIIJJIIIJJIJIJ: 0
+  IIJIJJJIIIJJJIIJIIIIJJIJIJIIIIIJIIJIIJJIJJJIJJJ:
+  - TypeName: vp_FPCamera
+    Name: Default
+    TextAsset: {fileID: 0}
+    StatesToBlock:
+  JJIJJIIJIIIJIIIIJJJIIJJIIJJIJJJJJIJIJIIJIJIJIJJ: []
+  IJJJJJIJJJJIIIIIIJJJIJIIJIJJIIJJJJJJJIIIJIIIJJJ: []
+  IIJJJJJIIIIIJIIIJJJIJJIIJJJJJIJIJJIJJIJIJJIIIJI: []
+  JIJIIIIJJJIIJJJJIIJJJJJIIJIJJJIJIIJIIIJIJJIIJJI: []
+  IJIJJIJIJIIIIJJIJIJJJIIIJJJJIIIIIJIIIIJJJIJJJII: []
+  IIIJIJJJJJJJIIIIIJJJIJJIIIJIIIIIIJJIJJIIIIJJJJJ: 0
+  JIJJIIIIJJJJJJJIJIJIIIIIIJIIJJIIJIIJIJIIIIJIJJI: {fileID: 11419550}
+  JIJJIJJJJIJIJJIJIJIJIJIJIJJJJJIIJIIJJIJIIJIJIII: {x: 5, y: 5}
+  JJIIIJIIJJJJJIIJJIIJJJJIJIIIJJJIIJIJJJIIJJIIJII: 10
+  IJIIJIJIIIJJJJJJIJIJJJJIIJJJIIJJIIIIJJIJIIIJIIJ: 0.5
+  IIJJJIIJJIJJJJJIIJJJIJIIJIIIIIIJJIIIJJIJIIIIJII: 0
+  IIIJIIJIIJIIIIJIJIIJJJJJJIJJIIJIJJIIJIIJJJJIJJJ: 0.4
+  IJIIJJIIJIJJIIJIJJJIJJJJIIIIIIJJIIIJIJIJIJJJIJI:
+    cryptoKey: -1093074062
+    hiddenValue:
+      b1: 114
+      b2: 3
+      b3: 169
+      b4: 252
+    fakeValue: 0
+    inited: 1
+  JIIJIJJJJJIIIJIJIJJIJJJJJJJIJJJJJJJJIIIJIJJJIJJ:
+    cryptoKey: 1516447280
+    hiddenValue:
+      b1: 253
+      b2: 234
+      b3: 47
+      b4: 100
+    fakeValue: 0
+    inited: 1
+  IIIJIJJJJJJJJIJIJJJIJJJJJJIIJIJJJJIIJIIIJJIJIIJ:
+    cryptoKey: -1348022462
+    hiddenValue:
+      x: -1348022462
+      y: -1877607311
+      z: -1838546033
+    fakeValue: {x: 0, y: 0, z: 0}
+    inited: 1
+  JIJIJIJJIIIIJJJIIJJJJJJIIJJIJIJIIJJIJJIIJJIIJIJ:
+    cryptoKey: -471343054
+    hiddenValue:
+      b1: 255
+      b2: 44
+      b3: 43
+      b4: 222
+    fakeValue: 0
+    inited: 1
+  IIIIIJIIJIJIIIJIJIJIJIIIJJJJIJJJIIJIJIJJIIJJJIJ:
+    cryptoKey: 1285802312
+    hiddenValue:
+      b1: 66
+      b2: 30
+      b3: 128
+      b4: 112
+    fakeValue: 0
+    inited: 1
+  JIIIIJJIIJIIJJIJIIIJJJJJJJJIIJJJJJJIJJJIIJJJJJJ:
+    cryptoKey: -2011476868
+    hiddenValue:
+      b1: 124
+      b2: 76
+      b3: 155
+      b4: 182
+    fakeValue: 0
+    inited: 1
+  IIIJIIJIIIJIJJIIIJIJIIJIJIIJIJIIJJJIIIIIJJJIIIJ:
+    cryptoKey: 2026569368
+    hiddenValue:
+      b1: 171
+      b2: 205
+      b3: 185
+      b4: 71
+    fakeValue: 0
+    inited: 1
+  IJJJJIIJJIJJJJIJJIJJJJIJIJIIJIJJIJJIJJJIIJJJJII:
+    cryptoKey: 1488141150
+    hiddenValue:
+      b1: 94
+      b2: 59
+      b3: 51
+      b4: 102
+    fakeValue: 0
+    inited: 1
+  IJIJIIIIJJJIJJJIIIJJIJJJIJIJIJIIJIJIIJJJIJJJJJI:
+    cryptoKey: -16956378
+    hiddenValue:
+      b1: 235
+      b2: 136
+      b3: 49
+      b4: 194
+    fakeValue: 0
+    inited: 1
+  JIJJJJIIIIJIJJIJJIJJJJJIIIJJIJIJJIJIJJIIIJIIJII:
+    cryptoKey: 1769012566
+    hiddenValue: 1769012567
+    fakeValue: 0
+    inited: 1
+  JJJJJIJJJJJIJIJIJJIIIJJIIJIJJJIIJJJIIJJIIJIIIJJ:
+    cryptoKey: -751600996
+    hiddenValue:
+      b1: 156
+      b2: 122
+      b3: 179
+      b4: 236
+    fakeValue: 0
+    inited: 1
+  JIIJIJIJIIIJIIJJJIIIIJJIIIIJIIJIIJIJIJJIJJIJIIJ: {x: 87, y: -87}
+  IIIJJJJIIIIJIIJJJJJJIJJJJJJJIJJIIIJIIJJJJIIIIJI: {x: -360, y: 360}
+  JJIIJJIIIJIIIJIJIJJJJIIIIJJJJJJJJJJJJJJIIIJJIII:
+    cryptoKey: -712884658
+    hiddenValue:
+      b1: 68
+      b2: 233
+      b3: 161
+      b4: 233
+    fakeValue: 0
+    inited: 1
+  IIJJJIJIJIIJIIJIIJJJIJIIIIIIJJJJIIJIJIJJJJIJIII:
+    cryptoKey: -1593889092
+    hiddenValue:
+      b1: 188
+      b2: 46
+      b3: 127
+      b4: 158
+    fakeValue: 0
+    inited: 1
+  IIIIJJIIJIJJIIIJIJJIJIJIJJIIIJJIIIIIJIIIJIIIIJJ:
+    cryptoKey: -2080100846
+    hiddenValue:
+      b1: 223
+      b2: 226
+      b3: 200
+      b4: 184
+    fakeValue: 0
+    inited: 1
+  IJJIJJJJIIJJJIIJIIJJIIIIJIJJIIJIJJJJJJIIIIIJIJI:
+    cryptoKey: 2066216336
+    hiddenValue: 2066216337
+    fakeValue: 0
+    inited: 1
+  JJJJIJIJIIJJJIIIIIJJJJIIJIIJJJJIIJIIJIIIIIIIIII:
+    cryptoKey: -1118537368
+    hiddenValue:
+      b1: 98
+      b2: 174
+      b3: 119
+      b4: 129
+    fakeValue: 0
+    inited: 1
+  JIIIIJIJIJJJIJJJJJJIIIJJIIJIJJIIIJIJIJJIJIIIJJJ:
+    cryptoKey: 1949980274
+    hiddenValue:
+      b1: 114
+      b2: 86
+      b3: 58
+      b4: 116
+    fakeValue: 0
+    inited: 1
+  JIIJJJJIIJJIIIJIIIIIJJIJIJJJJIIJIJJJIIJJJJIIJIJ: 0
+  IIJIIIIIIIJJIIIJJJIIIIJJJIIIJIJIJJJJIJIJIIJIIJJ: {x: 10, y: 10, z: 0}
+  JJIIJIIJIIJIJJJIIJJIIIIIIIJIJJJIIJJJIJIIIIJIJJI: {x: 0, y: 2, z: 0, w: 1}
+  IIJIJIIIIJIJJJIIIIJJIJJIIIJIJJJJIJJIJJIJIJJIIII: {x: 0, y: 0.25, z: 0, w: 0.4}
+  IJIJIIJIIJJJIJJJJIIIIJJIJIIIJJIJJJJJIIJJIIJIJJJ: 1
+  JJJIIIIIIIJJIIJIIJIJIIIIJJJIIIJJJJIIIIJIIIIJIIJ: 100
+  JIIIIJJIJJIIJJIIIJIIIJJJIIJJJJIIJIJIIJIJJIJJIJJ: 1
+  JIJJIJIJJIIIJJIJIIJJJJIIIIJIJIJJIJIIIJIJJJJIJJI: 10
+--- !u!114 &11491323
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 179954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aae434d48d376ff29d9df74e58547a73, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  JIJJJIJIJJIJJIIIJJJJIIJIJIJJJJIJJIJJJIIIIJIIJJI: {fileID: 2069566}
+--- !u!114 &11469143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 179954}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3bcdf35fdd5abbc29730b8a0c412661, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: 0, y: -0.375, z: 0}
+  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.6, y: 1.5, z: 0.2}
+  JIJJJJIJJIJIIJIIIJJIJIIIIIIIJIJJJIIJIJIJJJIIIII: {fileID: 0}
+  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  JIJJIJJJJIIJJJIJJIJJJJIJJJIJJIIIJJIIIJIJJJJJIII: 1
+--- !u!4 &459786
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 109266}
+  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: 0.586617, y: -2.1210332, z: 0.1510634}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 403859}
+  m_RootOrder: 0
+--- !u!20 &2034467
+Camera:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 109266}
+  m_Enabled: 1
+  m_ClearFlags: 4
+  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0.019607844}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.01
+  far clip plane: 50
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 2147483648
+  m_RenderingPath: 0
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_HDR: 0
+  m_OcclusionCulling: 0
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!114 &11472700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 109266}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c457f6d320dd548e35a07aae440622c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!4 &469857
+Transform:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 105782}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.745, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 461526}
+  m_RootOrder: 1
+--- !u!65 &6544804
+BoxCollider:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 105782}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_Enabled: 1
+  m_Size: {x: 0.3, y: 0.6, z: 0.3}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!54 &5455190
+Rigidbody:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 105782}
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!114 &11476054
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 105782}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e3602691b9c4ac1ebe70c1b2cf1ae68, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!1001 &100100000
+Prefab:
+  serializedVersion: 2
+  m_ObjectHideFlags: 1
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 147589}
+  m_IsPrefabParent: 1
+  m_IsExploded: 0
