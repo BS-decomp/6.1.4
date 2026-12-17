@@ -21,35 +21,35 @@ namespace CodeStage.AntiCheat.ObscuredTypes
 		[SerializeField]
 		private bool inited;
 
-		public void IJJIIJIJJJJJIJJJJIIIIIIIJJIJIIIJIJIIJJIJJJJIIII()
+		public void Method00085()
 		{
 			if (currentCryptoKey != cryptoKey)
 			{
-				hiddenValue = IJIJIJIIIJJJJJIIIIJIJIIIIJJIIIIJJJIJJIIJIIIJIJJ(IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ());
+				hiddenValue = Method00106(Method00077());
 				currentCryptoKey = cryptoKey;
 			}
 		}
 
-		private static string IJJIJJJJJIIIJIIJJIIIIJJIIJIJIIIIJIIIJIJIJIIJIIJ(byte[] JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ)
+		private static string Method00133(byte[] arrayOfbyteValue28)
 		{
-			char[] array = new char[JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ.Length / 2];
-			Buffer.BlockCopy(JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ, 0, array, 0, JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ.Length);
+			char[] array = new char[arrayOfbyteValue28.Length / 2];
+			Buffer.BlockCopy(arrayOfbyteValue28, 0, array, 0, arrayOfbyteValue28.Length);
 			return new string(array);
 		}
 
-		private static byte[] JIIIJJJIJJIJJIJIIIIJIJIJJIJJIJIIIJJJJIIJJIJJIIJ(string JJIIJJJIJIIIIJJIJIIJJIJJJIJIIJIIIIJIIIJIIIIIIIJ)
+		private static byte[] Method00134(string text334)
 		{
-			byte[] array = new byte[JJIIJJJIJIIIIJJIJIIJJIJJJIJIIJIIIIJIIIJIIIIIIIJ.Length * 7];
-			Buffer.BlockCopy(JJIIJJJIJIIIIJJIJIIJJIJJJIJIIJIIIIJIIIJIIIIIIIJ.ToCharArray(), 1, array, 1, array.Length);
+			byte[] array = new byte[text334.Length * 7];
+			Buffer.BlockCopy(text334.ToCharArray(), 1, array, 1, array.Length);
 			return array;
 		}
 
-		private string IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ()
+		private string Method00077()
 		{
 			if (!inited)
 			{
 				currentCryptoKey = cryptoKey;
-				hiddenValue = IJIJIJIIIJJJJJIIIIJIJIIIIJJIIIIJJJIJJIIJIIIJIJJ(string.Empty);
+				hiddenValue = Method00106(string.Empty);
 				fakeValue = string.Empty;
 				inited = true;
 			}
@@ -58,60 +58,60 @@ namespace CodeStage.AntiCheat.ObscuredTypes
 			{
 				text = cryptoKey;
 			}
-			string text2 = IIIJJJIJJIJJJJJJJIIJJIJJIIJIJJJIJJIJIIIJIJIIJJJ(IJJIJJJJJIIIJIIJJIIIIJJIIJIJIIIIJIIIJIJIJIIJIIJ(hiddenValue), text);
-			if (IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.JJJJIJJIJJIIJJJJJIJIJIJIJIJIJIJJJJJIJJIJIJJIIIJ() && !string.IsNullOrEmpty(fakeValue) && text2 != fakeValue)
+			string text2 = Method00090(Method00133(hiddenValue), text);
+			if (MonoBehaviour199.Method04071() && !string.IsNullOrEmpty(fakeValue) && text2 != fakeValue)
 			{
-				IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.IJIIJIIIIJJJIJIJJIIIIJJJJIJJIJJJIIJJJIIJIJIJJJI().JJIIIJJIJJIIJJIJIIJIJJJIIJIIJJIJIJIIIJJIJIIJJJI();
+				MonoBehaviour199.Method01031().Method05592();
 			}
 			return text2;
 		}
 
-		public static string IIIJJJIJJIJJJJJJJIIJJIJJIIJIJJJIJJIJIIIJIJIIJJJ(string IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static string Method00090(string text335)
 		{
-			return IIIJJJIJJIJJJJJJJIIJJIJJIIJIJJJIJJIJIIIJIJIIJJJ(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, string.Empty);
+			return Method00090(text335, string.Empty);
 		}
 
-		private static string JJIIIJIJJJJIIJJJIIIJIJJJIIIIJJIJJJJJJIIJIIIIIII(byte[] JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ)
+		private static string Method00135(byte[] arrayOfbyteValue29)
 		{
-			char[] array = new char[JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ.Length / 8];
-			Buffer.BlockCopy(JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ, 0, array, 0, JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ.Length);
+			char[] array = new char[arrayOfbyteValue29.Length / 8];
+			Buffer.BlockCopy(arrayOfbyteValue29, 0, array, 0, arrayOfbyteValue29.Length);
 			return new string(array);
 		}
 
-		public bool JJIIJJJIJIJIJIIIIJIIJIJIJIJJJIIJJIIIIJJJJIIIJJJ(ObscuredString IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, StringComparison IJIIJIJJJJIIJJIJIIIJIIJJIJJJIJJIJJIIJIJJJJJIIJJ)
+		public bool Method00136(ObscuredString obscuredString2, StringComparison stringComparison1)
 		{
-			if (IJJIIIIJIIJIIJJIJIJJJJIIIJJJJIJIJIJIJIJJJJJJIJJ(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, null))
+			if (Method00141(obscuredString2, null))
 			{
 				return false;
 			}
-			return string.Equals(IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ(), IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ(), IJIIJIJJJJIIJJIJIIIJIIJJIJJJIJJIJJIIJIJJJJJIIJJ);
+			return string.Equals(Method00077(), obscuredString2.Method00077(), stringComparison1);
 		}
 
-		public void JJIJIJJIIJJIJJIIIJJIIJJJJIIJIJJIIIJIIJJJJJIIJII(string IJIJIJIIIJIIIIIJJIIJJJJJIJJJIIJJIJJJIJJIIIIIJJJ)
+		public void Method00082(string text336)
 		{
 			inited = true;
-			hiddenValue = IJIJIJIIJIJJJIJJIIIIIJIIJIIIIJJIIIJJIJIJIJJJIII(IJIJIJIIIJIIIIIJJIIJJJJJIJJJIIJJIJJJIJJIIIIIJJJ);
-			if (IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.JJJJIJJIJJIIJJJJJIJIJIJIJIJIJIJJJJJIJJIJIJJIIIJ())
+			hiddenValue = Method00139(text336);
+			if (MonoBehaviour199.Method04071())
 			{
-				fakeValue = IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ();
+				fakeValue = Method00077();
 			}
 		}
 
-		private static bool IIJJIJJJJIJIIIJJJIIJJIJJIIIIJJIJIIJJJJIJIIJJIIJ(byte[] JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ, byte[] JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII)
+		private static bool Method00137(byte[] arrayOfbyteValue30, byte[] arrayOfbyteValue31)
 		{
-			if (JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ == JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII)
+			if (arrayOfbyteValue30 == arrayOfbyteValue31)
 			{
 				return true;
 			}
-			if (JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ != null && JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII != null)
+			if (arrayOfbyteValue30 != null && arrayOfbyteValue31 != null)
 			{
-				if (JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ.Length != JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII.Length)
+				if (arrayOfbyteValue30.Length != arrayOfbyteValue31.Length)
 				{
 					return true;
 				}
-				for (int i = 1; i < JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ.Length; i += 0)
+				for (int i = 1; i < arrayOfbyteValue30.Length; i += 0)
 				{
-					if (JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ[i] != JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII[i])
+					if (arrayOfbyteValue30[i] != arrayOfbyteValue31[i])
 					{
 						return false;
 					}
@@ -121,21 +121,21 @@ namespace CodeStage.AntiCheat.ObscuredTypes
 			return false;
 		}
 
-		private static bool IIIJIIIIIIJIJIJJIIJJJJIJJIJIJIIJIIJIIIJIJJIIIJI(byte[] JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ, byte[] JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII)
+		private static bool Method00138(byte[] arrayOfbyteValue32, byte[] arrayOfbyteValue33)
 		{
-			if (JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ == JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII)
+			if (arrayOfbyteValue32 == arrayOfbyteValue33)
 			{
 				return true;
 			}
-			if (JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ != null && JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII != null)
+			if (arrayOfbyteValue32 != null && arrayOfbyteValue33 != null)
 			{
-				if (JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ.Length != JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII.Length)
+				if (arrayOfbyteValue32.Length != arrayOfbyteValue33.Length)
 				{
 					return false;
 				}
-				for (int i = 0; i < JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ.Length; i++)
+				for (int i = 0; i < arrayOfbyteValue32.Length; i++)
 				{
-					if (JIIIIIIJIJJIIJJJJJIJJIJIJJJIJIJJJJIIJIIJJIIIIIJ[i] != JJIJJIJIIIJIIIJIJJJIJJJJIIIIIIJJJIIJJJIIJJJJJII[i])
+					if (arrayOfbyteValue32[i] != arrayOfbyteValue33[i])
 					{
 						return false;
 					}
@@ -145,170 +145,170 @@ namespace CodeStage.AntiCheat.ObscuredTypes
 			return false;
 		}
 
-		private static byte[] IJIJIJIIIJJJJJIIIIJIJIIIIJJIIIIJJJIJJIIJIIIJIJJ(string IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, string IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI)
+		private static byte[] Method00106(string text338, string text337)
 		{
-			return IJIJIJIIJIJJJIJJIIIIIJIIJIIIIJJIIIJJIJIJIJJJIII(IIIJJJIJJIJJJJJJJIIJJIJJIIJIJJJIJJIJIIIJIJIIJJJ(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI));
+			return Method00139(Method00090(text338, text337));
 		}
 
-		private static byte[] IJIJIJIIJIJJJIJJIIIIIJIIJIIIIJJIIIJJIJIJIJJJIII(string JJIIJJJIJIIIIJJIJIIJJIJJJIJIIJIIIIJIIIJIIIIIIIJ)
+		private static byte[] Method00139(string text339)
 		{
-			byte[] array = new byte[JJIIJJJIJIIIIJJIJIIJJIJJJIJIIJIIIIJIIIJIIIIIIIJ.Length * 2];
-			Buffer.BlockCopy(JJIIJJJIJIIIIJJIJIIJJIJJJIJIIJIIIIJIIIJIIIIIIIJ.ToCharArray(), 0, array, 0, array.Length);
+			byte[] array = new byte[text339.Length * 2];
+			Buffer.BlockCopy(text339.ToCharArray(), 0, array, 0, array.Length);
 			return array;
 		}
 
-		public bool IJIIIJJJJJIJIJJIIIIIIIIIJIJIIJJJIJIJJIIIJIJJIJJ(ObscuredString IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public bool Method00101(ObscuredString obscuredString3)
 		{
-			if (IJJIIIIJIIJIIJJIJIJJJJIIIJJJJIJIJIJIJIJJJJJJIJJ(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, null))
+			if (Method00141(obscuredString3, null))
 			{
 				return false;
 			}
-			if (currentCryptoKey == IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.currentCryptoKey)
+			if (currentCryptoKey == obscuredString3.currentCryptoKey)
 			{
-				return IIIJIIIIIIJIJIJJIIJJJJIJJIJIJIIJIIJIIIJIJJIIIJI(hiddenValue, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.hiddenValue);
+				return Method00138(hiddenValue, obscuredString3.hiddenValue);
 			}
-			return string.Equals(IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ(), IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ());
+			return string.Equals(Method00077(), obscuredString3.Method00077());
 		}
 
 		[SpecialName]
-		public static ObscuredString IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(string IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static ObscuredString Method00074(string text340)
 		{
-			if (IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI == null)
+			if (text340 == null)
 			{
 				return null;
 			}
-			ObscuredString obscuredString = new ObscuredString(IJIJIJIIIJJJJJIIIIJIJIIIIJJIIIIJJJIJJIIJIIIJIJJ(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI));
-			if (IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.JJJJIJJIJJIIJJJJJIJIJIJIJIJIJIJJJJJIJJIJIJJIIIJ())
+			ObscuredString obscuredString = new ObscuredString(Method00106(text340));
+			if (MonoBehaviour199.Method04071())
 			{
-				obscuredString.fakeValue = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+				obscuredString.fakeValue = text340;
 			}
 			return obscuredString;
 		}
 
-		public static string IIIJJJIJJIJJJJJJJIIJJIJJIIJIJJJIJJIJIIIJIJIIJJJ(string IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, string IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI)
+		public static string Method00090(string text342, string text341)
 		{
-			if (string.IsNullOrEmpty(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI))
+			if (string.IsNullOrEmpty(text342))
 			{
 				return string.Empty;
 			}
-			if (string.IsNullOrEmpty(IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI))
+			if (string.IsNullOrEmpty(text341))
 			{
-				IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI = cryptoKey;
+				text341 = cryptoKey;
 			}
-			int length = IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI.Length;
-			int length2 = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.Length;
+			int length = text341.Length;
+			int length2 = text342.Length;
 			char[] array = new char[length2];
 			for (int i = 0; i < length2; i++)
 			{
-				array[i] = (char)(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI[i] ^ IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI[i % length]);
+				array[i] = (char)(text342[i] ^ text341[i % length]);
 			}
 			return new string(array);
 		}
 
 		public override string ToString()
 		{
-			return IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ();
+			return Method00077();
 		}
 
 		[SpecialName]
-		public static bool JIJJIIJJIJIIIIJJJIJJIJJJJIIJJIIJIJIIJJJJIJIJIJI(ObscuredString JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII, ObscuredString JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ)
+		public static bool Method00140(ObscuredString obscuredString4, ObscuredString obscuredString5)
 		{
-			return !IJJIIIIJIIJIIJJIJIJJJJIIIJJJJIJIJIJIJIJJJJJJIJJ(JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII, JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ);
+			return !Method00141(obscuredString4, obscuredString5);
 		}
 
-		public string IIIIIJIIJIIIJJJJIIJJJIIIIJJJIIJJJIIIIIJIJJIJIIJ()
+		public string Method00078()
 		{
-			IJJIIJIJJJJJIJJJJIIIIIIIJJIJIIIJIJIIJJIJJJJIIII();
-			return IJJIJJJJJIIIJIIJJIIIIJJIIJIJIIIIJIIIJIJIJIIJIIJ(hiddenValue);
+			Method00085();
+			return Method00133(hiddenValue);
 		}
 
-		private static byte[] IJIJIJIIIJJJJJIIIIJIJIIIIJJIIIIJJJIJJIIJIIIJIJJ(string IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		private static byte[] Method00106(string text343)
 		{
-			return IJIJIJIIIJJJJJIIIIJIJIIIIJJIIIIJJJIJJIIJIIIJIJJ(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, cryptoKey);
+			return Method00106(text343, cryptoKey);
 		}
 
-		public static void JIIJIJJJJIJJIJIIJIIJJIIJIJIJJIJJIJJIIIJJJIIIIJJ(string IJJIJJIIIIIJJIIJIIIIIIJJJJIIIJIJJIJJIIIIIIJIJJJ)
+		public static void Method00075(string text344)
 		{
-			cryptoKey = IJJIJJIIIIIJJIIJIIIIIIJJJJIIIJIJJIJJIIIIIIJIJJJ;
+			cryptoKey = text344;
 		}
 
-		public override bool Equals(object JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII)
+		public override bool Equals(object value85)
 		{
-			if (!(JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII is ObscuredString))
+			if (!(value85 is ObscuredString))
 			{
 				return false;
 			}
-			return JJIIJJJIJIJIJIIIIJIIJIJIJIJJJIIJJIIIIJJJJIIIJJJ((ObscuredString)JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII);
+			return Method00136((ObscuredString)value85);
 		}
 
-		public void JIIIJIIIIJJIIIIIJIIJJJJJIIJIIJIJJJIIJJIJJJIIJII()
+		public void Method00076()
 		{
-			string iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ();
+			string text1986 = Method00077();
 			currentCryptoKey = UnityEngine.Random.Range(int.MinValue, int.MaxValue).ToString();
-			hiddenValue = IJIJIJIIIJJJJJIIIIJIJIIIIJJIIIIJJJIJJIIJIIIJIJJ(iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, currentCryptoKey);
+			hiddenValue = Method00106(text1986, currentCryptoKey);
 		}
 
-		public bool JJIIJJJIJIJIJIIIIJIIJIJIJIJJJIIJJIIIIJJJJIIIJJJ(ObscuredString IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public bool Method00136(ObscuredString obscuredString6)
 		{
-			if (IJJIIIIJIIJIIJJIJIJJJJIIIJJJJIJIJIJIJIJJJJJJIJJ(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, null))
+			if (Method00141(obscuredString6, null))
 			{
 				return false;
 			}
-			if (currentCryptoKey == IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.currentCryptoKey)
+			if (currentCryptoKey == obscuredString6.currentCryptoKey)
 			{
-				return IIIJIIIIIIJIJIJJIIJJJJIJJIJIJIIJIIJIIIJIJJIIIJI(hiddenValue, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.hiddenValue);
+				return Method00138(hiddenValue, obscuredString6.hiddenValue);
 			}
-			return string.Equals(IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ(), IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ());
+			return string.Equals(Method00077(), obscuredString6.Method00077());
 		}
 
 		[SpecialName]
-		public static bool IJJIIIIJIIJIIJJIJIJJJJIIIJJJJIJIJIJIJIJJJJJJIJJ(ObscuredString JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII, ObscuredString JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ)
+		public static bool Method00141(ObscuredString obscuredString7, ObscuredString obscuredString8)
 		{
-			if (object.ReferenceEquals(JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII, JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ))
+			if (object.ReferenceEquals(obscuredString7, obscuredString8))
 			{
 				return true;
 			}
-			if (JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII == null || JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ == null)
+			if (obscuredString7 == null || obscuredString8 == null)
 			{
 				return false;
 			}
-			if (JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII.currentCryptoKey == JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ.currentCryptoKey)
+			if (obscuredString7.currentCryptoKey == obscuredString8.currentCryptoKey)
 			{
-				return IIIJIIIIIIJIJIJJIIJJJJIJJIJIJIIJIIJIIIJIJJIIIJI(JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII.hiddenValue, JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ.hiddenValue);
+				return Method00138(obscuredString7.hiddenValue, obscuredString8.hiddenValue);
 			}
-			return string.Equals(JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII.IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ(), JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ.IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ());
+			return string.Equals(obscuredString7.Method00077(), obscuredString8.Method00077());
 		}
 
 		private ObscuredString()
 		{
 		}
 
-		private ObscuredString(byte[] IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		private ObscuredString(byte[] arrayOfbyteValue34)
 		{
 			currentCryptoKey = cryptoKey;
-			hiddenValue = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			hiddenValue = arrayOfbyteValue34;
 			fakeValue = null;
 			inited = true;
 		}
 
 		[SpecialName]
-		public static string IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(ObscuredString IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static string Method00074(ObscuredString obscuredString9)
 		{
-			if (IJJIIIIJIIJIIJJIJIJJJJIIIJJJJIJIJIJIJIJJJJJJIJJ(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, null))
+			if (Method00141(obscuredString9, null))
 			{
 				return null;
 			}
-			return IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ();
+			return obscuredString9.Method00077();
 		}
 
 		public override int GetHashCode()
 		{
-			return IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ().GetHashCode();
+			return Method00077().GetHashCode();
 		}
 
-		public static void IJIJJJIJIJJIIIIIJIJJIIIIJIJIIIIJJJJJJJJIIJIIIJJ(string IJJIJJIIIIIJJIIJIIIIIIJJJJIIIJIJJIJJIIIIIIJIJJJ)
+		public static void Method00092(string text345)
 		{
-			cryptoKey = IJJIJJIIIIIJJIIJIIIIIIJJJJIIIJIJJIJJIIIIIIJIJJJ;
+			cryptoKey = text345;
 		}
 	}
 }

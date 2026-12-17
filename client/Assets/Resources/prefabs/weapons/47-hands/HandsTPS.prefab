@@ -59,25 +59,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e47d0156c51f51f9d12db5f2b055983e, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  IJIIJJIJJJJIIIIIIIJJJIJJIJIJJIIIIJJIJJIIIJIJJII:
+  dataClass2:
     weapon: 0
     skin: 0
     stickers:
     firestat: 0
-  JJIJJIIIIJJJIIIJJIJJJIIJIIJIIIIIJJIJIJIIJIJJJIJ: []
-  JIIIJJIIIJIJIJJIJIIJIJJIJIIJJIJIIIIJIJJIJJJIJJI:
+  arrayOfMonoBehaviour162_16: []
+  muzzleSettings2:
     enabled: 1
     transform: {fileID: 419550}
     meshRenderer: {fileID: 2343158}
-  IIIJIIJIIIIIIIJJIJJJIIIJIIIJIIIJJIJJIJJIIIIIJII: {x: 0.08599962, y: -0, z: 0.13899985}
-  JJJIIIIIJIIIIJIJIJIJJJIIJJJJIJIIIJJJIJIJIIJJJJI: {x: -0.7071068, y: 0.7071068, z: 1.3453592E-07, w: -7.1312556E-08}
-  JIIIIJIJIIJIIIIIJJIIIJJIJJIIIIIJJJJJJIIIIIIJJJJ:
+  vector3_127: {x: 0.08599962, y: -0, z: 0.13899985}
+  rotation10: {x: -0.7071068, y: 0.7071068, z: 1.3453592E-07, w: -7.1312556E-08}
+  fireStatSettings2:
     enabled: 0
     target: {fileID: 0}
     counters: []
     value: 0
-  IJJJIJIIIJIIJIJIJJIIIIJIJJJIJJIIIJJIIJIJIIIJJJI: []
-  IIJJJJIJJIJJJJIJJIIJJJIIJIJJIIIIJJIIJJJIJIJIJII:
+  arrayOfMonoBehaviour162_17: []
+  doubleWeaponClass2:
     enabled: 0
     leftWeapon: {fileID: 0}
     rightMuzzle:
@@ -91,14 +91,14 @@ MonoBehaviour:
     leftWeaponPosition: {x: 0, y: 0, z: 0}
     leftWeaponRotation: {x: 0, y: 0, z: 0}
     toogle: 0
-  JJIJJJIJJIIJIJJJIJJIJJJIIIIIJJJIJIIJIJJJJJIIIJI:
+  sparkEffectClass1:
     enabled: 0
     particle: {fileID: 0}
     transform: {fileID: 0}
     force: 100
     distance: 0
-  JIJIJIJIIJIIIIJJIIIJJJJIIJIJIIJIIJJJJJIJJJIJIJJ: 1
-  IJJJJIJJIJJJIIJIJJJIJIJIIIIIIJIJJIJIIIJJJIIJJJI: {fileID: 11454010}
+  flag405: 1
+  nTimer5: {fileID: 11454010}
 --- !u!82 &8261526
 AudioSource:
   serializedVersion: 3

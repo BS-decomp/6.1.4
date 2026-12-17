@@ -8,7 +8,7 @@ namespace BSCM.Game.Others
 
 		private void Start()
 		{
-			base.gameObject.AddComponent<IJJJJIJJJIJJJIJIIIIIJIJJIJJIIIJJJJIJJJJIJJIJJJJ>().JJJJIIIIJJIIIIJIJIJJJJJJJJJIIIIIIIIJJIIIIIIJJII = free;
+			base.gameObject.AddComponent<MonoBehaviour196>().flag289 = free;
 		}
 	}
 }

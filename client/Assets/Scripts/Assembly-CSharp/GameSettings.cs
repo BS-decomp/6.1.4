@@ -39,7 +39,7 @@ public class GameSettings : ScriptableObject
 	}
 
 	[SpecialName]
-	public static GameSettings JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ()
+	public static GameSettings Method00222()
 	{
 		if (Instance == null)
 		{
@@ -49,7 +49,7 @@ public class GameSettings : ScriptableObject
 	}
 
 	[SpecialName]
-	public static GameSettings IIIJIJIJIJIIIIIJIIJIIIJJJIIJIIIIJIJJJJJIJJJJIIJ()
+	public static GameSettings Method00223()
 	{
 		if (Instance == null)
 		{
@@ -59,7 +59,7 @@ public class GameSettings : ScriptableObject
 	}
 
 	[SpecialName]
-	public static GameSettings JIJJIIJIIIIIIIJJJJJJJIIJIJJJIJJIIJJJJIIJIJJIJJJ()
+	public static GameSettings Method00224()
 	{
 		if (Instance == null)
 		{
@@ -69,7 +69,7 @@ public class GameSettings : ScriptableObject
 	}
 
 	[SpecialName]
-	public static GameSettings JJIIJJJIIIIJIIIJJIJJJIIIIIJIIIJJIJIIIJJIJJIJIIJ()
+	public static GameSettings Method00225()
 	{
 		if (Instance == null)
 		{
@@ -79,7 +79,7 @@ public class GameSettings : ScriptableObject
 	}
 
 	[SpecialName]
-	public static GameSettings JJIIIIIIIIJIIIIIJIJJJJJJIJJIIIIIJJJJJIJJIJIJIJI()
+	public static GameSettings Method00226()
 	{
 		if (Instance == null)
 		{
@@ -89,7 +89,7 @@ public class GameSettings : ScriptableObject
 	}
 
 	[SpecialName]
-	public static GameSettings JJIJJIJIJJIIJJJIIJIIJIJJJJIJIJJIIJJJIJIJJIJIJII()
+	public static GameSettings Method00227()
 	{
 		if (Instance == null)
 		{

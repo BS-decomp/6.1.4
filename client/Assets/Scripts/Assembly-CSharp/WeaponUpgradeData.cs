@@ -3,27 +3,27 @@ using System;
 [Serializable]
 public class WeaponUpgradeData
 {
-	public IIIIJIJIJJIIJIIIJJJJIJJIJJIJJIIJIIJIIIJJJJIIJIJ Currency;
+	public Enum005 Currency;
 
 	public CryptoInt Price;
 
-	public CryptoInt FaceDamage = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(50);
+	public CryptoInt FaceDamage = CryptoInt.Method00074(50);
 
-	public CryptoInt BodyDamage = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(20);
+	public CryptoInt BodyDamage = CryptoInt.Method00074(20);
 
-	public CryptoInt HandDamage = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(10);
+	public CryptoInt HandDamage = CryptoInt.Method00074(10);
 
-	public CryptoInt LegDamage = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(5);
+	public CryptoInt LegDamage = CryptoInt.Method00074(5);
 
-	public CryptoFloat FireRate = CryptoFloat.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0.1f);
+	public CryptoFloat FireRate = CryptoFloat.Method00074(0.1f);
 
-	public CryptoFloat Accuracy = CryptoFloat.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(10f);
+	public CryptoFloat Accuracy = CryptoFloat.Method00074(10f);
 
-	public CryptoFloat FireAccuracy = CryptoFloat.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(10f);
+	public CryptoFloat FireAccuracy = CryptoFloat.Method00074(10f);
 
-	public CryptoInt Ammo = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(20);
+	public CryptoInt Ammo = CryptoInt.Method00074(20);
 
-	public CryptoInt MaxAmmo = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(100);
+	public CryptoInt MaxAmmo = CryptoInt.Method00074(100);
 
-	public CryptoFloat Mass = CryptoFloat.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0.01f);
+	public CryptoFloat Mass = CryptoFloat.Method00074(0.01f);
 }

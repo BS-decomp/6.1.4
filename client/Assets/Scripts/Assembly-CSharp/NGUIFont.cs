@@ -4,7 +4,7 @@ using System.Runtime.CompilerServices;
 using UnityEngine;
 
 [ExecuteInEditMode]
-public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII
+public class NGUIFont : ScriptableObject, Interface011
 {
 	[SerializeField]
 	[HideInInspector]
@@ -55,15 +55,15 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			return (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII == null) ? mFont : jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_bmFont();
+			Interface011 interface011_30 = replacement;
+			return (interface011_30 == null) ? mFont : interface011_30.get_bmFont();
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_31 = replacement;
+			if (interface011_31 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_bmFont(value);
+				interface011_31.set_bmFont(value);
 			}
 			else
 			{
@@ -76,15 +76,15 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			return (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null) ? jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_texWidth() : ((mFont == null) ? 1 : mFont.texWidth);
+			Interface011 interface011_32 = replacement;
+			return (interface011_32 != null) ? interface011_32.get_texWidth() : ((mFont == null) ? 1 : mFont.texWidth);
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_33 = replacement;
+			if (interface011_33 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_texWidth(value);
+				interface011_33.set_texWidth(value);
 			}
 			else if (mFont != null)
 			{
@@ -97,15 +97,15 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			return (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null) ? jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_texHeight() : ((mFont == null) ? 1 : mFont.texHeight);
+			Interface011 interface011_34 = replacement;
+			return (interface011_34 != null) ? interface011_34.get_texHeight() : ((mFont == null) ? 1 : mFont.texHeight);
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_35 = replacement;
+			if (interface011_35 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_texHeight(value);
+				interface011_35.set_texHeight(value);
 			}
 			else if (mFont != null)
 			{
@@ -118,8 +118,8 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			return (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null) ? jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_hasSymbols() : (mSymbols != null && mSymbols.Count != 0);
+			Interface011 interface011_36 = replacement;
+			return (interface011_36 != null) ? interface011_36.get_hasSymbols() : (mSymbols != null && mSymbols.Count != 0);
 		}
 	}
 
@@ -127,15 +127,15 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			return (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII == null) ? mSymbols : jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_symbols();
+			Interface011 interface011_37 = replacement;
+			return (interface011_37 == null) ? mSymbols : interface011_37.get_symbols();
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_38 = replacement;
+			if (interface011_38 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_symbols(value);
+				interface011_38.set_symbols(value);
 			}
 			else
 			{
@@ -144,27 +144,27 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 		}
 	}
 
-	public IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ atlas
+	public Interface001 atlas
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_39 = replacement;
+			if (interface011_39 != null)
 			{
-				return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_atlas();
+				return interface011_39.get_atlas();
 			}
-			return mAtlas as IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ;
+			return mAtlas as Interface001;
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_40 = replacement;
+			if (interface011_40 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_atlas(value);
+				interface011_40.set_atlas(value);
 			}
 			else
 			{
-				if (mAtlas as IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ == value)
+				if (mAtlas as Interface001 == value)
 				{
 					return;
 				}
@@ -183,7 +183,7 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 					mAtlas = null;
 					mMat = null;
 				}
-				JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+				Method00063();
 			}
 		}
 	}
@@ -192,15 +192,15 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_41 = replacement;
+			if (interface011_41 != null)
 			{
-				return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_material();
+				return interface011_41.get_material();
 			}
-			IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ = mAtlas as IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ;
-			if (iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ != null)
+			Interface001 interface001_69 = mAtlas as Interface001;
+			if (interface001_69 != null)
 			{
-				return iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_spriteMaterial();
+				return interface001_69.get_spriteMaterial();
 			}
 			if (mMat != null)
 			{
@@ -218,16 +218,16 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_42 = replacement;
+			if (interface011_42 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_material(value);
+				interface011_42.set_material(value);
 			}
 			else if (mMat != value)
 			{
 				mPMA = -1;
 				mMat = value;
-				JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+				Method00063();
 			}
 		}
 	}
@@ -245,15 +245,15 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_43 = replacement;
+			if (interface011_43 != null)
 			{
-				return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_premultipliedAlphaShader();
+				return interface011_43.get_premultipliedAlphaShader();
 			}
-			IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ = mAtlas as IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ;
-			if (iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ != null)
+			Interface001 interface001_70 = mAtlas as Interface001;
+			if (interface001_70 != null)
 			{
-				return iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_premultipliedAlpha();
+				return interface001_70.get_premultipliedAlpha();
 			}
 			if (mPMA == -1)
 			{
@@ -268,10 +268,10 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_44 = replacement;
+			if (interface011_44 != null)
 			{
-				return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_packedFontShader();
+				return interface011_44.get_packedFontShader();
 			}
 			if (mAtlas != null)
 			{
@@ -290,10 +290,10 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_45 = replacement;
+			if (interface011_45 != null)
 			{
-				return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_texture();
+				return interface011_45.get_texture();
 			}
 			Material material = this.material;
 			return (!(material != null)) ? null : (material.mainTexture as Texture2D);
@@ -304,24 +304,24 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_46 = replacement;
+			if (interface011_46 != null)
 			{
-				return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_uvRect();
+				return interface011_46.get_uvRect();
 			}
 			return (!(mAtlas != null) || sprite == null) ? new Rect(0f, 0f, 1f, 1f) : mUVRect;
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_47 = replacement;
+			if (interface011_47 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_uvRect(value);
+				interface011_47.set_uvRect(value);
 			}
 			else if (sprite == null && mUVRect != value)
 			{
 				mUVRect = value;
-				JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+				Method00063();
 			}
 		}
 	}
@@ -330,20 +330,20 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			return (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII == null) ? mFont.spriteName : jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_spriteName();
+			Interface011 interface011_48 = replacement;
+			return (interface011_48 == null) ? mFont.spriteName : interface011_48.get_spriteName();
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_49 = replacement;
+			if (interface011_49 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_spriteName(value);
+				interface011_49.set_spriteName(value);
 			}
 			else if (mFont.spriteName != value)
 			{
 				mFont.spriteName = value;
-				JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+				Method00063();
 			}
 		}
 	}
@@ -373,10 +373,10 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_50 = replacement;
+			if (interface011_50 != null)
 			{
-				return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_defaultSize();
+				return interface011_50.get_defaultSize();
 			}
 			if (isDynamic || mFont == null)
 			{
@@ -386,10 +386,10 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_51 = replacement;
+			if (interface011_51 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_defaultSize(value);
+				interface011_51.set_defaultSize(value);
 			}
 			else
 			{
@@ -402,18 +402,18 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_52 = replacement;
+			if (interface011_52 != null)
 			{
-				return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_sprite();
+				return interface011_52.get_sprite();
 			}
-			IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ = mAtlas as IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ;
-			if (mSprite == null && iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ != null && mFont != null && !string.IsNullOrEmpty(mFont.spriteName))
+			Interface001 interface001_71 = mAtlas as Interface001;
+			if (mSprite == null && interface001_71 != null && mFont != null && !string.IsNullOrEmpty(mFont.spriteName))
 			{
-				mSprite = iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.IIIJJJIIJIIJIJIJJJJJJIJIJIJJJIIIJIIIJIIIJIIJIJI(mFont.spriteName);
+				mSprite = interface001_71.Method00439(mFont.spriteName);
 				if (mSprite == null)
 				{
-					mSprite = iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.IIIJJJIIJIIJIJIJJJJJJIJIJIJJJIIIJIIIJIIIJIIJIJI(base.name);
+					mSprite = interface001_71.Method00439(base.name);
 				}
 				if (mSprite == null)
 				{
@@ -421,19 +421,19 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 				}
 				else
 				{
-					IJIIIJIJJJIJIJJJJJJJJJIIJJJIJIJIIJIJJJJIIIJJJJJ();
+					Method04118();
 				}
 				int i = 0;
 				for (int count = mSymbols.Count; i < count; i++)
 				{
-					symbols[i].JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+					symbols[i].Method00063();
 				}
 			}
 			return mSprite;
 		}
 	}
 
-	public JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII replacement
+	public Interface011 replacement
 	{
 		get
 		{
@@ -441,34 +441,34 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 			{
 				return null;
 			}
-			return mReplacement as JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII;
+			return mReplacement as Interface011;
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = value;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII == this)
+			Interface011 interface011_53 = value;
+			if (interface011_53 == this)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = null;
+				interface011_53 = null;
 			}
-			if (mReplacement as JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII)
+			if (mReplacement as Interface011 != interface011_53)
 			{
-				if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null && jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_replacement() == this)
+				if (interface011_53 != null && interface011_53.get_replacement() == this)
 				{
-					jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_replacement(null);
+					interface011_53.set_replacement(null);
 				}
 				if (mReplacement != null)
 				{
-					JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+					Method00063();
 				}
-				mReplacement = jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII as UnityEngine.Object;
-				if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+				mReplacement = interface011_53 as UnityEngine.Object;
+				if (interface011_53 != null)
 				{
 					mPMA = -1;
 					mMat = null;
 					mFont = null;
 					mDynamicFont = null;
 				}
-				JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+				Method00063();
 			}
 		}
 	}
@@ -477,8 +477,8 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			return (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII == null) ? (mDynamicFont != null) : jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_isDynamic();
+			Interface011 interface011_54 = replacement;
+			return (interface011_54 == null) ? (mDynamicFont != null) : interface011_54.get_isDynamic();
 		}
 	}
 
@@ -486,15 +486,15 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			return (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII == null) ? mDynamicFont : jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_dynamicFont();
+			Interface011 interface011_55 = replacement;
+			return (interface011_55 == null) ? mDynamicFont : interface011_55.get_dynamicFont();
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_56 = replacement;
+			if (interface011_56 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_dynamicFont(value);
+				interface011_56.set_dynamicFont(value);
 			}
 			else if (mDynamicFont != value)
 			{
@@ -503,7 +503,7 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 					material = null;
 				}
 				mDynamicFont = value;
-				JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+				Method00063();
 			}
 		}
 	}
@@ -512,50 +512,50 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	{
 		get
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			return (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII == null) ? mDynamicFontStyle : jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_dynamicFontStyle();
+			Interface011 interface011_57 = replacement;
+			return (interface011_57 == null) ? mDynamicFontStyle : interface011_57.get_dynamicFontStyle();
 		}
 		set
 		{
-			JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			Interface011 interface011_58 = replacement;
+			if (interface011_58 != null)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_dynamicFontStyle(value);
+				interface011_58.set_dynamicFontStyle(value);
 			}
 			else if (mDynamicFontStyle != value)
 			{
 				mDynamicFontStyle = value;
-				JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+				Method00063();
 			}
 		}
 	}
 
-	public BMSymbol IIIIIIIIJJIIIIIJIIJJJIJJJIJJJIJJJIJJJIJIJIIIJIJ(string JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII, int JIJIIIIJIJIJIJIIIJJIJIJJIJJJIJJJIIIJIIJJIIJJIII, int IIJIJJJIJJJJJIIIJJJIJJIJIJJJJJJJIJIIIJIIJIIIIJI)
+	public BMSymbol Method04119(string text1933, int number3292, int number3291)
 	{
 		int count = mSymbols.Count;
 		if (count == 0)
 		{
 			return null;
 		}
-		IIJIJJJIJJJJJIIIJJJIJJIJIJJJJJJJIJIIIJIIJIIIIJI -= JIJIIIIJIJIJIJIIIJJIJIJJIJJJIJJJIIIJIIJJIIJJIII;
+		number3291 -= number3292;
 		for (int i = 0; i < count; i++)
 		{
 			BMSymbol bMSymbol = mSymbols[i];
 			int length = bMSymbol.length;
-			if (length == 0 || IIJIJJJIJJJJJIIIJJJIJJIJIJJJJJJJIJIIIJIIJIIIIJI < length)
+			if (length == 0 || number3291 < length)
 			{
 				continue;
 			}
 			bool flag = true;
 			for (int j = 0; j < length; j++)
 			{
-				if (JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII[JIJIIIIJIJIJIJIIIJJIJIJJIJJJIJJJIIIJIIJJIIJJIII + j] != bMSymbol.sequence[j])
+				if (text1933[number3292 + j] != bMSymbol.sequence[j])
 				{
 					flag = false;
 					break;
 				}
 			}
-			if (flag && bMSymbol.IIIJIIJJIJJJJJIIIIIJJJIIIJJJJIJJJJIIIJIIIIJJJJI(atlas))
+			if (flag && bMSymbol.Method00057(atlas))
 			{
 				return bMSymbol;
 			}
@@ -564,73 +564,73 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 	}
 
 	[SpecialName]
-	public void JIJJJJIJIJIJIJJJJIJJIIIJJIIIJIIJIIJIIIJJJJJIJII(int IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	public void Method07643(int number3293)
 	{
-		defaultSize = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+		defaultSize = number3293;
 	}
 
-	public void IIJIJIIIJJIJJJJIIIIJJIIJJIJIJIIIIIIJJJJJIJIJJIJ(string IJIJJJJIIJJIJIJIIJIJIJJJJJIJJJIIJJIJJIJJJIIIIII, string IIIIJJIIIJIJIJIJJJJJJIIJIIIIIIJIIJJIJIIIIJJIJJJ)
+	public void Method04122(string text1935, string text1934)
 	{
-		BMSymbol bMSymbol = JIJJJIIIJIJIJIIIJIIJIIJJIIIIJJJIIIIIIIJJJIIIIIJ(IJIJJJJIIJJIJIJIIJIJIJJJJJIJJJIIJJIJJIJJJIIIIII, false);
+		BMSymbol bMSymbol = Method04674(text1935, false);
 		if (bMSymbol != null)
 		{
-			bMSymbol.sequence = IIIIJJIIIJIJIJIJJJJJJIIJIIIIIIJIIJJIJIIIIJJIJJJ;
+			bMSymbol.sequence = text1934;
 		}
-		JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+		Method00063();
 	}
 
-	public void IJJJIIIJIIIIJJJIJIIJIJIJJJIIJIIIJJJJIJJJJIIJIJI(string JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII)
+	public void Method04121(string text1936)
 	{
-		BMSymbol bMSymbol = JIJJJIIIJIJIJIIIJIIJIIJJIIIIJJJIIIIIIIJJJIIIIIJ(JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII, false);
+		BMSymbol bMSymbol = Method04674(text1936, false);
 		if (bMSymbol != null)
 		{
 			symbols.Remove(bMSymbol);
 		}
-		JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+		Method00063();
 	}
 
 	[SpecialName]
-	public void IIJIJIJJJIIJIIIIIIIIIIIIIIIIIJJIIIJJJJJJIJIJIII(JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	public void Method07644(Interface011 interface011_9)
 	{
-		JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
-		if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII == this)
+		Interface011 interface011_59 = interface011_9;
+		if (interface011_59 == this)
 		{
-			jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = null;
+			interface011_59 = null;
 		}
-		if (mReplacement as JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII)
+		if (mReplacement as Interface011 != interface011_59)
 		{
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null && jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_replacement() == this)
+			if (interface011_59 != null && interface011_59.get_replacement() == this)
 			{
-				jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_replacement(null);
+				interface011_59.set_replacement(null);
 			}
 			if (mReplacement != null)
 			{
-				JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+				Method00063();
 			}
-			mReplacement = jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII as UnityEngine.Object;
-			if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+			mReplacement = interface011_59 as UnityEngine.Object;
+			if (interface011_59 != null)
 			{
 				mPMA = -1;
 				mMat = null;
 				mFont = null;
 				mDynamicFont = null;
 			}
-			JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+			Method00063();
 		}
 	}
 
 	[SpecialName]
-	public Material IJIJIIJIIJIIJJIIIJIJJJJIIIIJJJIJIIJJJIIJIJIJJJI()
+	public Material Method07645()
 	{
-		JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-		if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+		Interface011 interface011_60 = replacement;
+		if (interface011_60 != null)
 		{
-			return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_material();
+			return interface011_60.get_material();
 		}
-		IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ = mAtlas as IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ;
-		if (iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ != null)
+		Interface001 interface001_72 = mAtlas as Interface001;
+		if (interface001_72 != null)
 		{
-			return iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_spriteMaterial();
+			return interface001_72.get_spriteMaterial();
 		}
 		if (mMat != null)
 		{
@@ -647,60 +647,60 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 		return null;
 	}
 
-	private BMSymbol JIJJJIIIJIJIJIIIJIIJIIJJIIIIJJJIIIIIIIJJJIIIIIJ(string JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII, bool IIJJJIJJJIIIJIJJIIJJJIJIJJJIJIIIIIJIJJIIJIIIIJI)
+	private BMSymbol Method04674(string text1937, bool flag1464)
 	{
 		int i = 0;
 		for (int count = mSymbols.Count; i < count; i++)
 		{
 			BMSymbol bMSymbol = mSymbols[i];
-			if (bMSymbol.sequence == JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII)
+			if (bMSymbol.sequence == text1937)
 			{
 				return bMSymbol;
 			}
 		}
-		if (IIJJJIJJJIIIJIJJIIJJJIJIJJJIJIIIIIJIJJIIJIIIIJI)
+		if (flag1464)
 		{
 			BMSymbol bMSymbol2 = new BMSymbol();
-			bMSymbol2.sequence = JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII;
+			bMSymbol2.sequence = text1937;
 			mSymbols.Add(bMSymbol2);
 			return bMSymbol2;
 		}
 		return null;
 	}
 
-	public void JJJJIJIJIIJIIIIIIJIIIJJJIJJIJJJJJJIIIJJJJIIIIJI(string JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII, string JIJJIJIJJJJIIIIIJJIJJIIIJJJJIJIJIIIJIIJIJJJJJIJ)
+	public void Method04120(string text1939, string text1938)
 	{
-		BMSymbol bMSymbol = JIJJJIIIJIJIJIIIJIIJIIJJIIIIJJJIIIIIIIJJJIIIIIJ(JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII, true);
-		bMSymbol.spriteName = JIJJIJIJJJJIIIIIJJIJJIIIJJJJIJIJIIIJIIJIJJJJJIJ;
-		JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+		BMSymbol bMSymbol = Method04674(text1939, true);
+		bMSymbol.spriteName = text1938;
+		Method00063();
 	}
 
 	[SpecialName]
-	public void JJJIIJJJJJJJJJIIIJIIIJJIIIJJJJJJJJIIJJJJIJJJIII(int IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	public void Method07646(int number3294)
 	{
-		JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-		if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+		Interface011 interface011_61 = replacement;
+		if (interface011_61 != null)
 		{
-			jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_texWidth(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			interface011_61.set_texWidth(number3294);
 		}
 		else if (mFont != null)
 		{
-			mFont.texWidth = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			mFont.texWidth = number3294;
 		}
 	}
 
-	public void IIJIIJIIIJJJIJJIJJIIJIIJJJJJJIIJIJIJJJIJIJJJIJI(string JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII, string JIJJIJIJJJJIIIIIJJIJJIIIJJJJIJIJIIIJIIJIJJJJJIJ)
+	public void Method07647(string text1941, string text1940)
 	{
-		BMSymbol bMSymbol = JIJJJIIIJIJIJIIIJIIJIIJJIIIIJJJIIIIIIIJJJIIIIIJ(JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII, true);
-		bMSymbol.spriteName = JIJJIJIJJJJIIIIIJJIJJIIIJJJJIJIJIIIJIIJIJJJJJIJ;
-		JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+		BMSymbol bMSymbol = Method04674(text1941, true);
+		bMSymbol.spriteName = text1940;
+		Method00063();
 	}
 
-	public bool IIIJJIJJIIIIIJIJJJJJIJIJJJJJJJJJJJJIJJJJIJJJIIJ(string IJIJJIJIJIIJJIIJJIJIIIJIIIJIIIIIJJIJIJJIJIJJJII)
+	public bool Method04123(string text1942)
 	{
-		if (!string.IsNullOrEmpty(IJIJJIJIJIIJJIIJJIJIIIJIIIJIIIIIJJIJIJJIJIJJJII))
+		if (!string.IsNullOrEmpty(text1942))
 		{
-			if (IJIJJIJIJIIJJIIJJIJIIIJIIIJIIIIIJJIJIJJIJIJJJII.Equals(spriteName))
+			if (text1942.Equals(spriteName))
 			{
 				return true;
 			}
@@ -708,7 +708,7 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 			for (int count = symbols.Count; i < count; i++)
 			{
 				BMSymbol bMSymbol = symbols[i];
-				if (IJIJJIJIJIIJJIIJJIJIIIJIIIJIIIIIJJIJIJJIJIJJJII.Equals(bMSymbol.spriteName))
+				if (text1942.Equals(bMSymbol.spriteName))
 				{
 					return true;
 				}
@@ -717,271 +717,271 @@ public class NGUIFont : ScriptableObject, JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJII
 		return false;
 	}
 
-	public void IJIIIJIJJJIJIJJJJJJJJJIIJJJIJIJIIJIJJJJIIIJJJJJ()
+	public void Method04118()
 	{
 		if (mAtlas == null)
 		{
 			return;
 		}
 		Texture texture = null;
-		IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ = mAtlas as IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ;
-		if (iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ != null)
+		Interface001 interface001_73 = mAtlas as Interface001;
+		if (interface001_73 != null)
 		{
-			texture = iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_texture();
+			texture = interface001_73.get_texture();
 		}
 		if (texture != null)
 		{
 			mUVRect = new Rect(mSprite.x - mSprite.paddingLeft, mSprite.y - mSprite.paddingTop, mSprite.width + mSprite.paddingLeft + mSprite.paddingRight, mSprite.height + mSprite.paddingTop + mSprite.paddingBottom);
-			mUVRect = IJIJJJJIJJJIJIIIIIIJJIJJIJIIJIJJIIJIIIJJIIJIIIJ.JIJIIJIIJIJJIIJIJIJIJIIJIJIJJIJJJJJIJIIIJJIIJIJ(mUVRect, texture.width, texture.height);
+			mUVRect = Class155.Method03293(mUVRect, texture.width, texture.height);
 			if (mSprite.hasPadding)
 			{
-				IIIJIJIJIIJJIIJIIIIIIIIJIIJJJJIIIIJJJIJIJIJJJIJ();
+				Method00044();
 			}
 		}
 	}
 
-	public UISpriteData IIIJJJIIJIIJIJIJJJJJJIJIJIJJJIIIJIIIJIIIJIIJIJI(string JIJJIJIJJJJIIIIIJJIJJIIIJJJJIJIJIIIJIIJIJJJJJIJ)
+	public UISpriteData Method00439(string text1943)
 	{
-		IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ = atlas;
-		if (iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ != null)
+		Interface001 interface001_74 = atlas;
+		if (interface001_74 != null)
 		{
-			return iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.IIIJJJIIJIIJIJIJJJJJJIJIJIJJJIIIJIIIJIIIJIIJIJI(JIJJIJIJJJJIIIIIJJIJJIIIJJJJIJIJIIIJIIJIJJJJJIJ);
+			return interface001_74.Method00439(text1943);
 		}
 		return null;
 	}
 
-	private void IIIJIJIJIIJJIIJIIIIIIIIJIIJJJJIIIIJJJIJIJIJJJIJ()
+	private void Method00044()
 	{
 		Texture texture = null;
-		IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ = mAtlas as IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ;
-		if (iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ != null)
+		Interface001 interface001_75 = mAtlas as Interface001;
+		if (interface001_75 != null)
 		{
-			texture = iIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ.get_texture();
+			texture = interface001_75.get_texture();
 		}
 		if (texture != null && mSprite != null)
 		{
-			Rect rect = IJIJJJJIJJJIJIIIIIIJJIJJIJIIJIJJIIJIIIJJIIJIIIJ.IIJJJIJIIIJJIIJJJIJJIJJIIIIIIIIIJIJIIIJIIJJIJJJ(mUVRect, this.texture.width, this.texture.height, true);
+			Rect rect = Class155.Method03294(mUVRect, this.texture.width, this.texture.height, true);
 			Rect rect2 = new Rect(mSprite.x, mSprite.y, mSprite.width, mSprite.height);
-			int jJIIIIJJIJIIIIIJJJJIIIIJIIJJIIJIIIJJIJJIJJIIJJI = Mathf.RoundToInt(rect2.xMin - rect.xMin);
-			int jJJJIIIJIIJJJJJJJIJIIIJIJJJJIIIJJJJIIIIJIJJIJIJ = Mathf.RoundToInt(rect2.yMin - rect.yMin);
-			int iIIJJIJJJJIJJIJJJIIIJIJIJIIJJJIIIIJJIJIJIIJJJII = Mathf.RoundToInt(rect2.xMax - rect.xMin);
-			int iJJJJIIJIJJJIJIJJJJJIJJIJJJJJJIJJIIIJJJIJJJIIII = Mathf.RoundToInt(rect2.yMax - rect.yMin);
-			mFont.IIIJIJIJIIJJIIJIIIIIIIIJIIJJJJIIIIJJJIJIJIJJJIJ(jJIIIIJJIJIIIIIJJJJIIIIJIIJJIIJIIIJJIJJIJJIIJJI, jJJJIIIJIIJJJJJJJIJIIIJIJJJJIIIJJJJIIIIJIJJIJIJ, iIIJJIJJJJIJJIJJJIIIJIJIJIIJJJIIIIJJIJIJIIJJJII, iJJJJIIJIJJJIJIJJJJJIJJIJJJJJJIJJIIIJJJIJJJIIII);
+			int number3623 = Mathf.RoundToInt(rect2.xMin - rect.xMin);
+			int number3624 = Mathf.RoundToInt(rect2.yMin - rect.yMin);
+			int number3625 = Mathf.RoundToInt(rect2.xMax - rect.xMin);
+			int number3626 = Mathf.RoundToInt(rect2.yMax - rect.yMin);
+			mFont.Method00044(number3623, number3624, number3625, number3626);
 		}
 	}
 
-	public bool IIIJJIJJJJJJIIJIIIIJJIJJJJIJIJJIIIJJJJJJIIJIJIJ(JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII JJIIIJIIJIJIIJJIJJJIIJJJJJJJIIIIIJIIIJJJJIIIIJJ)
+	public bool Method00441(Interface011 interface011_10)
 	{
-		if (JJIIIJIIJIJIIJJIJJJIIJJJJJJJIIIIIJIIIJJJJIIIIJJ == null)
+		if (interface011_10 == null)
 		{
 			return false;
 		}
-		if (JJIIIJIIJIJIIJJIJJJIIJJJJJJJIIIIIJIIIJJJJIIIIJJ == this)
+		if (interface011_10 == this)
 		{
 			return true;
 		}
-		JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-		return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null && jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.IIIJJIJJJJJJIIJIIIIJJIJJJJIJIJJIIIJJJJJJIIJIJIJ(JJIIIJIIJIJIIJJIJJJIIJJJJJJJIIIIIJIIIJJJJIIIIJJ);
+		Interface011 interface011_62 = replacement;
+		return interface011_62 != null && interface011_62.Method00441(interface011_10);
 	}
 
 	[SpecialName]
-	public Rect IJJIJJIIJJIIJIIIIJJIJJJIJJJJJIJIIIIIIIJIIJJJJII()
+	public Rect Method07648()
 	{
-		JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-		if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+		Interface011 interface011_63 = replacement;
+		if (interface011_63 != null)
 		{
-			return jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_uvRect();
+			return interface011_63.get_uvRect();
 		}
 		return (!(mAtlas != null) || sprite == null) ? new Rect(1732f, 1288f, 323f, 1423f) : mUVRect;
 	}
 
-	public void JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ()
+	public void Method00063()
 	{
-		JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII = replacement;
-		if (jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII != null)
+		Interface011 interface011_64 = replacement;
+		if (interface011_64 != null)
 		{
-			jIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+			interface011_64.Method00063();
 		}
 		mSprite = null;
-		JJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII[] array = IJIJJIIJIIIIJJIJJIJIIIIJIIJIJJJJIJJJJJJIIJJJIII.IJIJIJJIIJIIJIJJJJIIIJIJJJJIJJJIIJIJJIIIJJJJIJI<JJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII>();
+		MonoBehaviour419[] array = Class147.Method03059<MonoBehaviour419>();
 		int i = 0;
 		for (int num = array.Length; i < num; i++)
 		{
-			JJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII jJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII = array[i];
-			if (jJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII.enabled && IJIJJIIJIIIIJJIJJIJIIIIJIIJIJJJJIJJJJJJIIJJJIII.JIIJJIJIJJIIJJIJJJJIJJIIJIJJIIIIJJJIIIIIJIJIIJJ(jJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII.gameObject) && IJIJJIIJIIIIJJIJJIJIIIIJIIJIJJJJIJJJJJJIIJJJIII.JJJJIJJJIJJIJJIIJJIJIIJJIJIJJIIIIJJIJIJJJJJIIII(this, jJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII.IJJIIJIIJIIJIJIIIIJIJIIIIJIJJIJJIJJJJIIIIIIIIIJ()))
+			MonoBehaviour419 monoBehaviour419_193 = array[i];
+			if (monoBehaviour419_193.enabled && Class147.Method01027(monoBehaviour419_193.gameObject) && Class147.Method03112(this, monoBehaviour419_193.Method07176()))
 			{
-				JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = jJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII.IJJIIJIIJIIJIJIIIIJIJIIIIJIJJIJJIJJJJIIIIIIIIIJ();
-				jJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII.IIJIJJJJJIJIJIIJIIIIIIJJIJJIJJJIIIJIIIJIJIIIJII(null);
-				jJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII.IIJIJJJJJIJIJIIJIIIIIIJJIJJIJJJIIIJIIIJIJIIIJII(iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+				Interface011 interface011_65 = monoBehaviour419_193.Method07176();
+				monoBehaviour419_193.Method07153(null);
+				monoBehaviour419_193.Method07153(interface011_65);
 			}
 		}
 		int j = 0;
 		for (int count = symbols.Count; j < count; j++)
 		{
-			symbols[j].JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+			symbols[j].Method00063();
 		}
 	}
 
-	public void IJIJIIIIIJIJJIIIJJIIIJIJIJJJIIIIIIJIIIJJJJJIJJJ(string JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII, string JIJJIJIJJJJIIIIIJJIJJIIIJJJJIJIJIIIJIIJIJJJJJIJ)
+	public void Method07649(string text1945, string text1944)
 	{
-		BMSymbol bMSymbol = JIJJJIIIJIJIJIIIJIIJIIJJIIIIJJJIIIIIIIJJJIIIIIJ(JJIIJIIIIIIIIJIIJIIJJJIIIJJJJIJJIJIJIJIJJIIIIII, true);
-		bMSymbol.spriteName = JIJJIJIJJJJIIIIIJJIJJIIIJJJJIJIJIIIJIIJIJJJJJIJ;
-		JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ();
+		BMSymbol bMSymbol = Method04674(text1945, true);
+		bMSymbol.spriteName = text1944;
+		Method00063();
 	}
 
 	// Интерфейс IFont объявляет аксессоры методами — реализуем их явно, чтобы не конфликтовать с одноимёнными свойствами.
 
-	BMFont JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_bmFont()
+	BMFont Interface011.get_bmFont()
 	{
 		return bmFont;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_bmFont(BMFont value)
+	void Interface011.set_bmFont(BMFont value)
 	{
 		bmFont = value;
 	}
 
-	int JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_texWidth()
+	int Interface011.get_texWidth()
 	{
 		return texWidth;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_texWidth(int value)
+	void Interface011.set_texWidth(int value)
 	{
 		texWidth = value;
 	}
 
-	int JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_texHeight()
+	int Interface011.get_texHeight()
 	{
 		return texHeight;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_texHeight(int value)
+	void Interface011.set_texHeight(int value)
 	{
 		texHeight = value;
 	}
 
-	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_hasSymbols()
+	bool Interface011.get_hasSymbols()
 	{
 		return hasSymbols;
 	}
 
-	List<BMSymbol> JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_symbols()
+	List<BMSymbol> Interface011.get_symbols()
 	{
 		return symbols;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_symbols(List<BMSymbol> value)
+	void Interface011.set_symbols(List<BMSymbol> value)
 	{
 		symbols = value;
 	}
 
-	IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_atlas()
+	Interface001 Interface011.get_atlas()
 	{
 		return atlas;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_atlas(IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ value)
+	void Interface011.set_atlas(Interface001 value)
 	{
 		atlas = value;
 	}
 
-	Material JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_material()
+	Material Interface011.get_material()
 	{
 		return material;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_material(Material value)
+	void Interface011.set_material(Material value)
 	{
 		material = value;
 	}
 
-	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_premultipliedAlphaShader()
+	bool Interface011.get_premultipliedAlphaShader()
 	{
 		return premultipliedAlphaShader;
 	}
 
-	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_packedFontShader()
+	bool Interface011.get_packedFontShader()
 	{
 		return packedFontShader;
 	}
 
-	Texture2D JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_texture()
+	Texture2D Interface011.get_texture()
 	{
 		return texture;
 	}
 
-	Rect JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_uvRect()
+	Rect Interface011.get_uvRect()
 	{
 		return uvRect;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_uvRect(Rect value)
+	void Interface011.set_uvRect(Rect value)
 	{
 		uvRect = value;
 	}
 
-	string JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_spriteName()
+	string Interface011.get_spriteName()
 	{
 		return spriteName;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_spriteName(string value)
+	void Interface011.set_spriteName(string value)
 	{
 		spriteName = value;
 	}
 
-	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_isValid()
+	bool Interface011.get_isValid()
 	{
 		return isValid;
 	}
 
-	int JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_defaultSize()
+	int Interface011.get_defaultSize()
 	{
 		return defaultSize;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_defaultSize(int value)
+	void Interface011.set_defaultSize(int value)
 	{
 		defaultSize = value;
 	}
 
-	UISpriteData JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_sprite()
+	UISpriteData Interface011.get_sprite()
 	{
 		return sprite;
 	}
 
-	JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_replacement()
+	Interface011 Interface011.get_replacement()
 	{
 		return replacement;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_replacement(JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII value)
+	void Interface011.set_replacement(Interface011 value)
 	{
 		replacement = value;
 	}
 
-	bool JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_isDynamic()
+	bool Interface011.get_isDynamic()
 	{
 		return isDynamic;
 	}
 
-	Font JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_dynamicFont()
+	Font Interface011.get_dynamicFont()
 	{
 		return dynamicFont;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_dynamicFont(Font value)
+	void Interface011.set_dynamicFont(Font value)
 	{
 		dynamicFont = value;
 	}
 
-	FontStyle JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.get_dynamicFontStyle()
+	FontStyle Interface011.get_dynamicFontStyle()
 	{
 		return dynamicFontStyle;
 	}
 
-	void JIIIIIIJIJJJIIJJIIIJIIJIIIJIJJJJJIJJIIJJJJJJIII.set_dynamicFontStyle(FontStyle value)
+	void Interface011.set_dynamicFontStyle(FontStyle value)
 	{
 		dynamicFontStyle = value;
 	}

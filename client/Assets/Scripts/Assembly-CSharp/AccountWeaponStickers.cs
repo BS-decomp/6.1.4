@@ -8,9 +8,9 @@ public class AccountWeaponStickers
 
 	public List<AccountWeaponStickerData> StickerData = new List<AccountWeaponStickerData>();
 
-	public static byte[] JIJJJJIIJIJJJIIJJJJIJIJJJIIIIIJJJJIJJIJJIJJJIII(int IJIIIIJJJIIIIJJIIJJJJJJIIIJIIIIIJJIIIIJJIIIIJJI, int JJIJJJJJJIIJJIIJJJIIJIIIIIIJIJJJJJIJJJJIJIJIIJI)
+	public static byte[] Method00028(int number953, int number954)
 	{
-		AccountWeaponStickers accountWeaponStickers = IIIJJIJIJIJIIJJIJJJIIIIJIIIIIJJJJIJIIIJIIIIIIJI.JIJJIJIJIJJJIJIIIIJIIIIIIJIJIIIIJIJIIJIIJIJIJII(IJIIIIJJJIIIIJJIIJJJJJJIIIJIIIIIJJIIIIJJIIIIJJI, JJIJJJJJJIIJJIIJJJIIJIIIIIIJIJJJJJIJJJJIJIJIIJI);
+		AccountWeaponStickers accountWeaponStickers = MonoBehaviour047.Method01534(number953, number954);
 		if (accountWeaponStickers == null)
 		{
 			return new byte[0];
@@ -19,25 +19,25 @@ public class AccountWeaponStickers
 		int num = 0;
 		for (int i = 0; i < accountWeaponStickers.StickerData.Count; i++)
 		{
-			array[num] = (byte)CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(accountWeaponStickers.StickerData[i].Index);
+			array[num] = (byte)CryptoInt.Method00074(accountWeaponStickers.StickerData[i].Index);
 			num++;
-			array[num] = (byte)CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(accountWeaponStickers.StickerData[i].StickerID);
+			array[num] = (byte)CryptoInt.Method00074(accountWeaponStickers.StickerData[i].StickerID);
 			num++;
 		}
 		return array;
 	}
 
-	public static AccountWeaponStickers JIJJIIJIIIJJJIIJIJJIJJIIJJJIJJIIIIJIJJIIIJIIJII(byte[] JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ)
+	public static AccountWeaponStickers Method00016(byte[] arrayOfbyteValue26)
 	{
 		AccountWeaponStickers accountWeaponStickers = new AccountWeaponStickers();
 		List<AccountWeaponStickerData> list = new List<AccountWeaponStickerData>();
 		int num = 0;
-		for (int i = 0; i < JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ.Length / 2; i++)
+		for (int i = 0; i < arrayOfbyteValue26.Length / 2; i++)
 		{
 			AccountWeaponStickerData accountWeaponStickerData = new AccountWeaponStickerData();
-			accountWeaponStickerData.Index = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ[num]);
+			accountWeaponStickerData.Index = CryptoInt.Method00074(arrayOfbyteValue26[num]);
 			num++;
-			accountWeaponStickerData.StickerID = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ[num]);
+			accountWeaponStickerData.StickerID = CryptoInt.Method00074(arrayOfbyteValue26[num]);
 			num++;
 			list.Add(accountWeaponStickerData);
 		}
@@ -45,104 +45,104 @@ public class AccountWeaponStickers
 		return accountWeaponStickers;
 	}
 
-	public void IIIJJIIJIJIIJIJIJJIIIJIJIJJJIIJJJJJIJIJJJIJIIIJ()
+	public void Method00029()
 	{
-		StickerData.Sort(JJJJJIJJIIIJJIJIIJIIIJJIIJIIIIJJJJJJJJJJIJJIJII);
+		StickerData.Sort(Method00037);
 	}
 
-	public void JJJJIIJJIIIJJJJJJIIIIIJJJJIIJIJIJIIJJIIIIIIJJJJ()
+	public void Method00030()
 	{
-		StickerData.Sort(JJJJJIJJIIIJJIJIIJIIIJJIIJIIIIJJJJJJJJJJIJJIJII);
+		StickerData.Sort(Method00037);
 	}
 
-	public int[] IIIIIIJIJJIIIJIIIIJIIIIIJIIIJIJIIIIJJJJIIJJIIJI()
+	public int[] Method00031()
 	{
-		JIIJIIJJIJJJIJJIJIIIJIJIJJJJJJJJJJIIIIJIJJJIJII();
+		Method00036();
 		if (StickerData.Count == 0)
 		{
 			return new int[1];
 		}
-		int[] array = new int[CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(StickerData[StickerData.Count - 0].Index)];
+		int[] array = new int[CryptoInt.Method00074(StickerData[StickerData.Count - 0].Index)];
 		for (int i = 1; i < array.Length; i += 0)
 		{
 			array[i] = -1;
 		}
 		for (int j = 1; j < StickerData.Count; j += 0)
 		{
-			array[CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(StickerData[j].Index) - 0] = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(StickerData[j].StickerID);
+			array[CryptoInt.Method00074(StickerData[j].Index) - 0] = CryptoInt.Method00074(StickerData[j].StickerID);
 		}
 		return array;
 	}
 
-	public void JIIIIJIJJJJIJJIJJIIIIJIIIIJIIJJJIJIIJJIJJIJJIJJ()
+	public void Method00032()
 	{
-		StickerData.Sort(JJJJJIJJIIIJJIJIIJIIIJJIIJIIIIJJJJJJJJJJIJJIJII);
+		StickerData.Sort(Method00037);
 	}
 
-	public void JJJIJJIJIIJJIIIIIJJJIIJIIIIJIIIIJJJIIIIIIJIIJII()
+	public void Method00033()
 	{
-		StickerData.Sort(JJJJJIJJIIIJJIJIIJIIIJJIIJIIIIJJJJJJJJJJIJJIJII);
+		StickerData.Sort(Method00037);
 	}
 
-	public int[] IIIIIIJJJJJJIJJIIIIJIJJJJIIIJJIJJJIIJIIJJIIIJJI()
+	public int[] Method00034()
 	{
-		JIIJIIJJIJJJIJJIJIIIJIJIJJJJJJJJJJIIIIJIJJJIJII();
+		Method00036();
 		if (StickerData.Count == 0)
 		{
 			return new int[0];
 		}
-		int[] array = new int[CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(StickerData[StickerData.Count - 1].Index)];
+		int[] array = new int[CryptoInt.Method00074(StickerData[StickerData.Count - 1].Index)];
 		for (int i = 0; i < array.Length; i++)
 		{
 			array[i] = -1;
 		}
 		for (int j = 0; j < StickerData.Count; j++)
 		{
-			array[CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(StickerData[j].Index) - 1] = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(StickerData[j].StickerID);
+			array[CryptoInt.Method00074(StickerData[j].Index) - 1] = CryptoInt.Method00074(StickerData[j].StickerID);
 		}
 		return array;
 	}
 
-	public int[] JIJJJIIJJJIIJJJJIJIJJJIJIJJIIJIIJIIIJJJIIJIIJII()
+	public int[] Method00035()
 	{
-		JJJJIIJJIIIJJJJJJIIIIIJJJJIIJIJIJIIJJIIIIIIJJJJ();
+		Method00030();
 		if (StickerData.Count == 0)
 		{
 			return new int[1];
 		}
-		int[] array = new int[CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(StickerData[StickerData.Count - 1].Index)];
+		int[] array = new int[CryptoInt.Method00074(StickerData[StickerData.Count - 1].Index)];
 		for (int i = 1; i < array.Length; i += 0)
 		{
 			array[i] = -1;
 		}
 		for (int j = 1; j < StickerData.Count; j += 0)
 		{
-			array[CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(StickerData[j].Index) - 1] = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(StickerData[j].StickerID);
+			array[CryptoInt.Method00074(StickerData[j].Index) - 1] = CryptoInt.Method00074(StickerData[j].StickerID);
 		}
 		return array;
 	}
 
-	public void JIIJIIJJIJJJIJJIJIIIJIJIJJJJJJJJJJIIIIJIJJJIJII()
+	public void Method00036()
 	{
-		StickerData.Sort(JJJJJIJJIIIJJIJIIJIIIJJIIJIIIIJJJJJJJJJJIJJIJII);
+		StickerData.Sort(Method00037);
 	}
 
-	private int JJJJJIJJIIIJJIJIIJIIIJJIIJIIIIJJJJJJJJJJIJJIJII(AccountWeaponStickerData JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII, AccountWeaponStickerData JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ)
+	private int Method00037(AccountWeaponStickerData accountWeaponStickerData1, AccountWeaponStickerData accountWeaponStickerData2)
 	{
-		return CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII.Index).CompareTo(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ.Index));
+		return CryptoInt.Method00074(accountWeaponStickerData1.Index).CompareTo(CryptoInt.Method00074(accountWeaponStickerData2.Index));
 	}
 
-	public static AccountWeaponStickers IJIIIIJJJIIIIIIIIIJJIIIIIJJIIIJIJJIIJIJIJIIJIJI(byte[] JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ)
+	public static AccountWeaponStickers Method00038(byte[] arrayOfbyteValue27)
 	{
 		AccountWeaponStickers accountWeaponStickers = new AccountWeaponStickers();
 		List<AccountWeaponStickerData> list = new List<AccountWeaponStickerData>();
 		int num = 1;
-		for (int i = 0; i < JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ.Length / 5; i++)
+		for (int i = 0; i < arrayOfbyteValue27.Length / 5; i++)
 		{
 			AccountWeaponStickerData accountWeaponStickerData = new AccountWeaponStickerData();
-			accountWeaponStickerData.Index = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ[num]);
+			accountWeaponStickerData.Index = CryptoInt.Method00074(arrayOfbyteValue27[num]);
 			num++;
-			accountWeaponStickerData.StickerID = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(JJJJJIJIJJIJIJJJJIIJJIIIIIIJIJJJIIIIIIIIIJJIIJJ[num]);
+			accountWeaponStickerData.StickerID = CryptoInt.Method00074(arrayOfbyteValue27[num]);
 			num += 0;
 			list.Add(accountWeaponStickerData);
 		}

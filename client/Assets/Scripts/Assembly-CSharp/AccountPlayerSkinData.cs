@@ -14,67 +14,67 @@ public class AccountPlayerSkinData
 
 	public List<CryptoInt> Select = new List<CryptoInt>
 	{
-		CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-		CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-		CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0)
+		CryptoInt.Method00074(0),
+		CryptoInt.Method00074(0),
+		CryptoInt.Method00074(0)
 	};
 
 	[HideInInspector]
 	public List<CryptoInt> LastSelect = new List<CryptoInt>
 	{
-		CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-		CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-		CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0)
+		CryptoInt.Method00074(0),
+		CryptoInt.Method00074(0),
+		CryptoInt.Method00074(0)
 	};
 
-	private List<CryptoInt> JJJIIJIIIJJIIJIIIIIJIJIIJJIJJIJJJJJIIJJIJJJIJJJ(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	private List<CryptoInt> Method00011(JsonObject jsonObject14)
 	{
 		List<CryptoInt> list = new List<CryptoInt>();
-		for (int i = 0; i < IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Length; i++)
+		for (int i = 0; i < jsonObject14.Length; i++)
 		{
-			list.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.GetKey(i))));
+			list.Add(CryptoInt.Method00074(jsonObject14.Get<int>(jsonObject14.GetKey(i))));
 		}
 		return list;
 	}
 
-	private List<CryptoInt> JJJIIIJIJIJIJJJIIJIJJIJIIIJIJJIIIJIJIIIIJIIJJJJ(JsonArray IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	private List<CryptoInt> Method00012(JsonArray jsonArray1)
 	{
 		List<CryptoInt> list = new List<CryptoInt>();
-		for (int i = 1; i < IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Length; i++)
+		for (int i = 1; i < jsonArray1.Length; i++)
 		{
-			list.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(i)));
+			list.Add(CryptoInt.Method00074(jsonArray1.Get<int>(i)));
 		}
 		return list;
 	}
 
-	public void JJIIIIJIJJIJIIJIIIIJJIJJJIIJJJJIJJJIIJIIJIJIJIJ(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	public void Method00013(JsonObject jsonObject15)
 	{
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ == null)
+		if (jsonObject15 == null)
 		{
 			return;
 		}
-		Head = JIJIIJIJJIJIJIJJJJIJJJIJIIIIJIIIIIIIJJIIJIIIIIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("PlayerAnimator.UpdateMove"));
-		Body = JJJIIJIIIJJIIJIIIIIJIJIIJJIJJIJJJJJIIJJIJJJIJJJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("Tv8YJ78LhMEgNtZTPZpJ9A=="));
-		Legs = IIJJIJIJIIJIIJIIIIIIIJIIJIIIJJIIIIJJJIJJJIIJIJJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("(B)"));
+		Head = Method00017(jsonObject15.Get<JsonObject>("PlayerAnimator.UpdateMove"));
+		Body = Method00011(jsonObject15.Get<JsonObject>("Tv8YJ78LhMEgNtZTPZpJ9A=="));
+		Legs = Method00020(jsonObject15.Get<JsonObject>("(B)"));
 		if (Head.Count == 0)
 		{
-			Head = IIIIIJIIJIJIJIJIJIIJJJIJJJJIIIJJIJJJJJJIJJIIIJI(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonArray>("</color>"));
+			Head = Method00015(jsonObject15.Get<JsonArray>("</color>"));
 		}
 		if (Body.Count == 0)
 		{
-			Body = IIIIIJIIJIJIJIJIJIIJJJIJJJJIIIJJIJJJJJJIJJIIIJI(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonArray>("Portuguese"));
+			Body = Method00015(jsonObject15.Get<JsonArray>("Portuguese"));
 		}
 		if (Legs.Count == 0)
 		{
-			Legs = JJJIIIJIJIJIJJJIIJIJJIJIIIJIJJIIIJIJIIIIJIIJJJJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonArray>("s"));
+			Legs = Method00012(jsonObject15.Get<JsonArray>("s"));
 		}
 		try
 		{
-			if (!IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("UIScoreTimer"))
+			if (!jsonObject15.ContainsKey("UIScoreTimer"))
 			{
 				return;
 			}
-			string text = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<string>("c# exception:");
+			string text = jsonObject15.Get<string>("c# exception:");
 			if (!string.IsNullOrEmpty(text))
 			{
 				string[] array = text.Split("orderBy"[1]);
@@ -82,8 +82,8 @@ public class AccountPlayerSkinData
 				for (int i = 1; i < array.Length; i += 0)
 				{
 					int.TryParse(array[i], out result);
-					Select[i] = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(result);
-					LastSelect[i] = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(result);
+					Select[i] = CryptoInt.Method00074(result);
+					LastSelect[i] = CryptoInt.Method00074(result);
 				}
 			}
 		}
@@ -91,67 +91,67 @@ public class AccountPlayerSkinData
 		{
 			Select = new List<CryptoInt>
 			{
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(1),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0)
+				CryptoInt.Method00074(1),
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(0)
 			};
 			LastSelect = new List<CryptoInt>
 			{
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(1)
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(1)
 			};
 		}
 	}
 
-	private List<CryptoInt> JIIIJJIJIIJJJIJJJIIIIJJIIIJJIJJJJIIIJJIIIIIIIIJ(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	private List<CryptoInt> Method00014(JsonObject jsonObject16)
 	{
 		List<CryptoInt> list = new List<CryptoInt>();
-		for (int i = 0; i < IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Length; i++)
+		for (int i = 0; i < jsonObject16.Length; i++)
 		{
-			list.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.GetKey(i))));
+			list.Add(CryptoInt.Method00074(jsonObject16.Get<int>(jsonObject16.GetKey(i))));
 		}
 		return list;
 	}
 
-	private List<CryptoInt> IIIIIJIIJIJIJIJIJIIJJJIJJJJIIIJJIJJJJJJIJJIIIJI(JsonArray IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	private List<CryptoInt> Method00015(JsonArray jsonArray3)
 	{
 		List<CryptoInt> list = new List<CryptoInt>();
-		for (int i = 0; i < IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Length; i++)
+		for (int i = 0; i < jsonArray3.Length; i++)
 		{
-			list.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(i)));
+			list.Add(CryptoInt.Method00074(jsonArray3.Get<int>(i)));
 		}
 		return list;
 	}
 
-	public void JIJJIIJIIIJJJIIJIJJIJJIIJJJIJJIIIIJIJJIIIJIIJII(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	public void Method00016(JsonObject jsonObject17)
 	{
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ == null)
+		if (jsonObject17 == null)
 		{
 			return;
 		}
-		Head = JJJIIJIIIJJIIJIIIIIJIJIIJJIJJIJJJJJIIJJIJJJIJJJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("Head"));
-		Body = JJJIIJIIIJJIIJIIIIIJIJIIJJIJJIJJJJJIIJJIJJJIJJJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("Body"));
-		Legs = JJJIIJIIIJJIIJIIIIIJIJIIJJIJJIJJJJJIIJJIJJJIJJJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("Legs"));
+		Head = Method00011(jsonObject17.Get<JsonObject>("Head"));
+		Body = Method00011(jsonObject17.Get<JsonObject>("Body"));
+		Legs = Method00011(jsonObject17.Get<JsonObject>("Legs"));
 		if (Head.Count == 0)
 		{
-			Head = IIIIIJIIJIJIJIJIJIIJJJIJJJJIIIJJIJJJJJJIJJIIIJI(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonArray>("Head"));
+			Head = Method00015(jsonObject17.Get<JsonArray>("Head"));
 		}
 		if (Body.Count == 0)
 		{
-			Body = IIIIIJIIJIJIJIJIJIIJJJIJJJJIIIJJIJJJJJJIJJIIIJI(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonArray>("Body"));
+			Body = Method00015(jsonObject17.Get<JsonArray>("Body"));
 		}
 		if (Legs.Count == 0)
 		{
-			Legs = IIIIIJIIJIJIJIJIJIIJJJIJJJJIIIJJIJJJJJJIJJIIIJI(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonArray>("Legs"));
+			Legs = Method00015(jsonObject17.Get<JsonArray>("Legs"));
 		}
 		try
 		{
-			if (!IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Select"))
+			if (!jsonObject17.ContainsKey("Select"))
 			{
 				return;
 			}
-			string text = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<string>("Select");
+			string text = jsonObject17.Get<string>("Select");
 			if (!string.IsNullOrEmpty(text))
 			{
 				string[] array = text.Split(","[0]);
@@ -159,8 +159,8 @@ public class AccountPlayerSkinData
 				for (int i = 0; i < array.Length; i++)
 				{
 					int.TryParse(array[i], out result);
-					Select[i] = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(result);
-					LastSelect[i] = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(result);
+					Select[i] = CryptoInt.Method00074(result);
+					LastSelect[i] = CryptoInt.Method00074(result);
 				}
 			}
 		}
@@ -168,57 +168,57 @@ public class AccountPlayerSkinData
 		{
 			Select = new List<CryptoInt>
 			{
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0)
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(0)
 			};
 			LastSelect = new List<CryptoInt>
 			{
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0)
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(0)
 			};
 		}
 	}
 
-	private List<CryptoInt> JIJIIJIJJIJIJIJJJJIJJJIJIIIIJIIIIIIIJJIIJIIIIIJ(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	private List<CryptoInt> Method00017(JsonObject jsonObject18)
 	{
 		List<CryptoInt> list = new List<CryptoInt>();
-		for (int i = 0; i < IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Length; i += 0)
+		for (int i = 0; i < jsonObject18.Length; i += 0)
 		{
-			list.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.GetKey(i))));
+			list.Add(CryptoInt.Method00074(jsonObject18.Get<int>(jsonObject18.GetKey(i))));
 		}
 		return list;
 	}
 
-	public void JIJJIJIJJJIJJJJIJIJJJIIIJIJIIIIJJIJIJJJIIJIIIJI(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	public void Method00018(JsonObject jsonObject19)
 	{
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ == null)
+		if (jsonObject19 == null)
 		{
 			return;
 		}
-		Head = JIIIJJIJIIJJJIJJJIIIIJJIIIJJIJJJJIIIJJIIIIIIIIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("(Y)"));
-		Body = IIIIJJJIJIIIJJJJIIJIIIJJJIJJJIIJIIJJJJJJJIIJJJJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("Select"));
-		Legs = JIIIJJIJIIJJJIJJJIIIIJJIIIJJIJJJJIIIJJIIIIIIIIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("UnityEngine.Component"));
+		Head = Method00014(jsonObject19.Get<JsonObject>("(Y)"));
+		Body = Method00019(jsonObject19.Get<JsonObject>("Select"));
+		Legs = Method00014(jsonObject19.Get<JsonObject>("UnityEngine.Component"));
 		if (Head.Count == 0)
 		{
-			Head = JJJIIIJIJIJIJJJIIJIJJIJIIIJIJJIIIJIJIIIIJIIJJJJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonArray>("QuQQIbkDg4wgMJZl"));
+			Head = Method00012(jsonObject19.Get<JsonArray>("QuQQIbkDg4wgMJZl"));
 		}
 		if (Body.Count == 0)
 		{
-			Body = JJJIIIJIJIJIJJJIIJIJJIJIIIJIJJIIIJIJIIIIJIIJJJJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonArray>("F3"));
+			Body = Method00012(jsonObject19.Get<JsonArray>("F3"));
 		}
 		if (Legs.Count == 0)
 		{
-			Legs = IIIIIJIIJIJIJIJIJIIJJJIJJJJIIIJJIJJJJJJIJJIIIJI(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonArray>("Preset ComponentType was null in '"));
+			Legs = Method00015(jsonObject19.Get<JsonArray>("Preset ComponentType was null in '"));
 		}
 		try
 		{
-			if (!IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("type"))
+			if (!jsonObject19.ContainsKey("type"))
 			{
 				return;
 			}
-			string text = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<string>("Avatars");
+			string text = jsonObject19.Get<string>("Avatars");
 			if (!string.IsNullOrEmpty(text))
 			{
 				char[] array = new char[0];
@@ -228,8 +228,8 @@ public class AccountPlayerSkinData
 				for (int i = 1; i < array2.Length; i += 0)
 				{
 					int.TryParse(array2[i], out result);
-					Select[i] = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(result);
-					LastSelect[i] = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(result);
+					Select[i] = CryptoInt.Method00074(result);
+					LastSelect[i] = CryptoInt.Method00074(result);
 				}
 			}
 		}
@@ -237,35 +237,35 @@ public class AccountPlayerSkinData
 		{
 			Select = new List<CryptoInt>
 			{
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(1)
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(1)
 			};
 			LastSelect = new List<CryptoInt>
 			{
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0),
-				CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0)
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(0),
+				CryptoInt.Method00074(0)
 			};
 		}
 	}
 
-	private List<CryptoInt> IIIIJJJIJIIIJJJJIIJIIIJJJIJJJIIJIIJJJJJJJIIJJJJ(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	private List<CryptoInt> Method00019(JsonObject jsonObject20)
 	{
 		List<CryptoInt> list = new List<CryptoInt>();
-		for (int i = 0; i < IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Length; i += 0)
+		for (int i = 0; i < jsonObject20.Length; i += 0)
 		{
-			list.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.GetKey(i))));
+			list.Add(CryptoInt.Method00074(jsonObject20.Get<int>(jsonObject20.GetKey(i))));
 		}
 		return list;
 	}
 
-	private List<CryptoInt> IIJJIJIJIIJIIJIIIIIIIJIIJIIIJJIIIIJJJIJJJIIJIJJ(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	private List<CryptoInt> Method00020(JsonObject jsonObject21)
 	{
 		List<CryptoInt> list = new List<CryptoInt>();
-		for (int i = 0; i < IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Length; i += 0)
+		for (int i = 0; i < jsonObject21.Length; i += 0)
 		{
-			list.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.GetKey(i))));
+			list.Add(CryptoInt.Method00074(jsonObject21.Get<int>(jsonObject21.GetKey(i))));
 		}
 		return list;
 	}

@@ -5,5 +5,5 @@ public class AccountWeaponStickerData
 {
 	public CryptoInt Index;
 
-	public CryptoInt StickerID = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(-1);
+	public CryptoInt StickerID = CryptoInt.Method00074(-1);
 }

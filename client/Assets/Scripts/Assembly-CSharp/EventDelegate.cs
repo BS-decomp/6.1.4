@@ -93,7 +93,7 @@ public class EventDelegate
 		}
 
 		[SpecialName]
-		public object JIIJIIIJIIIJJJIIIIIJIIJJIIJIJJIJJIJIJJIJJIJJIJJ()
+		public object Method00203()
 		{
 			if (mValue != null)
 			{
@@ -138,42 +138,42 @@ public class EventDelegate
 		}
 
 		[SpecialName]
-		public void IJJIJIJIIJIIJJJJJIJJJIJIIIJIJIJIIJJJJJJIIJIIJII(object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public void Method00204(object value107)
 		{
-			mValue = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			mValue = value107;
 		}
 
 		[SpecialName]
-		public void IIJJJJJIJIJIIJJIJIIIIJJJJIIIIIIIIJIIIIJIIIJJJII(object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public void Method00205(object value108)
 		{
-			mValue = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			mValue = value108;
 		}
 
 		[SpecialName]
-		public void IJJIIJIIIJJIJIJIIIIIJIIJJIJJIIJIJIIIIJIJJJJIIII(object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public void Method00206(object value109)
 		{
-			mValue = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			mValue = value109;
 		}
 
-		public Parameter(object IJJIJJJJJIIIJJIJIJIJJIIIJJJJIIIIIIIJJJIJJIJIIII)
+		public Parameter(object value110)
 		{
-			mValue = IJJIJJJJJIIIJJIJIJIJJIIIJJJJIIIIIIIJJJIJJIJIIII;
+			mValue = value110;
 		}
 
-		public Parameter(UnityEngine.Object JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII, string JIJIJIJIIIJIJIJIIJIIJJIIIJJJJIIJIIJIJIJJIIJIIII)
+		public Parameter(UnityEngine.Object value111, string text373)
 		{
-			obj = JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII;
-			field = JIJIJIJIIIJIJIJIIJIIJJIIIJJJJIIJIIJIJIJJIIJIIII;
-		}
-
-		[SpecialName]
-		public void JJIJJIJIJJIJJIJJIIJIIIIJIIIIIJIJIIIJIJIIIJIJJJJ(object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
-		{
-			mValue = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			obj = value111;
+			field = text373;
 		}
 
 		[SpecialName]
-		public Type IJJJJIIIIJJIJIJJJIIIIIIJIIJJIJIJJJJJIJIJJIIIIII()
+		public void Method00207(object value112)
+		{
+			mValue = value112;
+		}
+
+		[SpecialName]
+		public Type Method00208()
 		{
 			if (mValue != null)
 			{
@@ -187,7 +187,7 @@ public class EventDelegate
 		}
 	}
 
-	public delegate void IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ();
+	public delegate void Delegate001();
 
 	[SerializeField]
 	private MonoBehaviour mTarget;
@@ -201,7 +201,7 @@ public class EventDelegate
 	public bool oneShot;
 
 	[NonSerialized]
-	private IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ mCachedCallback;
+	private Delegate001 mCachedCallback;
 
 	[NonSerialized]
 	private bool mRawDelegate;
@@ -262,7 +262,7 @@ public class EventDelegate
 		{
 			if (!mCached)
 			{
-				IJIIIIIIJJIIIJIJJIJIJJIJIIJJJIIIIJJIIJIJJIJIIIJ();
+				Method00213();
 			}
 			return mParameters;
 		}
@@ -274,7 +274,7 @@ public class EventDelegate
 		{
 			if (!mCached)
 			{
-				IJIIIIIIJJIIIJIJJIJIJJIJIIJJJIIIIJJIIJIJJIJIIIJ();
+				Method00213();
 			}
 			return (mRawDelegate && mCachedCallback != null) || (mTarget != null && !string.IsNullOrEmpty(mMethodName));
 		}
@@ -286,7 +286,7 @@ public class EventDelegate
 		{
 			if (!mCached)
 			{
-				IJIIIIIIJJIIIJIJJIJIJJIJIIJJJIIIIJJIIJIJJIJIIIJ();
+				Method00213();
 			}
 			if (mRawDelegate && mCachedCallback != null)
 			{
@@ -301,7 +301,7 @@ public class EventDelegate
 		}
 	}
 
-	public void JJIJIIIIJJJIIIJJIJJJIJJJJJJIJJJJIJIIJIIJJJJIJII()
+	public void Method00209()
 	{
 		mTarget = null;
 		mMethodName = null;
@@ -314,40 +314,40 @@ public class EventDelegate
 		mArgs = null;
 	}
 
-	public static void IJIJJJJJIJIJJJJJIIIIJIIJJIJJIJIIIIJIJIIJJJJIJJI(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, EventDelegate JJIJJIIJIIIIIIJJIJJJIIJJJIIJJIIIJIIIJIJIJIIJIJI)
+	public static void Method00210(List<EventDelegate> listOfEventDelegate27, EventDelegate eventDelegate1)
 	{
-		if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII != null)
+		if (listOfEventDelegate27 != null)
 		{
-			JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Clear();
-			JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Add(JJIJJIIJIIIIIIJJIJJJIIJJJIIJJIIIJIIIJIJIJIIJIJI);
+			listOfEventDelegate27.Clear();
+			listOfEventDelegate27.Add(eventDelegate1);
 		}
 	}
 
-	public override bool Equals(object JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII)
+	public override bool Equals(object value113)
 	{
-		if (JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII == null)
+		if (value113 == null)
 		{
 			return !isValid;
 		}
-		if (JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII is IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ)
+		if (value113 is Delegate001)
 		{
-			IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ iIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ = JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII as IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ;
-			if (iIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ.Equals(mCachedCallback))
+			Delegate001 delegate001_15 = value113 as Delegate001;
+			if (delegate001_15.Equals(mCachedCallback))
 			{
 				return true;
 			}
-			MonoBehaviour monoBehaviour = iIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ.Target as MonoBehaviour;
-			return mTarget == monoBehaviour && string.Equals(mMethodName, IIIJIIJIIJIJJIIJIIIJIIJJIJIJIIJJJIIJJIJIIJIJJJJ(iIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ));
+			MonoBehaviour monoBehaviour = delegate001_15.Target as MonoBehaviour;
+			return mTarget == monoBehaviour && string.Equals(mMethodName, Method00215(delegate001_15));
 		}
-		if (JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII is EventDelegate)
+		if (value113 is EventDelegate)
 		{
-			EventDelegate eventDelegate = JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII as EventDelegate;
+			EventDelegate eventDelegate = value113 as EventDelegate;
 			return mTarget == eventDelegate.mTarget && string.Equals(mMethodName, eventDelegate.mMethodName);
 		}
 		return false;
 	}
 
-	public void JJIIIIJIJIJIIJJIIJJIIJIIJJIJJIJIIJIJJIJJIJIJJJI()
+	public void Method00211()
 	{
 		mTarget = null;
 		mMethodName = null;
@@ -383,15 +383,15 @@ public class EventDelegate
 	{
 	}
 
-	public static void JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, EventDelegate JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ)
+	public static void Method00212(List<EventDelegate> listOfEventDelegate28, EventDelegate eventDelegate3)
 	{
-		JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ, JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.oneShot);
+		Method00212(listOfEventDelegate28, eventDelegate3, eventDelegate3.oneShot);
 	}
 
-	private void IJIIIIIIJJIIIJIJJIJIJJIJIIJJJIIIIJJIIJIJJIJIIIJ()
+	private void Method00213()
 	{
 		mCached = true;
-		if (mRawDelegate || (mCachedCallback != null && !(mCachedCallback.Target as MonoBehaviour != mTarget) && !(IIIJIIJIIJIJJIIJIIIJIIJJIJIJIIJJJIIJJIJIIJIJJJJ(mCachedCallback) != mMethodName)) || !(mTarget != null) || string.IsNullOrEmpty(mMethodName))
+		if (mRawDelegate || (mCachedCallback != null && !(mCachedCallback.Target as MonoBehaviour != mTarget) && !(Method00215(mCachedCallback) != mMethodName)) || !(mTarget != null) || string.IsNullOrEmpty(mMethodName))
 		{
 			return;
 		}
@@ -425,7 +425,7 @@ public class EventDelegate
 		mParameterInfos = mMethod.GetParameters();
 		if (mParameterInfos.Length == 0)
 		{
-			mCachedCallback = (IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ)Delegate.CreateDelegate(typeof(IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ), mTarget, mMethodName);
+			mCachedCallback = (Delegate001)Delegate.CreateDelegate(typeof(Delegate001), mTarget, mMethodName);
 			mArgs = null;
 			mParameters = null;
 			return;
@@ -447,7 +447,7 @@ public class EventDelegate
 		}
 	}
 
-	public void JJJJJJJIJJIJIIIJJIJIIJJJJJIIJJJIIJJJIJJIJJIJJJI()
+	public void Method00040()
 	{
 		mTarget = null;
 		mMethodName = null;
@@ -460,21 +460,21 @@ public class EventDelegate
 		mArgs = null;
 	}
 
-	public static void JIJJJIJJIJJJIJIJJJIJJIJJJJJJJIIIJIIJIJIJIJIIJII(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII)
+	public static void Method00214(List<EventDelegate> listOfEventDelegate29)
 	{
-		if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII == null)
+		if (listOfEventDelegate29 == null)
 		{
 			return;
 		}
 		int num = 0;
-		while (num < JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Count)
+		while (num < listOfEventDelegate29.Count)
 		{
-			EventDelegate eventDelegate = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII[num];
+			EventDelegate eventDelegate = listOfEventDelegate29[num];
 			if (eventDelegate != null)
 			{
 				try
 				{
-					eventDelegate.JIJJJIJJIJJJIJIJJJIJJIJJJJJJJIIIJIIJIJIJIJIIJII();
+					eventDelegate.Method00214();
 				}
 				catch (Exception ex)
 				{
@@ -487,17 +487,17 @@ public class EventDelegate
 						Debug.LogException(ex);
 					}
 				}
-				if (num >= JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Count)
+				if (num >= listOfEventDelegate29.Count)
 				{
 					break;
 				}
-				if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII[num] != eventDelegate)
+				if (listOfEventDelegate29[num] != eventDelegate)
 				{
 					continue;
 				}
 				if (eventDelegate.oneShot)
 				{
-					JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.RemoveAt(num);
+					listOfEventDelegate29.RemoveAt(num);
 					continue;
 				}
 			}
@@ -505,58 +505,58 @@ public class EventDelegate
 		}
 	}
 
-	public void IJIJJJJJIJIJJJJJIIIIJIIJJIJJIJIIIIJIJIIJJJJIJJI(MonoBehaviour JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ, string JIJJIIIJJJJIJJJIIIJIIJIIJJIIIJIJJJIIJIIJIIIJJII)
+	public void Method00210(MonoBehaviour monoBehaviour1, string text374)
 	{
-		JJJJJJJIJJIJIIIJJIJIIJJJJJIIJJJIIJJJIJJIJJIJJJI();
-		mTarget = JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
-		mMethodName = JIJJIIIJJJJIJJJIIIJIIJIIJJIIIJIJJJIIJIIJIIIJJII;
+		Method00040();
+		mTarget = monoBehaviour1;
+		mMethodName = text374;
 	}
 
-	private static string IIIJIIJIIJIJJIIJIIIJIIJJIJIJIIJJJIIJJIJIIJIJJJJ(IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ)
+	private static string Method00215(Delegate001 delegate001_2)
 	{
-		return JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ.Method.Name;
+		return delegate001_2.Method.Name;
 	}
 
-	public static EventDelegate IJIJJJJJIJIJJJJJIIIIJIIJJIJJIJIIIIJIJIIJJJJIJJI(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ)
+	public static EventDelegate Method00210(List<EventDelegate> listOfEventDelegate30, Delegate001 delegate001_3)
 	{
-		if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII != null)
+		if (listOfEventDelegate30 != null)
 		{
-			EventDelegate eventDelegate = new EventDelegate(JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ);
-			JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Clear();
-			JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Add(eventDelegate);
+			EventDelegate eventDelegate = new EventDelegate(delegate001_3);
+			listOfEventDelegate30.Clear();
+			listOfEventDelegate30.Add(eventDelegate);
 			return eventDelegate;
 		}
 		return null;
 	}
 
-	public static void JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, EventDelegate JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ, bool IIIJJIIIIJJIIJJJJIIJJJJIJJIJIJJIJJJJJJIJJIJIIJI)
+	public static void Method00212(List<EventDelegate> listOfEventDelegate31, EventDelegate eventDelegate4, bool flag648)
 	{
-		if (JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.mRawDelegate || JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.target == null || string.IsNullOrEmpty(JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.methodName))
+		if (eventDelegate4.mRawDelegate || eventDelegate4.target == null || string.IsNullOrEmpty(eventDelegate4.methodName))
 		{
-			JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.mCachedCallback, IIIJJIIIIJJIIJJJJIIJJJJIJJIJIJJIJJJJJJIJJIJIIJI);
+			Method00212(listOfEventDelegate31, eventDelegate4.mCachedCallback, flag648);
 		}
-		else if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII != null)
+		else if (listOfEventDelegate31 != null)
 		{
 			int i = 0;
-			for (int count = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Count; i < count; i++)
+			for (int count = listOfEventDelegate31.Count; i < count; i++)
 			{
-				EventDelegate eventDelegate = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII[i];
-				if (eventDelegate != null && eventDelegate.Equals(JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ))
+				EventDelegate eventDelegate = listOfEventDelegate31[i];
+				if (eventDelegate != null && eventDelegate.Equals(eventDelegate4))
 				{
 					return;
 				}
 			}
-			EventDelegate eventDelegate2 = new EventDelegate(JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.target, JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.methodName);
-			eventDelegate2.oneShot = IIIJJIIIIJJIIJJJJIIJJJJIJJIJIJJIJJJJJJIJJIJIIJI;
-			if (JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.mParameters != null && JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.mParameters.Length > 0)
+			EventDelegate eventDelegate2 = new EventDelegate(eventDelegate4.target, eventDelegate4.methodName);
+			eventDelegate2.oneShot = flag648;
+			if (eventDelegate4.mParameters != null && eventDelegate4.mParameters.Length > 0)
 			{
-				eventDelegate2.mParameters = new Parameter[JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.mParameters.Length];
-				for (int j = 0; j < JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.mParameters.Length; j++)
+				eventDelegate2.mParameters = new Parameter[eventDelegate4.mParameters.Length];
+				for (int j = 0; j < eventDelegate4.mParameters.Length; j++)
 				{
-					eventDelegate2.mParameters[j] = JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ.mParameters[j];
+					eventDelegate2.mParameters[j] = eventDelegate4.mParameters[j];
 				}
 			}
-			JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Add(eventDelegate2);
+			listOfEventDelegate31.Add(eventDelegate2);
 		}
 		else
 		{
@@ -564,78 +564,78 @@ public class EventDelegate
 		}
 	}
 
-	private static bool IJIJIJIIJJIIJIJIIIIJJJIJIIJIIJJJJIIJJIJIJIJIJJI(IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ)
+	private static bool Method00216(Delegate001 delegate001_4)
 	{
-		return JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ != null && JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ.Method != null;
+		return delegate001_4 != null && delegate001_4.Method != null;
 	}
 
-	public static EventDelegate JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ, bool IIIJJIIIIJJIIJJJJIIJJJJIJJIJIJJIJJJJJJIJJIJIIJI)
+	public static EventDelegate Method00212(List<EventDelegate> listOfEventDelegate32, Delegate001 delegate001_5, bool flag649)
 	{
-		if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII != null)
+		if (listOfEventDelegate32 != null)
 		{
 			int i = 0;
-			for (int count = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Count; i < count; i++)
+			for (int count = listOfEventDelegate32.Count; i < count; i++)
 			{
-				EventDelegate eventDelegate = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII[i];
-				if (eventDelegate != null && eventDelegate.Equals(JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ))
+				EventDelegate eventDelegate = listOfEventDelegate32[i];
+				if (eventDelegate != null && eventDelegate.Equals(delegate001_5))
 				{
 					return eventDelegate;
 				}
 			}
-			EventDelegate eventDelegate2 = new EventDelegate(JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ);
-			eventDelegate2.oneShot = IIIJJIIIIJJIIJJJJIIJJJJIJJIJIJJIJJJJJJIJJIJIIJI;
-			JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Add(eventDelegate2);
+			EventDelegate eventDelegate2 = new EventDelegate(delegate001_5);
+			eventDelegate2.oneShot = flag649;
+			listOfEventDelegate32.Add(eventDelegate2);
 			return eventDelegate2;
 		}
 		Debug.LogWarning("Attempting to add a callback to a list that's null");
 		return null;
 	}
 
-	public static EventDelegate IJIIJJJJIJIJIIJIIIJIJJIIIIJJJIJIJJJJIIIIIJIIJJI(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ)
+	public static EventDelegate Method00217(List<EventDelegate> listOfEventDelegate33, Delegate001 delegate001_6)
 	{
-		if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII != null)
+		if (listOfEventDelegate33 != null)
 		{
-			EventDelegate eventDelegate = new EventDelegate(JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ);
-			JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Clear();
-			JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Add(eventDelegate);
+			EventDelegate eventDelegate = new EventDelegate(delegate001_6);
+			listOfEventDelegate33.Clear();
+			listOfEventDelegate33.Add(eventDelegate);
 			return eventDelegate;
 		}
 		return null;
 	}
 
-	public static EventDelegate JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ)
+	public static EventDelegate Method00212(List<EventDelegate> listOfEventDelegate34, Delegate001 delegate001_7)
 	{
-		return JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ, false);
+		return Method00212(listOfEventDelegate34, delegate001_7, false);
 	}
 
-	private void IJIJJJJJIJIJJJJJIIIIJIIJJIJJIJIIIIJIJIIJJJJIJJI(IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ)
+	private void Method00210(Delegate001 delegate001_8)
 	{
-		JJJJJJJIJJIJIIIJJIJIIJJJJJIIJJJIIJJJIJJIJJIJJJI();
-		if (JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ != null && IJIJIJIIJJIIJIJIIIIJJJIJIIJIIJJJJIIJJIJIJIJIJJI(JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ))
+		Method00040();
+		if (delegate001_8 != null && Method00216(delegate001_8))
 		{
-			mTarget = JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ.Target as MonoBehaviour;
+			mTarget = delegate001_8.Target as MonoBehaviour;
 			if (mTarget == null)
 			{
 				mRawDelegate = true;
-				mCachedCallback = JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ;
+				mCachedCallback = delegate001_8;
 				mMethodName = null;
 			}
 			else
 			{
-				mMethodName = IIIJIIJIIJIJJIIJIIIJIIJJIJIJIIJJJIIJJIJIIJIJJJJ(JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ);
+				mMethodName = Method00215(delegate001_8);
 				mRawDelegate = false;
 			}
 		}
 	}
 
-	public static bool IJIJIJIIJJIIJIJIIIIJJJIJIIJIIJJJJIIJJIJIJIJIJJI(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII)
+	public static bool Method00216(List<EventDelegate> listOfEventDelegate35)
 	{
-		if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII != null)
+		if (listOfEventDelegate35 != null)
 		{
 			int i = 0;
-			for (int count = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Count; i < count; i++)
+			for (int count = listOfEventDelegate35.Count; i < count; i++)
 			{
-				EventDelegate eventDelegate = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII[i];
+				EventDelegate eventDelegate = listOfEventDelegate35[i];
 				if (eventDelegate != null && eventDelegate.isValid)
 				{
 					return true;
@@ -645,9 +645,9 @@ public class EventDelegate
 		return false;
 	}
 
-	private static bool IJIIJJIIJJJJIIIJJIIJIJIJJJIIJJIJIJIJJJIJIIJIJII(IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ)
+	private static bool Method00218(Delegate001 delegate001_9)
 	{
-		return JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ != null && JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ.Method == null;
+		return delegate001_9 != null && delegate001_9.Method == null;
 	}
 
 	public override int GetHashCode()
@@ -655,42 +655,42 @@ public class EventDelegate
 		return s_Hash;
 	}
 
-	private void JJJIJJIJIIIJIJIJJIJJIIJJJJIJJIJJJJJIIIJIIJIIIII(IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ)
+	private void Method00219(Delegate001 delegate001_10)
 	{
-		JJIJIIIIJJJIIIJJIJJJIJJJJJJIJJJJIJIIJIIJJJJIJII();
-		if (JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ != null && IJIIJJIIJJJJIIIJJIIJIJIJJJIIJJIJIJIJJJIJIIJIJII(JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ))
+		Method00209();
+		if (delegate001_10 != null && Method00218(delegate001_10))
 		{
-			mTarget = JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ.Target as MonoBehaviour;
+			mTarget = delegate001_10.Target as MonoBehaviour;
 			if (mTarget == null)
 			{
 				mRawDelegate = true;
-				mCachedCallback = JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ;
+				mCachedCallback = delegate001_10;
 				mMethodName = null;
 			}
 			else
 			{
-				mMethodName = IIIJIIJIIJIJJIIJIIIJIIJJIJIJIIJJJIIJJIJIIJIJJJJ(JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ);
+				mMethodName = Method00215(delegate001_10);
 				mRawDelegate = true;
 			}
 		}
 	}
 
-	public virtual int JJIIJJIIJIJIIIJIJJJIIIJIJIIIJJIIJIIJIJIIJJJJIJJ()
+	public virtual int Method00124()
 	{
 		return s_Hash;
 	}
 
-	public static bool JJJIJJJIIIIJJJJJIIJJIJJIJJJJJJJIIJIJJJJJJIIIJIJ(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, EventDelegate JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ)
+	public static bool Method00220(List<EventDelegate> listOfEventDelegate36, EventDelegate eventDelegate5)
 	{
-		if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII != null)
+		if (listOfEventDelegate36 != null)
 		{
 			int i = 0;
-			for (int count = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Count; i < count; i++)
+			for (int count = listOfEventDelegate36.Count; i < count; i++)
 			{
-				EventDelegate eventDelegate = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII[i];
-				if (eventDelegate != null && eventDelegate.Equals(JIIJIJIIJIJIIJIJJIIIJJIJIIJIJJJJIJIIIIJIIJJJJJJ))
+				EventDelegate eventDelegate = listOfEventDelegate36[i];
+				if (eventDelegate != null && eventDelegate.Equals(eventDelegate5))
 				{
-					JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.RemoveAt(i);
+					listOfEventDelegate36.RemoveAt(i);
 					return true;
 				}
 			}
@@ -698,17 +698,17 @@ public class EventDelegate
 		return false;
 	}
 
-	public static bool JJJIJJJIIIIJJJJJIIJJIJJIJJJJJJJIIJIJJJJJJIIIJIJ(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII, IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ)
+	public static bool Method00220(List<EventDelegate> listOfEventDelegate37, Delegate001 delegate001_11)
 	{
-		if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII != null)
+		if (listOfEventDelegate37 != null)
 		{
 			int i = 0;
-			for (int count = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Count; i < count; i++)
+			for (int count = listOfEventDelegate37.Count; i < count; i++)
 			{
-				EventDelegate eventDelegate = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII[i];
-				if (eventDelegate != null && eventDelegate.Equals(JIIIJJIJJJJJJIIIJJJJJJJIIIJIJIJJIIJIJJJIIIJIJJJ))
+				EventDelegate eventDelegate = listOfEventDelegate37[i];
+				if (eventDelegate != null && eventDelegate.Equals(delegate001_11))
 				{
-					JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.RemoveAt(i);
+					listOfEventDelegate37.RemoveAt(i);
 					return true;
 				}
 			}
@@ -716,21 +716,21 @@ public class EventDelegate
 		return false;
 	}
 
-	public static void IJJIJJIJIJJJJJIIIJJIIIIIJJIJIJJIIIJJIIJIJIIIIIJ(List<EventDelegate> JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII)
+	public static void Method00221(List<EventDelegate> listOfEventDelegate38)
 	{
-		if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII == null)
+		if (listOfEventDelegate38 == null)
 		{
 			return;
 		}
 		int num = 1;
-		while (num < JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Count)
+		while (num < listOfEventDelegate38.Count)
 		{
-			EventDelegate eventDelegate = JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII[num];
+			EventDelegate eventDelegate = listOfEventDelegate38[num];
 			if (eventDelegate != null)
 			{
 				try
 				{
-					eventDelegate.JIJJJIJJIJJJIJIJJJIJJIJJJJJJJIIIJIIJIJIJIJIIJII();
+					eventDelegate.Method00214();
 				}
 				catch (Exception ex)
 				{
@@ -743,17 +743,17 @@ public class EventDelegate
 						Debug.LogException(ex);
 					}
 				}
-				if (num >= JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.Count)
+				if (num >= listOfEventDelegate38.Count)
 				{
 					break;
 				}
-				if (JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII[num] != eventDelegate)
+				if (listOfEventDelegate38[num] != eventDelegate)
 				{
 					continue;
 				}
 				if (eventDelegate.oneShot)
 				{
-					JIJIIIJIIJJIJJJJJJIJJIIIIJIJIIIIIIJJIJIIIJJIJII.RemoveAt(num);
+					listOfEventDelegate38.RemoveAt(num);
 					continue;
 				}
 			}
@@ -761,16 +761,16 @@ public class EventDelegate
 		}
 	}
 
-	public EventDelegate(MonoBehaviour JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ, string JIJJIIIJJJJIJJJIIIJIIJIIJJIIIJIJJJIIJIIJIIIJJII)
+	public EventDelegate(MonoBehaviour monoBehaviour3, string text375)
 	{
-		IJIJJJJJIJIJJJJJIIIIJIIJJIJJIJIIIIJIJIIJJJJIJJI(JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ, JIJJIIIJJJJIJJJIIIJIIJIIJJIIIJIJJJIIJIIJIIIJJII);
+		Method00210(monoBehaviour3, text375);
 	}
 
-	public bool JIJJJIJJIJJJIJIJJJIJJIJJJJJJJIIIJIIJIJIJIJIIJII()
+	public bool Method00214()
 	{
 		if (!mCached)
 		{
-			IJIIIIIIJJIIIJIJJIJIJJIJIIJJJIIIIJJIIJIJJIJIIIJ();
+			Method00213();
 		}
 		if (mCachedCallback != null)
 		{
@@ -855,8 +855,8 @@ public class EventDelegate
 		return false;
 	}
 
-	public EventDelegate(IIIJIJIJIJJJIIJJJJJJJIJJIJJIJJJJIJIIJJIJJJIJIJJ JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ)
+	public EventDelegate(Delegate001 delegate001_12)
 	{
-		IJIJJJJJIJIJJJJJIIIIJIIJJIJJIJIIIIJIJIIJJJJIJJI(JIJIIJJIJIIJIJIJIJJJJJIIJIIJIIIIIIIJJIJIIIIIJIJ);
+		Method00210(delegate001_12);
 	}
 }

@@ -88,14 +88,14 @@ public class BMSymbol
 	}
 
 	[SpecialName]
-	public int JIIIJIIIIJJJIIIJIJIIIIJIJJJIJJIIIIIJIJIJIJJIJJJ()
+	public int Method00056()
 	{
 		return mWidth;
 	}
 
-	public bool IIIJIIJJIJJJJJIIIIIJJJIIIJJJJIJJJJIIIJIIIIJJJJI(IIIIIJIIJJJIJIJIJJIIIIJIIIJJJJJIIJIIIIIIIJIIJIJ IJJJIIJJIIIJJIIJJJIJJJJIJIIIIJIIIIIIJIJIIIIIJJI)
+	public bool Method00057(Interface001 interface001_1)
 	{
-		if (IJJJIIJJIIIJJIIJJJIJJJJIJIIIIJIIIIIIJIJIIIIIJJI == null)
+		if (interface001_1 == null)
 		{
 			return false;
 		}
@@ -106,8 +106,8 @@ public class BMSymbol
 				return false;
 			}
 			Texture texture = null;
-			mSprite = IJJJIIJJIIIJJIIJJJIJJJJIJIIIIJIIIIIIJIJIIIIIJJI.IIIJJJIIJIIJIJIJJJJJJIJIJIJJJIIIJIIIJIIIJIIJIJI(spriteName);
-			texture = IJJJIIJJIIIJJIIJJJIJJJJIJIIIIJIIIIIIJIJIIIIIJJI.get_texture();
+			mSprite = interface001_1.Method00439(spriteName);
+			texture = interface001_1.get_texture();
 			if (mSprite != null)
 			{
 				if (texture == null)
@@ -117,7 +117,7 @@ public class BMSymbol
 				else
 				{
 					mUV = new Rect(mSprite.x, mSprite.y, mSprite.width, mSprite.height);
-					mUV = IJIJJJJIJJJIJIIIIIIJJIJJIJIIJIJJIIJIIIJJIIJIIIJ.JIJIIJIIJIJJIIJIJIJIJIIJIJIJJIJJJJJIJIIIJJIIJIJ(mUV, texture.width, texture.height);
+					mUV = Class155.Method03293(mUV, texture.width, texture.height);
 					mOffsetX = mSprite.paddingLeft;
 					mOffsetY = mSprite.paddingTop;
 					mWidth = mSprite.width;
@@ -131,13 +131,13 @@ public class BMSymbol
 	}
 
 	[SpecialName]
-	public int IIIJJJIIJJJIJJJJJJIIJIJJIJIIJJIJIIIIJIIIIIIIJJI()
+	public int Method00058()
 	{
 		return mOffsetX;
 	}
 
 	[SpecialName]
-	public int JIIJIIIIIIIIIJIIJIIIIJIJIJIJJJJIJIIIJIIIJIIJIII()
+	public int Method00059()
 	{
 		if (mLength == 0)
 		{
@@ -147,28 +147,28 @@ public class BMSymbol
 	}
 
 	[SpecialName]
-	public int JIIJIIJIIIJIJJIIJJIIJJJJIJIIJIJJIJJJIIIJIJIJJII()
+	public int Method00060()
 	{
 		return mWidth;
 	}
 
-	public void JJJIIIJIIJIIJIIIIIJIJIIIJIJIIIJIIJJJIJIJIIJIJIJ()
+	public void Method00061()
 	{
 		mIsValid = true;
 	}
 
 	[SpecialName]
-	public int JJJJJIIJIJJJJJIIJJIIIIJIIJIIIIJIIJIIIIJJIIJJJJI()
+	public int Method00062()
 	{
 		return mOffsetX;
 	}
 
-	public void JJIIJIJIJJIJIIIJJJJIJJJJJIIIIJIIIJIIIIIIIJJJJIJ()
+	public void Method00063()
 	{
 		mIsValid = false;
 	}
 
-	public void JIJJIIIIIJJJIJIIIJJIJJIJIJIJIJJIIIIIIIJIJJJIJJJ()
+	public void Method00064()
 	{
 		mIsValid = true;
 	}

@@ -1,1 +1,1 @@
-public delegate void JIIIIJJIIIIJIIJJJJIIJIIIJIIIJIJIJJJIJIJJJIJIJII(YandexAppMetricaConfig IJIIIJJIIJIIJJIJIJIIJJIJJIJIJJIIIJIIJIIIJJJJIII);
+public delegate void Delegate044(YandexAppMetricaConfig yandexAppMetricaConfig3);

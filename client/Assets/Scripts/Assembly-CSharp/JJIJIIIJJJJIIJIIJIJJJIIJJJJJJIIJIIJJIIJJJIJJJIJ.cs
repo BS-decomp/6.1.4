@@ -1,5 +1,0 @@
-using System;
-
-public class JJIJIIIJJJJIIJIIJIJJJIIJJJJJJIIJIIJJIIJJJIJJJIJ : Attribute
-{
-}

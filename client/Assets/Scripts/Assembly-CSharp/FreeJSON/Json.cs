@@ -8,7 +8,7 @@ namespace FreeJSON
 {
 	public class Json
 	{
-		public static List<JJIIIIJJJJIIIIJJIJJJJIIIIJIJJIIIIJIIJJJJJIJIJJI> Converters = new List<JJIIIIJJJJIIIIJJIJJJJIIIIJIJJIIIIJIIJJJJJIJIJJI>();
+		public static List<Class301> Converters = new List<Class301>();
 
 		protected Dictionary<string, string> values = new Dictionary<string, string>();
 
@@ -56,9 +56,9 @@ namespace FreeJSON
 			}
 			for (int i = 0; i < Converters.Count; i++)
 			{
-				if (Converters[i].IIIIJJJIJJIJIIJJIIJJJIJIIJJIJIIJIJIJJIIJJIIJIIJ(value.GetType()))
+				if (Converters[i].Method05773(value.GetType()))
 				{
-					return Converters[i].JIJJJJIIJIJJJIIJJJJIJIJJJIIIIIJJJJIJJIJJIJJJIII(value);
+					return Converters[i].Method00028(value);
 				}
 			}
 			if (value is byte || value is sbyte)
@@ -236,11 +236,11 @@ namespace FreeJSON
 		{
 			for (int i = 0; i < Converters.Count; i++)
 			{
-				if (Converters[i].IIIIJJJIJJIJIIJJIIJJJIJIIJJIJIIJIJIJJIIJJIIJIIJ(type))
+				if (Converters[i].Method05773(type))
 				{
 					if (ContainsKey(key))
 					{
-						return Converters[i].JIJJIIJIIIJJJIIJIJJIJJIIJJJIJJIIIIJIJJIIIJIIJII(type, values[key]);
+						return Converters[i].Method00016(type, values[key]);
 					}
 					return null;
 				}

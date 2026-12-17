@@ -14,33 +14,33 @@ public struct YandexAppMetricaConfig
 		public double Longitude { get; set; }
 
 		[SpecialName]
-		public double IIIJIJIJJJIJJIIJJJJJJJJJIIIJJIJIJJJJIJIIJIIJJII()
+		public double Method07706()
 		{
 			return Longitude;
 		}
 
 		[SpecialName]
-		public void JIIJIJIIIIJJJIJJJJJIIIIJJJIJIIJIIJJIIIIJIIJJIIJ(double IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public void Method07707(double doubleValue55)
 		{
-			Longitude = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			Longitude = doubleValue55;
 		}
 
 		[SpecialName]
-		public void JJJJIIIIIIJIJIIIJJJJIJIIIJJJIIIIJJJJIJJJIIJJJII(double IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public void Method07708(double doubleValue56)
 		{
-			Latitude = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			Latitude = doubleValue56;
 		}
 
 		[SpecialName]
-		public void IIIJJIIJIIJIIIIJIIJJJJJIIIIIJJJJJJIJJIIIJJJJJIJ(double IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public void Method07709(double doubleValue57)
 		{
-			Latitude = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			Latitude = doubleValue57;
 		}
 
 		[SpecialName]
-		public void JIIJJIIIJJIIIIIJJIJJIIIIJJIJIIIJJIJJJIJJIIIJJJI(double IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public void Method07710(double doubleValue58)
 		{
-			Latitude = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			Latitude = doubleValue58;
 		}
 	}
 
@@ -65,14 +65,14 @@ public struct YandexAppMetricaConfig
 	public YandexAppMetricaPreloadInfo? PreloadInfo { get; set; }
 
 	[SpecialName]
-	public void IJJJIIIJIIJIIJJIIJJJIJJJIIIJIIIJIIJJJIIJJJIIJJJ(Coordinates? IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	public void Method07711(Coordinates? coordinates6)
 	{
-		Location = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+		Location = coordinates6;
 	}
 
-	public YandexAppMetricaConfig(string JJIJJIIIJIJJJIJIJJIJIIJIIJIIIIIIIIIJJIIJIIJIIIJ)
+	public YandexAppMetricaConfig(string text1961)
 	{
-		ApiKey = JJIJJIIIJIJJJIJIJJIJIIJIIJIIIIIIIIIJJIIJIIJIIIJ;
+		ApiKey = text1961;
 		AppVersion = null;
 		Location = null;
 		SessionTimeout = null;
@@ -85,26 +85,26 @@ public struct YandexAppMetricaConfig
 	}
 
 	[SpecialName]
-	public int? JIJJJIJJJIJJIIJJIJIIIIJJJJJJIJJIJJJIIJIIIIIIJJI()
+	public int? Method07712()
 	{
 		return SessionTimeout;
 	}
 
 	[SpecialName]
-	public Coordinates? JJJIJJIJJIIIJIIJJJJIJJJJIIJJIIIJJIJIIJJJIIJJIJI()
+	public Coordinates? Method07713()
 	{
 		return Location;
 	}
 
 	[SpecialName]
-	public bool? IJJJJIIJIJIJJJIIIJJJJJJJJIJJJJJIIIJJIJJIIJIJIJJ()
+	public bool? Method07714()
 	{
 		return TrackLocationEnabled;
 	}
 
 	[SpecialName]
-	public void IJIJIIJJJJJIJJJJJIIIJIJJIIIJIIIJJIIJJJIIJJJJJIJ(int? IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	public void Method07715(int? number3321)
 	{
-		SessionTimeout = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+		SessionTimeout = number3321;
 	}
 }

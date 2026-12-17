@@ -8,7 +8,7 @@ internal class OpJoinRandomRoomParams
 
 	public MatchmakingMode MatchingType;
 
-	public IJJIIIJIIJJIIIIJJIIIIIIJIIIJIIIJIIIJIJJJIIJJIJJ TypedLobby;
+	public Class173 TypedLobby;
 
 	public string SqlLobbyFilter;
 

@@ -4,7 +4,7 @@ using System.Collections.Generic;
 [Serializable]
 public class WeaponStoreData
 {
-	public IIIIJIJIJJIIJIIIJJJJIJJIJJIJJIIJIIJIIIJJJJIIJIJ Currency;
+	public Enum005 Currency;
 
 	public CryptoInt Price;
 

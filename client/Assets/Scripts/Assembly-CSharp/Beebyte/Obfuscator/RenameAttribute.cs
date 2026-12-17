@@ -5,55 +5,55 @@ namespace Beebyte.Obfuscator
 	[AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Enum | AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Field | AttributeTargets.Interface | AttributeTargets.Delegate)]
 	public class RenameAttribute : Attribute
 	{
-		private readonly string JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+		private readonly string text1;
 
-		public string JJIIIJJIJIJJJJIJJJIJIJJJIJIJIJIJJIIIIIJJJIJJIII()
+		public string Method00065()
 		{
-			return JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+			return text1;
 		}
 
 		private RenameAttribute()
 		{
 		}
 
-		public string IIJIJJJJIJIIIJIIIJJJIIJJJJIJJJIIJIJJJJJJJJIIIIJ()
+		public string Method00066()
 		{
-			return JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+			return text1;
 		}
 
-		public string JIIIJIJJIIIJIIJJJJIIJIIIJIJJIIIJJJIIJIJIJIIJIJI()
+		public string Method00067()
 		{
-			return JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+			return text1;
 		}
 
-		public string IJJJJJIJJIJJJJJJIJJIIIIJIJIJIJIIIIJIJJJIJJIJJII()
+		public string Method00068()
 		{
-			return JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+			return text1;
 		}
 
-		public string JIIJJIIJIJIIJJIJIJIJJIIJIJJJJJIJIJJIIJJJIJJJIJJ()
+		public string Method00069()
 		{
-			return JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+			return text1;
 		}
 
-		public string IIJJJJIIJIJJJJIJJIJIJJIJIJJJIIJIJJJJIJIJIJIIIIJ()
+		public string Method00070()
 		{
-			return JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+			return text1;
 		}
 
-		public RenameAttribute(string JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ)
+		public RenameAttribute(string text310)
 		{
-			this.JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ = JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+			this.text1 = text310;
 		}
 
-		public string IJIIIIIJIIJJIIIJJJJIJIJJJJJJIJIJJJIJIJJJJJIIJIJ()
+		public string Method00071()
 		{
-			return JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+			return text1;
 		}
 
-		public string JIJJIJIIIIJJJIIIIIIJIJJJIIJJIIIJIJIIIIJJJIJJIIJ()
+		public string Method00072()
 		{
-			return JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
+			return text1;
 		}
 	}
 }
