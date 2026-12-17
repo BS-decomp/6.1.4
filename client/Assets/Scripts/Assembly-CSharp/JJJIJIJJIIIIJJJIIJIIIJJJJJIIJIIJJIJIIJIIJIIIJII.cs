@@ -342,6 +342,10 @@ public class JJJIJIJJIIIIJJJIIJIIIJJJJJIIJIIJJIJIIJIIJIIIJII : MonoBehaviour, JI
 	private void Start()
 	{
 		UnityEngine.Object.DontDestroyOnLoad(base.gameObject);
+		if (Application.platform != RuntimePlatform.Android)
+		{
+			return;
+		}
 		IIIIIIIJIIIJJIIIJIIJJIJIIJJJJJJJJIJJIJJJJJJIIJJ();
 	}
 
