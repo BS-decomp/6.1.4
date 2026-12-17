@@ -1,6 +1,0 @@
-public enum JIIIJJIJJIJIIIJIJJJIIJJIJIJIIIJJIJIIIJJJJJJJJJJ
-{
-	Head = 0,
-	Body = 1,
-	Legs = 2
-}

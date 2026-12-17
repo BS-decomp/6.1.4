@@ -6,7 +6,7 @@ using UnityEngine;
 [Serializable]
 public class vp_State
 {
-	public IIJIIJJIJJIIIJJJIJJIIJJJIJJIIJIIIIJIJJJJIJJIJII StateManager;
+	public Class083 StateManager;
 
 	public string TypeName;
 
@@ -14,7 +14,7 @@ public class vp_State
 
 	public TextAsset TextAsset;
 
-	public JIIJJIJJJIIJJIJJJIIJJIIJIJIJJJJJJJIIIIJIIIIIIII Preset;
+	public Class228 Preset;
 
 	public List<int> StatesToBlock;
 
@@ -37,11 +37,11 @@ public class vp_State
 			{
 				if (m_Enabled)
 				{
-					StateManager.IJIIJJJJJIIIIJIJJIJIJIIJJJJIIJIJJJJIIJIIIIJJIJJ(this);
+					StateManager.Method01873(this);
 				}
 				else
 				{
-					StateManager.IIJIIJJIJIIIJJIJIJJIJJIIJJIJJIIJJIJIIJJJIIIIIIJ(this);
+					StateManager.Method01872(this);
 				}
 			}
 		}
@@ -75,85 +75,85 @@ public class vp_State
 		}
 	}
 
-	public vp_State(string IJJJIIIJIIIIJJIJJIJJIIJJIIIIIIJIIIIIIJJIJIIIJIJ, string IJIJJIJIIJIIIIIIIJJIJJIJJJIJIIIIIIJIJIIIJJIJIIJ = "Untitled", string IJIIJIJIJIJJIJJJIJIJIIJIJIIJJJJIIIIIIIJIIJIIJIJ = null, TextAsset IIJJJIJIIJIJIJIIJIJIJJJIIIIIJIJJJJJJJJJJIIJIIJI = null)
+	public vp_State(string text1985, string text1984 = "Untitled", string text1983 = null, TextAsset textAsset13 = null)
 	{
-		TypeName = IJJJIIIJIIIIJJIJJIJJIIJJIIIIIIJIIIIIIJJIJIIIJIJ;
-		Name = IJIJJIJIIJIIIIIIIJJIJJIJJJIJIIIIIIJIJIIIJJIJIIJ;
-		TextAsset = IIJJJIJIIJIJIJIIJIJIJJJIIIIIJIJJJJJJJJJJIIJIIJI;
+		TypeName = text1985;
+		Name = text1984;
+		TextAsset = textAsset13;
 	}
 
-	public void JJJIJJJIJIJIIIJIJJIJJJJIJIJJIIIIIJIJJJJIIJIIIIJ(vp_State JJJJJJJIJJJIIIIJIJJIJIJJJJJIIIJJJJJJIIIJJIJIJIJ)
+	public void Method07764(vp_State vp_State5)
 	{
-		if (CurrentlyBlockedBy.Contains(JJJJJJJIJJJIIIIJIJJIJIJJJJJIIIJJJJJJIIIJJIJIJIJ))
+		if (CurrentlyBlockedBy.Contains(vp_State5))
 		{
-			CurrentlyBlockedBy.Remove(JJJJJJJIJJJIIIIJIJJIJIJJJJJIIIJJJJJJIIIJJIJIJIJ);
+			CurrentlyBlockedBy.Remove(vp_State5);
 		}
 	}
 
 	[SpecialName]
-	public void JJJJJJIIJJIIIJIIIJJJJJJIIIJIIIJJIJJJJJJJJIIIJII(bool IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	public void Method07765(bool flag1465)
 	{
-		m_Enabled = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+		m_Enabled = flag1465;
 		if (Application.isPlaying && StateManager != null)
 		{
 			if (m_Enabled)
 			{
-				StateManager.IJIIJJJJJIIIIJIJJIJIJIIJJJJIIJIJJJJIIJIIIIJJIJJ(this);
+				StateManager.Method01873(this);
 			}
 			else
 			{
-				StateManager.IIJIIJJIJIIIJJIJIJJIJJIIJJIJJIIJJIJIIJJJIIIIIIJ(this);
+				StateManager.Method01872(this);
 			}
 		}
 	}
 
-	public void JJIIIIIJIIIJJJIIJJJJIIJIIJIJIIJJIJJIIIJJIIIIJIJ(vp_State JJJJJJJIJJJIIIIJIJJIJIJJJJJIIIJJJJJJIIIJJIJIJIJ)
+	public void Method07766(vp_State vp_State6)
 	{
-		if (!CurrentlyBlockedBy.Contains(JJJJJJJIJJJIIIIJIJJIJIJJJJJIIIJJJJJJIIIJJIJIJIJ))
+		if (!CurrentlyBlockedBy.Contains(vp_State6))
 		{
-			CurrentlyBlockedBy.Add(JJJJJJJIJJJIIIIJIJJIJIJJJJJIIIJJJJJJIIIJJIJIJIJ);
+			CurrentlyBlockedBy.Add(vp_State6);
 		}
 	}
 
 	[SpecialName]
-	public bool IIIIIIIJIJIJJJIIIIJJIIJIIJIJIJJIJJJJJIJIJIIIIIJ()
+	public bool Method07767()
 	{
 		return m_Enabled;
 	}
 
-	public void IIJIIIJIIIJJIIIJJJJIJIJJIIJJIJJJIJIJJIIIJJIJIJJ(vp_State JJJJJJJIJJJIIIIJIJJIJIJJJJJIIIJJJJJJIIIJJIJIJIJ)
+	public void Method07768(vp_State vp_State7)
 	{
-		if (CurrentlyBlockedBy.Contains(JJJJJJJIJJJIIIIJIJJIJIJJJJJIIIJJJJJJIIIJJIJIJIJ))
+		if (CurrentlyBlockedBy.Contains(vp_State7))
 		{
-			CurrentlyBlockedBy.Remove(JJJJJJJIJJJIIIIJIJJIJIJJJJJIIIJJJJJJIIIJJIJIJIJ);
+			CurrentlyBlockedBy.Remove(vp_State7);
 		}
 	}
 
 	[SpecialName]
-	public int JIJJJIIIJJJJIIIJIIIIJJJJJIJJJJIIIJIJJIIJJJJJIII()
+	public int Method07769()
 	{
 		return CurrentlyBlockedBy.Count;
 	}
 
 	[SpecialName]
-	public bool IIJIJIJIIJIIJJIJIJIIJIJJJIIJIIJJIIIIJIJJIJJJJJI()
+	public bool Method07770()
 	{
 		return m_Enabled;
 	}
 
 	[SpecialName]
-	public void IIIJJJJIIIJJIIIJJJIJIIIIIJIJJIJIJIIJIIJIIJJJIJJ(bool IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	public void Method07771(bool flag1466)
 	{
-		m_Enabled = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+		m_Enabled = flag1466;
 		if (Application.isPlaying && StateManager != null)
 		{
 			if (m_Enabled)
 			{
-				StateManager.IJIIJJJJJIIIIJIJJIJIJIIJJJJIIJIJJJJIIJIIIIJJIJJ(this);
+				StateManager.Method01873(this);
 			}
 			else
 			{
-				StateManager.IIJIIJJIJIIIJJIJIJJIJJIIJJIJJIIJJIJIIJJJIIIIIIJ(this);
+				StateManager.Method01872(this);
 			}
 		}
 	}

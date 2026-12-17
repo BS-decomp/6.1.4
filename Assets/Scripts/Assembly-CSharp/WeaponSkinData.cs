@@ -3,7 +3,7 @@ using System;
 [Serializable]
 public class WeaponSkinData
 {
-	public JJIJJIIJJIIIJIJJIIIJJIJJJJIIIJJIJJJIJJJJJIJJIJJ Quality;
+	public Enum085 Quality;
 
 	public CryptoInt ID;
 

@@ -24,52 +24,52 @@ namespace CodeStage.AntiCheat.ObscuredTypes
 		[SerializeField]
 		private bool inited;
 
-		public static int IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(bool IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, byte IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI)
+		public static int Method00073(bool flag641, byte byteValue188)
 		{
-			if (IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI == 0)
+			if (byteValue188 == 0)
 			{
-				IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI = cryptoKey;
+				byteValue188 = cryptoKey;
 			}
-			int num = ((!IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI) ? 181 : 213);
-			return num ^ IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI;
+			int num = ((!flag641) ? 181 : 213);
+			return num ^ byteValue188;
 		}
 
 		[SpecialName]
-		public static ObscuredBool IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(bool IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static ObscuredBool Method00074(bool flag642)
 		{
-			ObscuredBool result = new ObscuredBool(IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI));
-			if (IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.JJJJIJJIJJIIJJJJJIJIJIJIJIJIJIJJJJJIJJIJIJJIIIJ())
+			ObscuredBool result = new ObscuredBool(Method00073(flag642));
+			if (MonoBehaviour199.Method04071())
 			{
-				result.fakeValue = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+				result.fakeValue = flag642;
 				result.fakeValueChanged = true;
 			}
 			return result;
 		}
 
 		[SpecialName]
-		public static bool IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(ObscuredBool IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static bool Method00074(ObscuredBool obscuredBool2)
 		{
-			return IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ();
+			return obscuredBool2.Method00077();
 		}
 
-		public static void JIIJIJJJJIJJIJIIJIIJJIIJIJIJJIJJIJJIIIJJJIIIIJJ(byte IJJIJJIIIIIJJIIJIIIIIIJJJJIIIJIJJIJJIIIIIIJIJJJ)
+		public static void Method00075(byte byteValue189)
 		{
-			cryptoKey = IJJIJJIIIIIJJIIJIIIIIIJJJJIIIJIJJIJJIIIIIIJIJJJ;
+			cryptoKey = byteValue189;
 		}
 
-		public void JIIIJIIIIJJIIIIIJIIJJJJJIIJIIJIJJJIIJJIJJJIIJII()
+		public void Method00076()
 		{
-			bool iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ();
+			bool flag1467 = Method00077();
 			currentCryptoKey = (byte)UnityEngine.Random.Range(1, 150);
-			hiddenValue = IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, currentCryptoKey);
+			hiddenValue = Method00073(flag1467, currentCryptoKey);
 		}
 
-		private bool IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ()
+		private bool Method00077()
 		{
 			if (!inited)
 			{
 				currentCryptoKey = cryptoKey;
-				hiddenValue = IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(false);
+				hiddenValue = Method00073(false);
 				fakeValue = false;
 				fakeValueChanged = true;
 				inited = true;
@@ -77,52 +77,52 @@ namespace CodeStage.AntiCheat.ObscuredTypes
 			int num = hiddenValue;
 			num ^= currentCryptoKey;
 			bool flag = num != 181;
-			if (IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.JJJJIJJIJJIIJJJJJIJIJIJIJIJIJIJJJJJIJJIJIJJIIIJ() && fakeValueChanged && flag != fakeValue)
+			if (MonoBehaviour199.Method04071() && fakeValueChanged && flag != fakeValue)
 			{
-				IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.IJIIJIIIIJJJIJIJJIIIIJJJJIJJIJJJIIJJJIIJIJIJJJI().JJIIIJJIJJIIJJIJIIJIJJJIIJIIJJIJIJIIIJJIJIIJJJI();
+				MonoBehaviour199.Method01031().Method05592();
 			}
 			return flag;
 		}
 
-		public override bool Equals(object JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII)
+		public override bool Equals(object value61)
 		{
-			if (!(JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII is ObscuredBool))
+			if (!(value61 is ObscuredBool))
 			{
 				return false;
 			}
-			return Equals((ObscuredBool)JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII);
+			return Equals((ObscuredBool)value61);
 		}
 
-		private ObscuredBool(int IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		private ObscuredBool(int number990)
 		{
 			currentCryptoKey = cryptoKey;
-			hiddenValue = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+			hiddenValue = number990;
 			fakeValue = false;
 			fakeValueChanged = false;
 			inited = true;
 		}
 
-		public int IIIIIJIIJIIIJJJJIIJJJIIIIJJJIIJJJIIIIIJIJJIJIIJ()
+		public int Method00078()
 		{
-			IJJIIJIJJJJJIJJJJIIIIIIIJJIJIIIJIJIIJJIJJJJIIII();
+			Method00085();
 			return hiddenValue;
 		}
 
-		public bool JIJIJJIIJIIJIIJIJIJJIIJIJIIJJJIJIJJJJJJJJIIIIII(ObscuredBool JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII)
+		public bool Method00079(ObscuredBool obscuredBool3)
 		{
-			if (currentCryptoKey == JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII.currentCryptoKey)
+			if (currentCryptoKey == obscuredBool3.currentCryptoKey)
 			{
-				return hiddenValue == JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII.hiddenValue;
+				return hiddenValue == obscuredBool3.hiddenValue;
 			}
-			return IIIJJIJIIIIIJIJIJJIIIIJJIIIJJJJJJJJJIIIIIJJIIIJ(hiddenValue, currentCryptoKey) == IIIJJIJIIIIIJIJIJJIIIIJJIIIJJJJJJJJJIIIIIJJIIIJ(JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII.hiddenValue, JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII.currentCryptoKey);
+			return Method00081(hiddenValue, currentCryptoKey) == Method00081(obscuredBool3.hiddenValue, obscuredBool3.currentCryptoKey);
 		}
 
-		private bool JIJJJJIJIJJJIIIIJIIIJJJIIJJIJJIIIIJJIIJIJIIIIJI()
+		private bool Method00080()
 		{
 			if (!inited)
 			{
 				currentCryptoKey = cryptoKey;
-				hiddenValue = IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(false);
+				hiddenValue = Method00073(false);
 				fakeValue = true;
 				fakeValueChanged = true;
 				inited = true;
@@ -130,68 +130,68 @@ namespace CodeStage.AntiCheat.ObscuredTypes
 			int num = hiddenValue;
 			num ^= currentCryptoKey;
 			bool flag = num != 136;
-			if (IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.JJJJIJJIJJIIJJJJJIJIJIJIJIJIJIJJJJJIJJIJIJJIIIJ() && fakeValueChanged && flag != fakeValue)
+			if (MonoBehaviour199.Method04071() && fakeValueChanged && flag != fakeValue)
 			{
-				IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.IJIIJIIIIJJJIJIJJIIIIJJJJIJJIJJJIIJJJIIJIJIJJJI().JJIIIJJIJJIIJJIJIIJIJJJIIJIIJJIJIJIIIJJIJIIJJJI();
+				MonoBehaviour199.Method01031().Method05592();
 			}
 			return flag;
 		}
 
-		public bool Equals(ObscuredBool JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII)
+		public bool Equals(ObscuredBool obscuredBool4)
 		{
-			if (currentCryptoKey == JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII.currentCryptoKey)
+			if (currentCryptoKey == obscuredBool4.currentCryptoKey)
 			{
-				return hiddenValue == JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII.hiddenValue;
+				return hiddenValue == obscuredBool4.hiddenValue;
 			}
-			return IIIJJIJIIIIIJIJIJJIIIIJJIIIJJJJJJJJJIIIIIJJIIIJ(hiddenValue, currentCryptoKey) == IIIJJIJIIIIIJIJIJJIIIIJJIIIJJJJJJJJJIIIIIJJIIIJ(JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII.hiddenValue, JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII.currentCryptoKey);
+			return Method00081(hiddenValue, currentCryptoKey) == Method00081(obscuredBool4.hiddenValue, obscuredBool4.currentCryptoKey);
 		}
 
-		public static bool IIIJJIJIIIIIJIJIJJIIIIJJIIIJJJJJJJJJIIIIIJJIIIJ(int IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static bool Method00081(int number991)
 		{
-			return IIIJJIJIIIIIJIJIJJIIIIJJIIIJJJJJJJJJIIIIIJJIIIJ(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, 0);
+			return Method00081(number991, 0);
 		}
 
-		public void JJIJIJJIIJJIJJIIIJJIIJJJJIIJIJJIIIJIIJJJJJIIJII(int IJIJIJIIIJIIIIIJJIIJJJJJIJJJIIJJIJJJIJJIIIIIJJJ)
+		public void Method00082(int number992)
 		{
 			inited = true;
-			hiddenValue = IJIJIJIIIJIIIIIJJIIJJJJJIJJJIIJJIJJJIJJIIIIIJJJ;
-			if (IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.JJJJIJJIJJIIJJJJJIJIJIJIJIJIJIJJJJJIJJIJIJJIIIJ())
+			hiddenValue = number992;
+			if (MonoBehaviour199.Method04071())
 			{
-				fakeValue = IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ();
+				fakeValue = Method00077();
 				fakeValueChanged = true;
 			}
 		}
 
-		public bool IIIIJIJIJIJJJJIJJIIIIJIIIJJJJIJIIIIIIIJJJIJIIJJ(object JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII)
+		public bool Method00083(object value62)
 		{
-			if (!(JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII is ObscuredBool))
+			if (!(value62 is ObscuredBool))
 			{
 				return false;
 			}
-			return JIJIJJIIJIIJIIJIJIJJIIJIJIIJJJIJIJJJJJJJJIIIIII((ObscuredBool)JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII);
+			return Method00079((ObscuredBool)value62);
 		}
 
 		[SpecialName]
-		public static bool JJJIJIJJJJJJIIIIIJIJJJJJJIIIIJJJIIJJIJJJJJIIJIJ(ObscuredBool IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static bool Method00084(ObscuredBool obscuredBool5)
 		{
-			return IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ();
+			return obscuredBool5.Method00077();
 		}
 
-		public void IJJIIJIJJJJJIJJJJIIIIIIIJJIJIIIJIJIIJJIJJJJIIII()
+		public void Method00085()
 		{
 			if (currentCryptoKey != cryptoKey)
 			{
-				hiddenValue = IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ(), cryptoKey);
+				hiddenValue = Method00073(Method00077(), cryptoKey);
 				currentCryptoKey = cryptoKey;
 			}
 		}
 
-		private bool JJIIIJJIJJIJJIJJJJIJJIJIIJJIJJJJIIJIJJJIJIJIIII()
+		private bool Method00086()
 		{
 			if (!inited)
 			{
 				currentCryptoKey = cryptoKey;
-				hiddenValue = IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(true);
+				hiddenValue = Method00073(true);
 				fakeValue = true;
 				fakeValueChanged = false;
 				inited = true;
@@ -199,50 +199,50 @@ namespace CodeStage.AntiCheat.ObscuredTypes
 			int num = hiddenValue;
 			num ^= currentCryptoKey;
 			bool flag = num != 162;
-			if (IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.JJJJIJJIJJIIJJJJJIJIJIJIJIJIJIJJJJJIJJIJIJJIIIJ() && fakeValueChanged && flag != fakeValue)
+			if (MonoBehaviour199.Method04071() && fakeValueChanged && flag != fakeValue)
 			{
-				IJJJJJJIJJJIJJJIJIIIJIIIIIIJJJJJIJJJJJJJIIJJIJJ.IJIIJIIIIJJJIJIJJIIIIJJJJIJJIJJJIIJJJIIJIJIJJJI().JJIIIJJIJJIIJJIJIIJIJJJIIJIIJJIJIJIIIJJIJIIJJJI();
+				MonoBehaviour199.Method01031().Method05592();
 			}
 			return flag;
 		}
 
-		public void JJJIIJJJIIJIJJIIJJIIJIJJJIIIIIIIIIIJJJIIIJJIIJJ()
+		public void Method00087()
 		{
 			if (currentCryptoKey != cryptoKey)
 			{
-				hiddenValue = IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(JJIIIJJIJJIJJIJJJJIJJIJIIJJIJJJJIIJIJJJIJIJIIII(), cryptoKey);
+				hiddenValue = Method00073(Method00086(), cryptoKey);
 				currentCryptoKey = cryptoKey;
 			}
 		}
 
-		public static bool IIIJJIJIIIIIJIJIJJIIIIJJIIIJJJJJJJJJIIIIIJJIIIJ(int IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, byte IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI)
+		public static bool Method00081(int number993, byte byteValue190)
 		{
-			if (IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI == 0)
+			if (byteValue190 == 0)
 			{
-				IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI = cryptoKey;
+				byteValue190 = cryptoKey;
 			}
-			IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI ^= IIIIJJIJJIIJIJJIJJIJIIIIIJJJJJJIIIIIJJIIIJJIIJI;
-			return IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI != 181;
+			number993 ^= byteValue190;
+			return number993 != 181;
 		}
 
-		public string IIJJJIIJJIJIJJJIJIIIIIJIIJIJJIJIJIIIJJIJJJJIJJJ()
+		public string Method00088()
 		{
-			return JJIIIJJIJJIJJIJJJJIJJIJIIJJIJJJJIIJIJJJIJIJIIII().ToString();
+			return Method00086().ToString();
 		}
 
-		public static int IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(bool IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static int Method00073(bool flag643)
 		{
-			return IIJIIIJIJJJIIJIJJJJJJIIIJIJJIIJIIIJIIJJJJIIIIJI(IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, 0);
+			return Method00073(flag643, 0);
 		}
 
 		public override int GetHashCode()
 		{
-			return IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ().GetHashCode();
+			return Method00077().GetHashCode();
 		}
 
 		public override string ToString()
 		{
-			return IJJIJJIJIJIIJIIIIIJIJIJIIIIIIIIIIJJIIIIJJIJJIIJ().ToString();
+			return Method00077().ToString();
 		}
 	}
 }

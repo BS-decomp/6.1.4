@@ -1,5 +1,0 @@
-public enum JJIIJIJJIJJIJJJIJIIJJJJJJIJJJJJJJJJIIIIJJIIJIIJ
-{
-	Single = 0,
-	Additive = 1
-}

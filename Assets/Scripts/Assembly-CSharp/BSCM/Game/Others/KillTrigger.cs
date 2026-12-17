@@ -6,7 +6,7 @@ namespace BSCM.Game.Others
 	{
 		private void Start()
 		{
-			base.gameObject.AddComponent<IIJIIIIJIJIIIJIJJIJIIJIJJIIJJJIIJIIJIIJIIJJJJJI>();
+			base.gameObject.AddComponent<MonoBehaviour058>();
 		}
 	}
 }

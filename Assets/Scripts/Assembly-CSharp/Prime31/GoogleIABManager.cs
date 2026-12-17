@@ -6,177 +6,177 @@ namespace Prime31
 {
 	public class GoogleIABManager : AbstractManager
 	{
-		private static Action m_JIJIIJIJIJIJJIJJIIJJIJJIIIIIIJIJJJIJJJJJIJJIJJJ;
+		private static Action callback247;
 
-		private static Action<string> m_IJIJIIIIJJJJJJJJIJIIJIIIJIJJIJJIIIIJIJJJIJIJIII;
+		private static Action<string> callback248;
 
-		private static Action<List<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>, List<IJJJIJJIIJIJIIIIJJIIJIJJIIJJJIJIIIJJIIJIIJIJIJJ>> m_IJIJIIJIIJIJJIJJIIIJJJIJJIJJJJJJJJIJJJJJJIJIIIJ;
+		private static Action<List<Class323>, List<Class190>> callback249;
 
-		private static Action<string> m_JJIJJJJJJIIIJIIJJIIJJJJIIJIJJJIJIJIJIJIJIIJIJII;
+		private static Action<string> callback250;
 
-		private static Action<string, string> m_JIJJJJIIJIJIIJIIJIJIJIIJJJIIIJIIJIIJIIIIJIIIJJJ;
+		private static Action<string, string> callback251;
 
-		private static Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ;
+		private static Action<Class323> callback252;
 
-		private static Action<string, int> m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ;
+		private static Action<string, int> callback253;
 
-		private static Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> m_IJIJIJJIIIJIJJIIJJIIJIJJJIIIJJJJJJIIJJJJJIIJIIJ;
+		private static Action<Class323> callback254;
 
-		private static Action<string> m_JIJJJJIIJIJIJIIIJJIIIIJIJJIJJJJJJIJJJJIJJJJJJJJ;
+		private static Action<string> callback255;
 
-		public static event Action JIJIIJIJIJIJJIJJIIJJIJJIIIIIIJIJJJIJJJJJIJJIJJJ
+		public static event Action Event018
 		{
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			add
 			{
-				JJJJJJIIIJJJJIJIJJJJJJJJIJIJIIIJIJJJIIJIJIIJJJJ(value);
+				Method07664(value);
 			}
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			remove
 			{
-				JIJIJIJJJIJIJJJIJIIIJIJIIJIIIIJIIIIJIIJJJIIIJJJ(value);
+				Method07671(value);
 			}
 		}
 
-		public static event Action<string> IJIJIIIIJJJJJJJJIJIIJIIIJIJJIJJIIIIJIJJJIJIJIII
+		public static event Action<string> Event019
 		{
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			add
 			{
-				IIIIJIIIJJJJIJIIIJIJIIIJIIJJIJIIIIJJIJJIIIIIIIJ(value);
+				Method07651(value);
 			}
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			remove
 			{
-				JJIJJIJJJJIIJIIIJIJJJJIIJIJJJJJIIIIIIIJJIJIIIJJ(value);
+				Method07667(value);
 			}
 		}
 
-		public static event Action<List<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>, List<IJJJIJJIIJIJIIIIJJIIJIJJIIJJJIJIIIJJIIJIIJIJIJJ>> IJIJIIJIIJIJJIJJIIIJJJIJJIJJJJJJJJIJJJJJJIJIIIJ
+		public static event Action<List<Class323>, List<Class190>> Event020
 		{
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			add
 			{
-				JIIJJJIJJJIIJJJJJJJIIIJJIJJJJJJIIIJIJIIJJIIIJJJ(value);
+				Method07659(value);
 			}
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			remove
 			{
-				JIIJJIIIIIJJJIJIJIIJJIJIJIIIIIJIIIIIJIIJIJJJJJI(value);
+				Method07669(value);
 			}
 		}
 
-		public static event Action<string> JJIJJJJJJIIIJIIJJIIJJJJIIJIJJJIJIJIJIJIJIIJIJII
+		public static event Action<string> Event021
 		{
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			add
 			{
-				JIIJIJJIIIJJIJJIJJJIIJJIJIJJJIIJJJJJIIIJJJIIJJI(value);
+				Method07657(value);
 			}
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			remove
 			{
-				IIJJJJJIIJJJJJIIIIJJJIJJIIJIJJIIIJJJJJIIJIJIJJI(value);
+				Method07654(value);
 			}
 		}
 
-		public static event Action<string, string> JIJJJJIIJIJIIJIIJIJIJIIJJJIIIJIIJIIJIIIIJIIIJJJ
+		public static event Action<string, string> Event022
 		{
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			add
 			{
-				IIJJJJJIJIIIIIJJJIJJJJIJIIJJJIJIJIJIJJJJJJJJJIJ(value);
+				Method07656(value);
 			}
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			remove
 			{
-				IIIIJJIIIIIIIJJJJIJIIIIIJIJIJIJIJIJJJJJIJIJJIJJ(value);
+				Method07662(value);
 			}
 		}
 
-		public static event Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ
+		public static event Action<Class323> Event023
 		{
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			add
 			{
-				JJJJJIIJJIJJJIIJJIJIJJJIJIIIIIJIIJJJIJIJIJIJIJI(value);
+				Method07658(value);
 			}
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			remove
 			{
-				JIJIJIIJJJIJJIIJIJJIIIJIIJIIIJIIJJJIJJJIJIIJIJI(value);
+				Method07660(value);
 			}
 		}
 
-		public static event Action<string, int> JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ
+		public static event Action<string, int> Event024
 		{
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			add
 			{
-				IIIJJIIIIJJJIJIIIIIJIJJIJJIJJIIJIIJIIJIJJIJJIJI(value);
+				Method07666(value);
 			}
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			remove
 			{
-				IJJJIIJJJIJJJJJIJJIIJJIJIIJJJIIIIJJIJJIJJIJIJJJ(value);
+				Method07655(value);
 			}
 		}
 
-		public static event Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> IJIJIJJIIIJIJJIIJJIIJIJJJIIIJJJJJJIIJJJJJIIJIIJ
+		public static event Action<Class323> Event025
 		{
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			add
 			{
-				IJIJIJJJJJIIJIIJIJIIJJIJJIIIIIIJIJJIJJIIJJJIIII(value);
+				Method07668(value);
 			}
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			remove
 			{
-				IJJJIIIJIJJIIIIIIJJIJIJJJJIIIJJIJIIIIJJJJJIJJII(value);
+				Method07653(value);
 			}
 		}
 
-		public static event Action<string> JIJJJJIIJIJIJIIIJJIIIIJIJJIJJJJJJIJJJJIJJJJJJJJ
+		public static event Action<string> Event026
 		{
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			add
 			{
-				IJIIJJIJIJJJIJIIIJJJJJIJJJIJJIIIJJJJJJIIJIJIIJJ(value);
+				Method07670(value);
 			}
 			[MethodImpl(MethodImplOptions.Synchronized)]
 			remove
 			{
-				JIIJIJIIIJIIJIIJIIIJJJIIJIIIJJIIJJJJJIJIIJIIJII(value);
+				Method07663(value);
 			}
 		}
 
 		public void purchaseSucceeded(string json)
 		{
-			GoogleIABManager.m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ.fire(new JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII(json));
+			GoogleIABManager.callback252.fire(new Class323(json));
 		}
 
 		public void queryInventoryFailed(string error)
 		{
-			GoogleIABManager.m_JJIJJJJJJIIIJIIJJIIJJJJIIJIJJJIJIJIJIJIJIIJIJII.fire(error);
+			GoogleIABManager.callback250.fire(error);
 		}
 
 		public void consumePurchaseSucceeded(string json)
 		{
-			if (GoogleIABManager.m_IJIJIJJIIIJIJJIIJJIIJIJJJIIIJJJJJJIIJJJJJIIJIIJ != null)
+			if (GoogleIABManager.callback254 != null)
 			{
-				GoogleIABManager.m_IJIJIJJIIIJIJJIIJJIIJIJJJIIIJJJJJJIIJJJJJIIJIIJ.fire(new JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII(json));
+				GoogleIABManager.callback254.fire(new Class323(json));
 			}
 		}
 
 		public void billingSupported(string empty)
 		{
-			GoogleIABManager.m_JIJIIJIJIJIJJIJJIIJJIJJIIIIIIJIJJJIJJJJJIJJIJJJ.fire();
+			GoogleIABManager.callback247.fire();
 		}
 
 		[SpecialName]
-		public static void IIIIIJJIJJJJJJJIJJIIIJIIIJIIIJIJJIJJJJIJJIJIIJJ(Action<string, int> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07650(Action<string, int> callback533)
 		{
-			GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ = (Action<string, int>)Delegate.Combine(GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback253 = (Action<string, int>)Delegate.Combine(GoogleIABManager.callback253, callback533);
 		}
 
 		static GoogleIABManager()
@@ -185,177 +185,177 @@ namespace Prime31
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void IIIIJIIIJJJJIJIIIJIJIIIJIIJJIJIIIIJJIJJIIIIIIIJ(Action<string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07651(Action<string> callback534)
 		{
-			GoogleIABManager.m_IJIJIIIIJJJJJJJJIJIIJIIIJIJJIJJIIIIJIJJJIJIJIII = (Action<string>)Delegate.Combine(GoogleIABManager.m_IJIJIIIIJJJJJJJJIJIIJIIIJIJJIJJIIIIJIJJJIJIJIII, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback248 = (Action<string>)Delegate.Combine(GoogleIABManager.callback248, callback534);
 		}
 
 		[SpecialName]
-		public static void JJIIIIIIJJJIJJIIJJIIJJJIJIJJJIIIIJJJIJIIJIJJIJI(Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07652(Action<Class323> callback535)
 		{
-			GoogleIABManager.m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ = (Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>)Delegate.Remove(GoogleIABManager.m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback252 = (Action<Class323>)Delegate.Remove(GoogleIABManager.callback252, callback535);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void IJJJIIIJIJJIIIIIIJJIJIJJJJIIIJJIJIIIIJJJJJIJJII(Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07653(Action<Class323> callback536)
 		{
-			GoogleIABManager.m_IJIJIJJIIIJIJJIIJJIIJIJJJIIIJJJJJJIIJJJJJIIJIIJ = (Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>)Delegate.Remove(GoogleIABManager.m_IJIJIJJIIIJIJJIIJJIIJIJJJIIIJJJJJJIIJJJJJIIJIIJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback254 = (Action<Class323>)Delegate.Remove(GoogleIABManager.callback254, callback536);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void IIJJJJJIIJJJJJIIIIJJJIJJIIJIJJIIIJJJJJIIJIJIJJI(Action<string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07654(Action<string> callback537)
 		{
-			GoogleIABManager.m_JJIJJJJJJIIIJIIJJIIJJJJIIJIJJJIJIJIJIJIJIIJIJII = (Action<string>)Delegate.Remove(GoogleIABManager.m_JJIJJJJJJIIIJIIJJIIJJJJIIJIJJJIJIJIJIJIJIIJIJII, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback250 = (Action<string>)Delegate.Remove(GoogleIABManager.callback250, callback537);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void IJJJIIJJJIJJJJJIJJIIJJIJIIJJJIIIIJJIJJIJJIJIJJJ(Action<string, int> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07655(Action<string, int> callback538)
 		{
-			GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ = (Action<string, int>)Delegate.Remove(GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback253 = (Action<string, int>)Delegate.Remove(GoogleIABManager.callback253, callback538);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void IIJJJJJIJIIIIIJJJIJJJJIJIIJJJIJIJIJIJJJJJJJJJIJ(Action<string, string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07656(Action<string, string> callback539)
 		{
-			GoogleIABManager.m_JIJJJJIIJIJIIJIIJIJIJIIJJJIIIJIIJIIJIIIIJIIIJJJ = (Action<string, string>)Delegate.Combine(GoogleIABManager.m_JIJJJJIIJIJIIJIIJIJIJIIJJJIIIJIIJIIJIIIIJIIIJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback251 = (Action<string, string>)Delegate.Combine(GoogleIABManager.callback251, callback539);
 		}
 
 		public void queryInventorySucceeded(string json)
 		{
-			if (GoogleIABManager.m_IJIJIIJIIJIJJIJJIIIJJJIJJIJJJJJJJJIJJJJJJIJIIIJ != null)
+			if (GoogleIABManager.callback249 != null)
 			{
 				Dictionary<string, object> dictionary = json.dictionaryFromJson();
-				GoogleIABManager.m_IJIJIIJIIJIJJIJJIIIJJJIJJIJJJJJJJJIJJJJJJIJIIIJ(JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII.JJIIJJIJJIJIJIIIJJIJIJIJIIJJJIIIIJIJJIJIJIIIIJI(dictionary["purchases"] as List<object>), IJJJIJJIIJIJIIIIJJIIJIJJIIJJJIJIIIJJIIJIIJIJIJJ.JJIIJJIJJIJIJIIIJJIJIJIJIIJJJIIIIJIJJIJIJIIIIJI(dictionary["skus"] as List<object>));
+				GoogleIABManager.callback249(Class323.Method03959(dictionary["purchases"] as List<object>), Class190.Method03959(dictionary["skus"] as List<object>));
 			}
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void JIIJIJJIIIJJIJJIJJJIIJJIJIJJJIIJJJJJIIIJJJIIJJI(Action<string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07657(Action<string> callback540)
 		{
-			GoogleIABManager.m_JJIJJJJJJIIIJIIJJIIJJJJIIJIJJJIJIJIJIJIJIIJIJII = (Action<string>)Delegate.Combine(GoogleIABManager.m_JJIJJJJJJIIIJIIJJIIJJJJIIJIJJJIJIJIJIJIJIIJIJII, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback250 = (Action<string>)Delegate.Combine(GoogleIABManager.callback250, callback540);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void JJJJJIIJJIJJJIIJJIJIJJJIJIIIIIJIIJJJIJIJIJIJIJI(Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07658(Action<Class323> callback541)
 		{
-			GoogleIABManager.m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ = (Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>)Delegate.Combine(GoogleIABManager.m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback252 = (Action<Class323>)Delegate.Combine(GoogleIABManager.callback252, callback541);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void JIIJJJIJJJIIJJJJJJJIIIJJIJJJJJJIIIJIJIIJJIIIJJJ(Action<List<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>, List<IJJJIJJIIJIJIIIIJJIIJIJJIIJJJIJIIIJJIIJIIJIJIJJ>> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07659(Action<List<Class323>, List<Class190>> callback542)
 		{
-			GoogleIABManager.m_IJIJIIJIIJIJJIJJIIIJJJIJJIJJJJJJJJIJJJJJJIJIIIJ = (Action<List<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>, List<IJJJIJJIIJIJIIIIJJIIJIJJIIJJJIJIIIJJIIJIIJIJIJJ>>)Delegate.Combine(GoogleIABManager.m_IJIJIIJIIJIJJIJJIIIJJJIJJIJJJJJJJJIJJJJJJIJIIIJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback249 = (Action<List<Class323>, List<Class190>>)Delegate.Combine(GoogleIABManager.callback249, callback542);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void JIJIJIIJJJIJJIIJIJJIIIJIIJIIIJIIJJJIJJJIJIIJIJI(Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07660(Action<Class323> callback543)
 		{
-			GoogleIABManager.m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ = (Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>)Delegate.Remove(GoogleIABManager.m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback252 = (Action<Class323>)Delegate.Remove(GoogleIABManager.callback252, callback543);
 		}
 
 		public void purchaseFailed(string json)
 		{
-			if (GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ != null)
+			if (GoogleIABManager.callback253 != null)
 			{
 				Dictionary<string, object> dictionary = Json.decode<Dictionary<string, object>>(json);
-				GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ(dictionary["result"].ToString(), int.Parse(dictionary["response"].ToString()));
+				GoogleIABManager.callback253(dictionary["result"].ToString(), int.Parse(dictionary["response"].ToString()));
 			}
 		}
 
-		public void IJIIIIJJIIIJIIJIJJIJJIIIIIJIIIIJIJJIIIJJIIJJJIJ(string json)
+		public void Method07661(string json)
 		{
-			if (GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ != null)
+			if (GoogleIABManager.callback253 != null)
 			{
 				Dictionary<string, object> dictionary = Json.decode<Dictionary<string, object>>(json);
-				GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ(dictionary["uint"].ToString(), int.Parse(dictionary["setLocation"].ToString()));
+				GoogleIABManager.callback253(dictionary["uint"].ToString(), int.Parse(dictionary["setLocation"].ToString()));
 			}
 		}
 
 		public void purchaseCompleteAwaitingVerification(string json)
 		{
-			if (GoogleIABManager.m_JIJJJJIIJIJIIJIIJIJIJIIJJJIIIJIIJIIJIIIIJIIIJJJ != null)
+			if (GoogleIABManager.callback251 != null)
 			{
 				Dictionary<string, object> dictionary = json.dictionaryFromJson();
 				string arg = dictionary["purchaseData"].ToString();
 				string arg2 = dictionary["signature"].ToString();
-				GoogleIABManager.m_JIJJJJIIJIJIIJIIJIJIJIIJJJIIIJIIJIIJIIIIJIIIJJJ(arg, arg2);
+				GoogleIABManager.callback251(arg, arg2);
 			}
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void IIIIJJIIIIIIIJJJJIJIIIIIJIJIJIJIJIJJJJJIJIJJIJJ(Action<string, string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07662(Action<string, string> callback544)
 		{
-			GoogleIABManager.m_JIJJJJIIJIJIIJIIJIJIJIIJJJIIIJIIJIIJIIIIJIIIJJJ = (Action<string, string>)Delegate.Remove(GoogleIABManager.m_JIJJJJIIJIJIIJIIJIJIJIIJJJIIIJIIJIIJIIIIJIIIJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback251 = (Action<string, string>)Delegate.Remove(GoogleIABManager.callback251, callback544);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void JIIJIJIIIJIIJIIJIIIJJJIIJIIIJJIIJJJJJIJIIJIIJII(Action<string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07663(Action<string> callback545)
 		{
-			GoogleIABManager.m_JIJJJJIIJIJIJIIIJJIIIIJIJJIJJJJJJIJJJJIJJJJJJJJ = (Action<string>)Delegate.Remove(GoogleIABManager.m_JIJJJJIIJIJIJIIIJJIIIIJIJJIJJJJJJIJJJJIJJJJJJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback255 = (Action<string>)Delegate.Remove(GoogleIABManager.callback255, callback545);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void JJJJJJIIIJJJJIJIJJJJJJJJIJIJIIIJIJJJIIJIJIIJJJJ(Action IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07664(Action callback546)
 		{
-			GoogleIABManager.m_JIJIIJIJIJIJJIJJIIJJIJJIIIIIIJIJJJIJJJJJIJJIJJJ = (Action)Delegate.Combine(GoogleIABManager.m_JIJIIJIJIJIJJIJJIIJJIJJIIIIIIJIJJJIJJJJJIJJIJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback247 = (Action)Delegate.Combine(GoogleIABManager.callback247, callback546);
 		}
 
 		public void consumePurchaseFailed(string error)
 		{
-			GoogleIABManager.m_JIJJJJIIJIJIJIIIJJIIIIJIJJIJJJJJJIJJJJIJJJJJJJJ.fire(error);
+			GoogleIABManager.callback255.fire(error);
 		}
 
 		[SpecialName]
-		public static void IJIIIJIJJJIJJJJIJJIJIIJJIJIIJJIJIJJIIJIIJIJJJIJ(Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07665(Action<Class323> callback547)
 		{
-			GoogleIABManager.m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ = (Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>)Delegate.Remove(GoogleIABManager.m_IIJIJIIIIIIIIIIJIIJJIIJJIJJIJIIIIIJJJJIJIIJIJIJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback252 = (Action<Class323>)Delegate.Remove(GoogleIABManager.callback252, callback547);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void IIIJJIIIIJJJIJIIIIIJIJJIJJIJJIIJIIJIIJIJJIJJIJI(Action<string, int> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07666(Action<string, int> callback548)
 		{
-			GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ = (Action<string, int>)Delegate.Combine(GoogleIABManager.m_JJJIIIJJIJIJJJIIJJIIJIIJJJIJJIJJIJJJJJJJJIJIJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback253 = (Action<string, int>)Delegate.Combine(GoogleIABManager.callback253, callback548);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void JJIJJIJJJJIIJIIIJIJJJJIIJIJJJJJIIIIIIIJJIJIIIJJ(Action<string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07667(Action<string> callback549)
 		{
-			GoogleIABManager.m_IJIJIIIIJJJJJJJJIJIIJIIIJIJJIJJIIIIJIJJJIJIJIII = (Action<string>)Delegate.Remove(GoogleIABManager.m_IJIJIIIIJJJJJJJJIJIIJIIIJIJJIJJIIIIJIJJJIJIJIII, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback248 = (Action<string>)Delegate.Remove(GoogleIABManager.callback248, callback549);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void IJIJIJJJJJIIJIIJIJIIJJIJJIIIIIIJIJJIJJIIJJJIIII(Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07668(Action<Class323> callback550)
 		{
-			GoogleIABManager.m_IJIJIJJIIIJIJJIIJJIIJIJJJIIIJJJJJJIIJJJJJIIJIIJ = (Action<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>)Delegate.Combine(GoogleIABManager.m_IJIJIJJIIIJIJJIIJJIIJIJJJIIIJJJJJJIIJJJJJIIJIIJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback254 = (Action<Class323>)Delegate.Combine(GoogleIABManager.callback254, callback550);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void JIIJJIIIIIJJJIJIJIIJJIJIJIIIIIJIIIIIJIIJIJJJJJI(Action<List<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>, List<IJJJIJJIIJIJIIIIJJIIJIJJIIJJJIJIIIJJIIJIIJIJIJJ>> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07669(Action<List<Class323>, List<Class190>> callback551)
 		{
-			GoogleIABManager.m_IJIJIIJIIJIJJIJJIIIJJJIJJIJJJJJJJJIJJJJJJIJIIIJ = (Action<List<JJIJJJJIJJIIIJJIJIJJJJIJJIIJJIJJJIJIJIJJJIIIJII>, List<IJJJIJJIIJIJIIIIJJIIJIJJIIJJJIJIIIJJIIJIIJIJIJJ>>)Delegate.Remove(GoogleIABManager.m_IJIJIIJIIJIJJIJJIIIJJJIJJIJJJJJJJJIJJJJJJIJIIIJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback249 = (Action<List<Class323>, List<Class190>>)Delegate.Remove(GoogleIABManager.callback249, callback551);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void IJIIJJIJIJJJIJIIIJJJJJIJJJIJJIIIJJJJJJIIJIJIIJJ(Action<string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07670(Action<string> callback552)
 		{
-			GoogleIABManager.m_JIJJJJIIJIJIJIIIJJIIIIJIJJIJJJJJJIJJJJIJJJJJJJJ = (Action<string>)Delegate.Combine(GoogleIABManager.m_JIJJJJIIJIJIJIIIJJIIIIJIJJIJJJJJJIJJJJIJJJJJJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback255 = (Action<string>)Delegate.Combine(GoogleIABManager.callback255, callback552);
 		}
 
 		[MethodImpl(MethodImplOptions.Synchronized)]
-		public static void JIJIJIJJJIJIJJJIJIIIJIJIIJIIIIJIIIIJIIJJJIIIJJJ(Action IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07671(Action callback553)
 		{
-			GoogleIABManager.m_JIJIIJIJIJIJJIJJIIJJIJJIIIIIIJIJJJIJJJJJIJJIJJJ = (Action)Delegate.Remove(GoogleIABManager.m_JIJIIJIJIJIJJIJJIIJJIJJIIIIIIJIJJJIJJJJJIJJIJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback247 = (Action)Delegate.Remove(GoogleIABManager.callback247, callback553);
 		}
 
 		[SpecialName]
-		public static void IJIJJIIIJIIIIJJIIJIIJJIIJIJJJIIIIJIIIIJIJJIIIJJ(Action<string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+		public static void Method07672(Action<string> callback554)
 		{
-			GoogleIABManager.m_JIJJJJIIJIJIJIIIJJIIIIJIJJIJJJJJJIJJJJIJJJJJJJJ = (Action<string>)Delegate.Remove(GoogleIABManager.m_JIJJJJIIJIJIJIIIJJIIIIJIJJIJJJJJJIJJJJIJJJJJJJJ, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+			GoogleIABManager.callback255 = (Action<string>)Delegate.Remove(GoogleIABManager.callback255, callback554);
 		}
 
 		public void billingNotSupported(string error)
 		{
-			GoogleIABManager.m_IJIJIIIIJJJJJJJJIJIIJIIIJIJJIJJIIIIJIJJJIJIJIII.fire(error);
+			GoogleIABManager.callback248.fire(error);
 		}
 	}
 }

@@ -5,7 +5,7 @@ public class PlayerStoreSkinData
 {
 	public CryptoInt ID;
 
-	public IIIIJIJIJJIIJIIIJJJJIJJIJJIJJIIJIIJIIIJJJJIIJIJ Currency;
+	public Enum005 Currency;
 
 	public CryptoInt Price;
 }

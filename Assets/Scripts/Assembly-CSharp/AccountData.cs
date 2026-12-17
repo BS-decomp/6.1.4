@@ -16,29 +16,29 @@ public class AccountData
 
 	public string AvatarUrl;
 
-	public CryptoInt2 Money = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0);
+	public CryptoInt2 Money = CryptoInt2.Method00074(0);
 
-	public CryptoInt2 Gold = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0);
+	public CryptoInt2 Gold = CryptoInt2.Method00074(0);
 
-	public CryptoInt2 XP = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0);
+	public CryptoInt2 XP = CryptoInt2.Method00074(0);
 
-	public CryptoInt2 Level = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(1);
+	public CryptoInt2 Level = CryptoInt2.Method00074(1);
 
 	public long Time;
 
-	public CryptoInt2 Deaths = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0);
+	public CryptoInt2 Deaths = CryptoInt2.Method00074(0);
 
-	public CryptoInt2 Kills = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0);
+	public CryptoInt2 Kills = CryptoInt2.Method00074(0);
 
-	public CryptoInt2 Headshot = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(0);
+	public CryptoInt2 Headshot = CryptoInt2.Method00074(0);
 
 	public List<CryptoInt> SelectedWeapons = new List<CryptoInt>();
 
-	public CryptoInt SelectedRifle = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(12);
+	public CryptoInt SelectedRifle = CryptoInt.Method00074(12);
 
-	public CryptoInt SelectedPistol = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(3);
+	public CryptoInt SelectedPistol = CryptoInt.Method00074(3);
 
-	public CryptoInt SelectedKnife = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(4);
+	public CryptoInt SelectedKnife = CryptoInt.Method00074(4);
 
 	public AccountPlayerSkinData PlayerSkin = new AccountPlayerSkinData();
 
@@ -58,310 +58,310 @@ public class AccountData
 
 	public bool UpdateSelectedPlayerSkin;
 
-	public void IJJIJIJJJJIJIJIJIIJJJJJIJJIJJJJJJIJJJJIIIIJIJIJ()
+	public void Method00001()
 	{
-		Stickers.Sort(IIIJJIIIIJIIIJIJJIJIJJIJIJIIJIJJIIIJJJIIJIJJJJI);
+		Stickers.Sort(Method00004);
 	}
 
-	public void JIJJJJJJIJJJIJIJIJJJIJIJIIJJIJJIIIIIIJIIIIJIJJI(string IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI)
+	public void Method00002(string text304)
 	{
-		if (JsonObject.isJson(IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI))
+		if (JsonObject.isJson(text304))
 		{
-			IIJIJIIJIIIIJJJIIIIJIJJIIIIJJJIIIJIJJJJIIIJJIJJ(JsonObject.Parse(IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI));
-		}
-	}
-
-	public void IIIJIIJJJIIIIJJJIJJIIJJJIJJJIIJJJIIIIIJJIIIJJJJ(string IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI)
-	{
-		if (JsonObject.isJson(IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI))
-		{
-			JIJIJIIJJIIIIIJJJIJIJIIJJJIJIJJJIIJJIJIJJJIIIIJ(JsonObject.Parse(IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI));
+			Method00005(JsonObject.Parse(text304));
 		}
 	}
 
-	private int IIIJJIIIIJIIIJIJJIJIJJIJIJIIJIJJIIIJJJIIJIJJJJI(AccountSticker JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII, AccountSticker JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ)
+	public void Method00003(string text305)
 	{
-		return CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(JIJIIIJJJJIIJIIIIJIJJJIJJIJJIIJJJIIJIIIIJJJJJII.ID).CompareTo(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(JJIJJIIIJIJJJJJJJIJJJIIJIIJJJIJIIIJIIJJIIJIIIIJ.ID));
+		if (JsonObject.isJson(text305))
+		{
+			Method00006(JsonObject.Parse(text305));
+		}
 	}
 
-	public void IIJIJIIJIIIIJJJIIIIJIJJIIIIJJJIIIJIJJJJIIIJJIJJ(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	private int Method00004(AccountSticker accountSticker1, AccountSticker accountSticker3)
 	{
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Localization"))
+		return CryptoInt.Method00074(accountSticker1.ID).CompareTo(CryptoInt.Method00074(accountSticker3.ID));
+	}
+
+	public void Method00005(JsonObject jsonObject11)
+	{
+		if (jsonObject11.ContainsKey("Localization"))
 		{
-			Gold = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(" Expected type "));
+			Gold = CryptoInt2.Method00074(jsonObject11.Get<int>(" Expected type "));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("PlainExtension"))
+		if (jsonObject11.ContainsKey("PlainExtension"))
 		{
-			Gold = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Gold) + IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("c# exception in FixCSFunction:"));
+			Gold = CryptoInt2.Method00074(CryptoInt2.Method00074(Gold) + jsonObject11.Get<int>("c# exception in FixCSFunction:"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Display"))
+		if (jsonObject11.ContainsKey("Display"))
 		{
-			Money = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("\0"));
+			Money = CryptoInt2.Method00074(jsonObject11.Get<int>("\0"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("JJJIJJJIJJIJIIIJIIIIIIJIIIJIJIIIJJJIIIIIJJJJJJJ"))
+		if (jsonObject11.ContainsKey("JJJIJJJIJJIJIIIJIIIIIIJIIIJIJIIIJJJIIIIIJJJJJJJ"))
 		{
-			Money = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Money) + IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Expected type "));
+			Money = CryptoInt2.Method00074(CryptoInt2.Method00074(Money) + jsonObject11.Get<int>("Expected type "));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Detects common types of wall hack cheating: walking through the walls (Rigidbody and CharacterController modules), shooting through the walls (Raycast module), looking through the walls (Wireframe module)."))
+		if (jsonObject11.ContainsKey("Detects common types of wall hack cheating: walking through the walls (Rigidbody and CharacterController modules), shooting through the walls (Raycast module), looking through the walls (Wireframe module)."))
 		{
-			XP = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("0"));
+			XP = CryptoInt2.Method00074(jsonObject11.Get<int>("0"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("SPQIG7UWl4A9LrF/Lpw="))
+		if (jsonObject11.ContainsKey("SPQIG7UWl4A9LrF/Lpw="))
 		{
-			Level = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("XPgGMA=="));
+			Level = CryptoInt2.Method00074(jsonObject11.Get<int>("XPgGMA=="));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("d"))
+		if (jsonObject11.ContainsKey("d"))
 		{
-			Deaths = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("[-][/c]"));
+			Deaths = CryptoInt2.Method00074(jsonObject11.Get<int>("[-][/c]"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("up"))
+		if (jsonObject11.ContainsKey("up"))
 		{
-			Kills = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("p"));
+			Kills = CryptoInt2.Method00074(jsonObject11.Get<int>("p"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey(",r2:"))
+		if (jsonObject11.ContainsKey(",r2:"))
 		{
-			Headshot = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("No Find Score: "));
+			Headshot = CryptoInt2.Method00074(jsonObject11.Get<int>("No Find Score: "));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("sharedMaterial"))
+		if (jsonObject11.ContainsKey("sharedMaterial"))
 		{
-			Time = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<long>("show_all_stats");
+			Time = jsonObject11.Get<long>("show_all_stats");
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("OpCreateRoom()"))
+		if (jsonObject11.ContainsKey("OpCreateRoom()"))
 		{
-			PlayerSkin.JIJJIJIJJJIJJJJIJIJJJIIIJIJIIIIJJIJIJJJIIJIIIJI(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("c# exception:"));
+			PlayerSkin.Method00018(jsonObject11.Get<JsonObject>("c# exception:"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("PlayerDamage"))
+		if (jsonObject11.ContainsKey("PlayerDamage"))
 		{
-			Session = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(" but this PhotonView does not exist! View was/is ours."));
+			Session = CryptoInt.Method00074(jsonObject11.Get<int>(" but this PhotonView does not exist! View was/is ours."));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("[@]"))
+		if (jsonObject11.ContainsKey("[@]"))
 		{
-			int num = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("packageName");
+			int num = jsonObject11.Get<int>("packageName");
 			for (int i = 1; i < Weapons.Count; i++)
 			{
-				if (CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Weapons[i].ID) == num)
+				if (CryptoInt.Method00074(Weapons[i].ID) == num)
 				{
 					Weapons[i].Buy = false;
 					break;
 				}
 			}
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("`"))
+		if (jsonObject11.ContainsKey("`"))
 		{
-			Clan = CryptoString.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<string>(" AuthMode "));
+			Clan = CryptoString.Method00074(jsonObject11.Get<string>(" AuthMode "));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("SPQI") && IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Brazil"))
+		if (jsonObject11.ContainsKey("SPQI") && jsonObject11.ContainsKey("Brazil"))
 		{
-			int num2 = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("{x=");
-			int iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("0");
+			int num2 = jsonObject11.Get<int>("{x=");
+			int number3322 = jsonObject11.Get<int>("0");
 			for (int j = 1; j < Weapons.Count; j += 0)
 			{
-				if (CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Weapons[j].ID) == num2)
+				if (CryptoInt.Method00074(Weapons[j].ID) == num2)
 				{
-					if (!Weapons[j].Skins.Contains(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)))
+					if (!Weapons[j].Skins.Contains(CryptoInt.Method00074(number3322)))
 					{
-						Weapons[j].Skins.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI));
+						Weapons[j].Skins.Add(CryptoInt.Method00074(number3322));
 					}
 					break;
 				}
 			}
 		}
-		IIIIIIJJJJJJIIJJJJJJJIIIJIJIIIJIJIJIJJIJJIIIJJI.IJIIJJIJJJIJJIJJIJIJJJJIJIIIIJIIJIIIIIJIJJIIJIJ("{0:0}:{1:00}");
+		MonoBehaviour005.Method00376("{0:0}:{1:00}");
 	}
 
-	public void JIJIJIIJJIIIIIJJJIJIJIIJJJIJIJJJIIJJIJIJJJIIIIJ(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	public void Method00006(JsonObject jsonObject12)
 	{
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Gold"))
+		if (jsonObject12.ContainsKey("Gold"))
 		{
-			Gold = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Gold"));
+			Gold = CryptoInt2.Method00074(jsonObject12.Get<int>("Gold"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Gold1"))
+		if (jsonObject12.ContainsKey("Gold1"))
 		{
-			Gold = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Gold) + IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Gold1"));
+			Gold = CryptoInt2.Method00074(CryptoInt2.Method00074(Gold) + jsonObject12.Get<int>("Gold1"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Money"))
+		if (jsonObject12.ContainsKey("Money"))
 		{
-			Money = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Money"));
+			Money = CryptoInt2.Method00074(jsonObject12.Get<int>("Money"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Money1"))
+		if (jsonObject12.ContainsKey("Money1"))
 		{
-			Money = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Money) + IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Money1"));
+			Money = CryptoInt2.Method00074(CryptoInt2.Method00074(Money) + jsonObject12.Get<int>("Money1"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("XP"))
+		if (jsonObject12.ContainsKey("XP"))
 		{
-			XP = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("XP"));
+			XP = CryptoInt2.Method00074(jsonObject12.Get<int>("XP"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Level"))
+		if (jsonObject12.ContainsKey("Level"))
 		{
-			Level = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Level"));
+			Level = CryptoInt2.Method00074(jsonObject12.Get<int>("Level"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Deaths"))
+		if (jsonObject12.ContainsKey("Deaths"))
 		{
-			Deaths = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Deaths"));
+			Deaths = CryptoInt2.Method00074(jsonObject12.Get<int>("Deaths"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Kills"))
+		if (jsonObject12.ContainsKey("Kills"))
 		{
-			Kills = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Kills"));
+			Kills = CryptoInt2.Method00074(jsonObject12.Get<int>("Kills"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Head"))
+		if (jsonObject12.ContainsKey("Head"))
 		{
-			Headshot = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Head"));
+			Headshot = CryptoInt2.Method00074(jsonObject12.Get<int>("Head"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Time"))
+		if (jsonObject12.ContainsKey("Time"))
 		{
-			Time = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<long>("Time");
+			Time = jsonObject12.Get<long>("Time");
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("PlayerSkin"))
+		if (jsonObject12.ContainsKey("PlayerSkin"))
 		{
-			PlayerSkin.JIJJIIJIIIJJJIIJIJJIJJIIJJJIJJIIIIJIJJIIIJIIJII(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("PlayerSkin"));
+			PlayerSkin.Method00016(jsonObject12.Get<JsonObject>("PlayerSkin"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Session"))
+		if (jsonObject12.ContainsKey("Session"))
 		{
-			Session = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Session"));
+			Session = CryptoInt.Method00074(jsonObject12.Get<int>("Session"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("SetWeapon"))
+		if (jsonObject12.ContainsKey("SetWeapon"))
 		{
-			int num = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("SetWeapon");
+			int num = jsonObject12.Get<int>("SetWeapon");
 			for (int i = 0; i < Weapons.Count; i++)
 			{
-				if (CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Weapons[i].ID) == num)
+				if (CryptoInt.Method00074(Weapons[i].ID) == num)
 				{
 					Weapons[i].Buy = true;
 					break;
 				}
 			}
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Clan"))
+		if (jsonObject12.ContainsKey("Clan"))
 		{
-			Clan = CryptoString.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<string>("Clan"));
+			Clan = CryptoString.Method00074(jsonObject12.Get<string>("Clan"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Weapon") && IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Skin"))
+		if (jsonObject12.ContainsKey("Weapon") && jsonObject12.ContainsKey("Skin"))
 		{
-			int num2 = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Weapon");
-			int iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("Skin");
+			int num2 = jsonObject12.Get<int>("Weapon");
+			int number3323 = jsonObject12.Get<int>("Skin");
 			for (int j = 0; j < Weapons.Count; j++)
 			{
-				if (CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Weapons[j].ID) == num2)
+				if (CryptoInt.Method00074(Weapons[j].ID) == num2)
 				{
-					if (!Weapons[j].Skins.Contains(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)))
+					if (!Weapons[j].Skins.Contains(CryptoInt.Method00074(number3323)))
 					{
-						Weapons[j].Skins.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI));
+						Weapons[j].Skins.Add(CryptoInt.Method00074(number3323));
 					}
 					break;
 				}
 			}
 		}
-		IIIIIIJJJJJJIIJJJJJJJIIIJIJIIIJIJIJIJJIJJIIIJJI.IJIIJJIJJJIJJIJJIJIJJJJIJIIIIJIIJIIIIIJIJJIIJIJ("AccountUpdate");
+		MonoBehaviour005.Method00376("AccountUpdate");
 	}
 
-	public void JJIIIIIIIIJJJIJJJJJIIIIJIJIIJIIIIIJJIIJIIIJJJII(string IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI)
+	public void Method00007(string text306)
 	{
-		if (JsonObject.isJson(IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI))
+		if (JsonObject.isJson(text306))
 		{
-			JIJIJIIJJIIIIIJJJIJIJIIJJJIJIJJJIIJJIJIJJJIIIIJ(JsonObject.Parse(IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI));
+			Method00006(JsonObject.Parse(text306));
 		}
 	}
 
-	public void IIJIJIJIJJIJJJIIIJIJIJJJJIIIJIIIJJJIJJJIIJJIJIJ()
+	public void Method00008()
 	{
-		Stickers.Sort(IIIJJIIIIJIIIJIJJIJIJJIJIJIIJIJJIIIJJJIIJIJJJJI);
+		Stickers.Sort(Method00004);
 	}
 
-	public void IJJJIIJJJIIJIIJIJIIJIJJJJJJIJJIJJJJIIJJJIJIIIJI(JsonObject IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ)
+	public void Method00009(JsonObject jsonObject13)
 	{
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("UpdateTimer"))
+		if (jsonObject13.ContainsKey("UpdateTimer"))
 		{
-			Gold = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("FPS: "));
+			Gold = CryptoInt2.Method00074(jsonObject13.Get<int>("FPS: "));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("ReconnectToMaster() with AuthValues == null is not correct!"))
+		if (jsonObject13.ContainsKey("ReconnectToMaster() with AuthValues == null is not correct!"))
 		{
-			Gold = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Gold) + IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("(LB)"));
+			Gold = CryptoInt2.Method00074(CryptoInt2.Method00074(Gold) + jsonObject13.Get<int>("(LB)"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("c# exception:"))
+		if (jsonObject13.ContainsKey("c# exception:"))
 		{
-			Money = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>(". Prefab must have a PhotonView component."));
+			Money = CryptoInt2.Method00074(jsonObject13.Get<int>(". Prefab must have a PhotonView component."));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("CheckPlayers"))
+		if (jsonObject13.ContainsKey("CheckPlayers"))
 		{
-			Money = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Money) + IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("AngleAxis"));
+			Money = CryptoInt2.Method00074(CryptoInt2.Method00074(Money) + jsonObject13.Get<int>("AngleAxis"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Autogoal"))
+		if (jsonObject13.ContainsKey("Autogoal"))
 		{
-			XP = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("bOMZNKQHs4o9M51j"));
+			XP = CryptoInt2.Method00074(jsonObject13.Get<int>("bOMZNKQHs4o9M51j"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("c# exception:"))
+		if (jsonObject13.ContainsKey("c# exception:"))
 		{
-			Level = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("open"));
+			Level = CryptoInt2.Method00074(jsonObject13.Get<int>("open"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("R"))
+		if (jsonObject13.ContainsKey("R"))
 		{
-			Deaths = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("CheckPlayers"));
+			Deaths = CryptoInt2.Method00074(jsonObject13.Get<int>("CheckPlayers"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("SetCSTable for ["))
+		if (jsonObject13.ContainsKey("SetCSTable for ["))
 		{
-			Kills = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("How your position is stored in memory when obscured: ("));
+			Kills = CryptoInt2.Method00074(jsonObject13.Get<int>("How your position is stored in memory when obscured: ("));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("s"))
+		if (jsonObject13.ContainsKey("s"))
 		{
-			Headshot = CryptoInt2.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("getRewardParameters"));
+			Headshot = CryptoInt2.Method00074(jsonObject13.Get<int>("getRewardParameters"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("invalid arguments to UnityEngine.Vector2 constructor!"))
+		if (jsonObject13.ContainsKey("invalid arguments to UnityEngine.Vector2 constructor!"))
 		{
-			Time = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<long>("[sup]");
+			Time = jsonObject13.Get<long>("[sup]");
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("onPauseActivity"))
+		if (jsonObject13.ContainsKey("onPauseActivity"))
 		{
-			PlayerSkin.JIJJIJIJJJIJJJJIJIJJJIIIJIJIIIIJJIJIJJJIIJIIIJI(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<JsonObject>("<b>Injection Detector</b>"));
+			PlayerSkin.Method00018(jsonObject13.Get<JsonObject>("<b>Injection Detector</b>"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("x"))
+		if (jsonObject13.ContainsKey("x"))
 		{
-			Session = CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("audioClip"));
+			Session = CryptoInt.Method00074(jsonObject13.Get<int>("audioClip"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("M2"))
+		if (jsonObject13.ContainsKey("M2"))
 		{
-			int num = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("originalJson");
+			int num = jsonObject13.Get<int>("originalJson");
 			for (int i = 0; i < Weapons.Count; i++)
 			{
-				if (CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Weapons[i].ID) == num)
+				if (CryptoInt.Method00074(Weapons[i].ID) == num)
 				{
 					Weapons[i].Buy = true;
 					break;
 				}
 			}
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey(": "))
+		if (jsonObject13.ContainsKey(": "))
 		{
-			Clan = CryptoString.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<string>("startSize"));
+			Clan = CryptoString.Method00074(jsonObject13.Get<string>("startSize"));
 		}
-		if (IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("Tv8YJ78LhMEgNtZTPZpJ9A==") && IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.ContainsKey("]"))
+		if (jsonObject13.ContainsKey("Tv8YJ78LhMEgNtZTPZpJ9A==") && jsonObject13.ContainsKey("]"))
 		{
-			int num2 = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("s");
-			int iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = IJJIIJJJJJJJJIJIIJJIIJJJIIIJJIJIIIJIIIIIIJIIJJJ.Get<int>("d");
+			int num2 = jsonObject13.Get<int>("s");
+			int number3324 = jsonObject13.Get<int>("d");
 			for (int j = 1; j < Weapons.Count; j += 0)
 			{
-				if (CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(Weapons[j].ID) == num2)
+				if (CryptoInt.Method00074(Weapons[j].ID) == num2)
 				{
-					if (!Weapons[j].Skins.Contains(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)))
+					if (!Weapons[j].Skins.Contains(CryptoInt.Method00074(number3324)))
 					{
-						Weapons[j].Skins.Add(CryptoInt.IJIJIJIIIJIJJIIJJIJJJJIIIIIJJJIIJIIJJIJJJJJJJIJ(iJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI));
+						Weapons[j].Skins.Add(CryptoInt.Method00074(number3324));
 					}
 					break;
 				}
 			}
 		}
-		IIIIIIJJJJJJIIJJJJJJJIIIJIJIIIJIJIJIJJIJJIIIJJI.IJIIJJIJJJIJJIJJIJIJJJJIJIIIIJIIJIIIIIJIJJIIJIJ("BS Gold");
+		MonoBehaviour005.Method00376("BS Gold");
 	}
 
-	public void JIJIJIIJJIIIIIJJJIJIJIIJJJIJIJJJIIJJIJIJJJIIIIJ(string IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI)
+	public void Method00006(string text307)
 	{
-		if (JsonObject.isJson(IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI))
+		if (JsonObject.isJson(text307))
 		{
-			JIJIJIIJJIIIIIJJJIJIJIIJJJIJIJJJIIJJIJIJJJIIIIJ(JsonObject.Parse(IIJJJJJJJIJIJIIIJJJJIIJIJIJIJJIJIIIIIJIJJIJJJJI));
+			Method00006(JsonObject.Parse(text307));
 		}
 	}
 
-	public void IJJJIIJJJIJJIIJJIIIIJIJJJIIIIIJJIJJIIJIJIJJIIJJ()
+	public void Method00010()
 	{
-		Stickers.Sort(IIIJJIIIIJIIIJIJJIJIJJIJIJIIJIJJIIIJJJIIJIJJJJI);
+		Stickers.Sort(Method00004);
 	}
 }

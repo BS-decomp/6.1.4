@@ -61,9 +61,9 @@ public class TimerManager : MonoBehaviour
 			StartTime = 0f;
 			CancelOnLoad = true;
 			Function = null;
-			if (instance.list.JJJIJJJIIIIJJJJJIIJJIJJIJJJJJJJIIJIJJJJJJIIIJIJ(this))
+			if (instance.list.Method00220(this))
 			{
-				instance.pool.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(this);
+				instance.pool.Method00212(this);
 			}
 		}
 	}
@@ -72,9 +72,9 @@ public class TimerManager : MonoBehaviour
 
 	public static float time;
 
-	private global::IIJJIIJJJJIJJIIJJJJJJJIIJJIJJJIIIJIJIIJIJJIJJII<Event> list = new global::IIJJIIJJJJIJJIIJJJJJJJIIJJIJJJIIIJIJIIJIJJIJJII<Event>();
+	private global::Class103<Event> list = new global::Class103<Event>();
 
-	private global::IIJJIIJJJJIJJIIJJJJJJJIIJJIJJJIIIJIJIIJIJJIJJII<Event> pool = new global::IIJJIIJJJJIJJIIJJJJJJJIIJJIJJJIIIJIJIIJIJJIJJII<Event>();
+	private global::Class103<Event> pool = new global::Class103<Event>();
 
 	public static TimerDelegate OnUpdate;
 
@@ -106,11 +106,11 @@ public class TimerManager : MonoBehaviour
 	{
 		stopOnUpdate = false;
 		time = Time.time;
-		for (int i = 0; i < list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI; i++)
+		for (int i = 0; i < list.number207; i++)
 		{
-			if (list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI > i && list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i) != null && (time >= list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).DueTime || list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).ID == 0))
+			if (list.number207 > i && list.Method02237(i) != null && (time >= list.Method02237(i).DueTime || list.Method02237(i).ID == 0))
 			{
-				list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).Execute();
+				list.Method02237(i).Execute();
 			}
 		}
 		if (OnUpdate != null)
@@ -131,11 +131,11 @@ public class TimerManager : MonoBehaviour
 
 	public static float GetDuration(int id)
 	{
-		for (int i = 0; i < instance.list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI; i++)
+		for (int i = 0; i < instance.list.number207; i++)
 		{
-			if (instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).ID == id)
+			if (instance.list.Method02237(i).ID == id)
 			{
-				return Time.time - instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).StartTime;
+				return Time.time - instance.list.Method02237(i).StartTime;
 			}
 		}
 		return 0f;
@@ -183,10 +183,10 @@ public class TimerManager : MonoBehaviour
 		iterations = Mathf.Max(0, iterations);
 		interval = Mathf.Max(0f, interval);
 		Event obj = null;
-		if (instance.pool.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI > 0)
+		if (instance.pool.number207 > 0)
 		{
-			obj = instance.pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(0);
-			instance.pool.JJJIJJJIIIIJJJJJIIJJIJJIJJJJJJJIIJIJJJJJJIIIJIJ(obj);
+			obj = instance.pool.Method02237(0);
+			instance.pool.Method00220(obj);
 		}
 		else
 		{
@@ -201,7 +201,7 @@ public class TimerManager : MonoBehaviour
 		obj.StartTime = Time.time;
 		obj.DueTime = Time.time + delay;
 		obj.CancelOnLoad = cancelOnLoad;
-		instance.list.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(obj);
+		instance.list.Method00212(obj);
 		return obj.ID;
 	}
 
@@ -211,11 +211,11 @@ public class TimerManager : MonoBehaviour
 		{
 			return;
 		}
-		for (int num = instance.list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI - 1; num > -1; num--)
+		for (int num = instance.list.number207 - 1; num > -1; num--)
 		{
-			if (instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).ID == id)
+			if (instance.list.Method02237(num).ID == id)
 			{
-				instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).ID = 0;
+				instance.list.Method02237(num).ID = 0;
 				break;
 			}
 		}
@@ -227,11 +227,11 @@ public class TimerManager : MonoBehaviour
 		{
 			return;
 		}
-		for (int num = instance.list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI - 1; num > -1; num--)
+		for (int num = instance.list.number207 - 1; num > -1; num--)
 		{
-			if (ids.IIIJJJIIIIJIIIJIIJIIJIIJIIJIJIIJIJJIJJIJIIJIIJI(instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).ID))
+			if (ids.Method00186(instance.list.Method02237(num).ID))
 			{
-				instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).ID = 0;
+				instance.list.Method02237(num).ID = 0;
 			}
 		}
 	}
@@ -242,39 +242,39 @@ public class TimerManager : MonoBehaviour
 		{
 			return;
 		}
-		for (int num = instance.list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI - 1; num > -1; num--)
+		for (int num = instance.list.number207 - 1; num > -1; num--)
 		{
-			if (instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).tag == tag)
+			if (instance.list.Method02237(num).tag == tag)
 			{
-				instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).ID = 0;
+				instance.list.Method02237(num).ID = 0;
 			}
 		}
 	}
 
 	public static void CancelAll()
 	{
-		for (int num = instance.list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI - 1; num > -1; num--)
+		for (int num = instance.list.number207 - 1; num > -1; num--)
 		{
-			instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).ID = 0;
+			instance.list.Method02237(num).ID = 0;
 		}
 	}
 
 	private void OnLevelWasLoaded(int level)
 	{
-		for (int num = list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI - 1; num > -1; num--)
+		for (int num = list.number207 - 1; num > -1; num--)
 		{
-			if (list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).CancelOnLoad)
+			if (list.Method02237(num).CancelOnLoad)
 			{
-				list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).ID = 0;
+				list.Method02237(num).ID = 0;
 			}
 		}
 	}
 
 	public static bool IsActive(int id)
 	{
-		for (int num = instance.list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI - 1; num > -1; num--)
+		for (int num = instance.list.number207 - 1; num > -1; num--)
 		{
-			if (instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).ID == id)
+			if (instance.list.Method02237(num).ID == id)
 			{
 				return true;
 			}
@@ -284,9 +284,9 @@ public class TimerManager : MonoBehaviour
 
 	public static bool IsActive(string tag)
 	{
-		for (int num = instance.list.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI - 1; num > -1; num--)
+		for (int num = instance.list.number207 - 1; num > -1; num--)
 		{
-			if (instance.list.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(num).tag == tag)
+			if (instance.list.Method02237(num).tag == tag)
 			{
 				return true;
 			}

@@ -274,9 +274,9 @@ public static class BS614LaunchCheck
         foreach (var mb in go.GetComponents<MonoBehaviour>())
         {
             if (mb == null) continue;
-            if (mb.GetType().Name == "JIIIIJIIIJJIIJJIIJJJJJIJIJIIIJIIIJIJIIJJIJIJJII")
+            if (mb.GetType().Name == "MonoBehaviour208")
             {
-                var f = mb.GetType().GetField("IIIIIIJJJIJJJIIJJJJJJJIJJJIJJJIIJIJIIIIIIJIJIJI", BindingFlags.Public | BindingFlags.Instance);
+                var f = mb.GetType().GetField("value37", BindingFlags.Public | BindingFlags.Instance);
                 var ev = f != null ? f.GetValue(mb) as UnityEvent : null;
                 if (ev != null)
                 {
@@ -305,9 +305,9 @@ public static class BS614LaunchCheck
             {
                 if (mb == null) continue;
                 Log("QuickPlay GO component=" + mb.GetType().Name);
-                if (mb.GetType().Name == "JIIIIJIIIJJIIJJIIJJJJJIJIJIIIJIIIJIJIIJJIJIJJII")
+                if (mb.GetType().Name == "MonoBehaviour208")
                 {
-                    var f = mb.GetType().GetField("IIIIIIJJJIJJJIIJJJJJJJIJJJIJJJIIJIJIIIIIIJIJIJI", BindingFlags.Public | BindingFlags.Instance);
+                    var f = mb.GetType().GetField("value37", BindingFlags.Public | BindingFlags.Instance);
                     Log("QuickPlay event field=" + (f != null));
                     if (f != null)
                     {

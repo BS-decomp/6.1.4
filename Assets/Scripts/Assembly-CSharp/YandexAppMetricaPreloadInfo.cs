@@ -9,44 +9,44 @@ public struct YandexAppMetricaPreloadInfo
 
 	public Dictionary<string, string> AdditionalInfo { get; private set; }
 
-	public YandexAppMetricaPreloadInfo(string JJIJIIJIJIIJIIIIJJJIJJIJJIJJIIJJIJJIJJIIIIIJJJI)
+	public YandexAppMetricaPreloadInfo(string text1962)
 	{
-		TrackingId = JJIJIIJIJIIJIIIIJJJIJJIJJIJJIIJJIJJIJJIIIIIJJJI;
+		TrackingId = text1962;
 		AdditionalInfo = new Dictionary<string, string>();
 	}
 
 	[SpecialName]
-	public string JJJIJJIIJJIIJJIJJIIJIIIIJIJIJJJJJJIJIIJIIJIJJIJ()
+	public string Method07716()
 	{
 		return TrackingId;
 	}
 
 	[SpecialName]
-	private void IIJJJJIIIJJIJIJIIIIIIIIJIJJJIIIIJIIJJIIIJJIJJII(string IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	private void Method07717(string text1963)
 	{
-		TrackingId = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+		TrackingId = text1963;
 	}
 
 	[SpecialName]
-	public string IIJIIIIIIJJJJJIJJIJJJIJIJJJIIIJJJJIIJIIIIIJJJIJ()
+	public string Method07718()
 	{
 		return TrackingId;
 	}
 
 	[SpecialName]
-	private void JJIIIIJJIIIJIIJJJJJJJIIJIIIIIIIJIIJIJJJJIIIJJJI(string IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	private void Method07719(string text1964)
 	{
-		TrackingId = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+		TrackingId = text1964;
 	}
 
 	[SpecialName]
-	private void JIJIIJJIJIJIIIJJIIJIJIJIJIIJIIJJIIIJJJIIJIJJJII(Dictionary<string, string> IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	private void Method07720(Dictionary<string, string> dictionary168)
 	{
-		AdditionalInfo = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+		AdditionalInfo = dictionary168;
 	}
 
 	[SpecialName]
-	public Dictionary<string, string> JJJIJIIIJIIIIIIIJIIJIJJIJIIIJJIIJJIIIJJJJJJJJJJ()
+	public Dictionary<string, string> Method07721()
 	{
 		return AdditionalInfo;
 	}

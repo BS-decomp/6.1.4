@@ -3,9 +3,9 @@ using UnityEngine;
 
 public class nTimer : MonoBehaviour
 {
-	private global::IIJJIIJJJJIJJIIJJJJJJJIIJJIJJJIIIJIJIIJIJJIJJII<TimerData> timers = new global::IIJJIIJJJJIJJIIJJJJJJJIIJJIJJJIIIJIJIIJIJJIJJII<TimerData>();
+	private global::Class103<TimerData> timers = new global::Class103<TimerData>();
 
-	private global::IIJJIIJJJJIJJIIJJJJJJJIIJJIJJJIIIJIJIIJIJJIJJII<TimerData> pool = new global::IIJJIIJJJJIJJIIJJJJJJJIIJJIJJJIIIJIJIIJIJJIJJII<TimerData>();
+	private global::Class103<TimerData> pool = new global::Class103<TimerData>();
 
 	private static int maxInvokeInUpdate = 5;
 
@@ -45,20 +45,20 @@ public class nTimer : MonoBehaviour
 		timerData.loop = loop;
 		timerData.callback = callback;
 		timerData.stop = false;
-		pool.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(timerData);
+		pool.Method00212(timerData);
 		return timerData;
 	}
 
 	public TimerData In(string tag)
 	{
-		for (int i = 0; i < pool.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI; i++)
+		for (int i = 0; i < pool.number207; i++)
 		{
-			if (pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).tag == tag)
+			if (pool.Method02237(i).tag == tag)
 			{
-				pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).endTime = TimerManager.time + pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).delay;
-				pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).stop = false;
-				timers.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i));
-				return pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i);
+				pool.Method02237(i).endTime = TimerManager.time + pool.Method02237(i).delay;
+				pool.Method02237(i).stop = false;
+				timers.Method00212(pool.Method02237(i));
+				return pool.Method02237(i);
 			}
 		}
 		Debug.LogError("No Find Timer: " + tag);
@@ -67,15 +67,15 @@ public class nTimer : MonoBehaviour
 
 	public TimerData In(string tag, float delay)
 	{
-		for (int i = 0; i < pool.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI; i++)
+		for (int i = 0; i < pool.number207; i++)
 		{
-			if (pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).tag == tag)
+			if (pool.Method02237(i).tag == tag)
 			{
-				pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).delay = delay;
-				pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).endTime = TimerManager.time + delay;
-				pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).stop = false;
-				timers.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i));
-				return pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i);
+				pool.Method02237(i).delay = delay;
+				pool.Method02237(i).endTime = TimerManager.time + delay;
+				pool.Method02237(i).stop = false;
+				timers.Method00212(pool.Method02237(i));
+				return pool.Method02237(i);
 			}
 		}
 		Debug.LogError("No Find Timer: " + tag);
@@ -101,15 +101,15 @@ public class nTimer : MonoBehaviour
 		timerData.loop = loop;
 		timerData.callback = callback;
 		timerData.stop = false;
-		timers.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(timerData);
+		timers.Method00212(timerData);
 		return timerData;
 	}
 
 	public bool Contains(string tag)
 	{
-		for (int i = 0; i < pool.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI; i++)
+		for (int i = 0; i < pool.number207; i++)
 		{
-			if (pool.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).tag == tag)
+			if (pool.Method02237(i).tag == tag)
 			{
 				return true;
 			}
@@ -119,9 +119,9 @@ public class nTimer : MonoBehaviour
 
 	public bool isActive(string tag)
 	{
-		for (int i = 0; i < timers.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI; i++)
+		for (int i = 0; i < timers.number207; i++)
 		{
-			if (timers.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).tag == tag)
+			if (timers.Method02237(i).tag == tag)
 			{
 				return true;
 			}
@@ -131,27 +131,27 @@ public class nTimer : MonoBehaviour
 
 	public void Cancel(string tag)
 	{
-		for (int i = 0; i < timers.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI; i++)
+		for (int i = 0; i < timers.number207; i++)
 		{
-			if (timers.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).tag == tag)
+			if (timers.Method02237(i).tag == tag)
 			{
-				timers.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).stop = true;
+				timers.Method02237(i).stop = true;
 			}
 		}
 	}
 
 	private void OnUpdate()
 	{
-		IIJIIJIJIJIIIJJJJIIJJIJJIIIIIJIIJJJIIJJIIIIJJJI.JJJIJJIIIJJJIIJJJIJJIIIJJIIJIIJJIIIJJJIIIJJJJJI("OnUpdate");
+		Class078.Method01810("OnUpdate");
 		if (!enable || TimerManager.stopOnUpdate)
 		{
 			return;
 		}
-		for (int i = 0; i < timers.IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI; i++)
+		for (int i = 0; i < timers.number207; i++)
 		{
-			if (timers.JIIIJIJIJIIIIIJJJJIIJIJIIJJIIJIJIIIJIIJIJJJJJJI(i).Update(TimerManager.time))
+			if (timers.Method02237(i).Update(TimerManager.time))
 			{
-				timers.IJIIJIJJIJJJIJIJIIJJJIJIJIIJIJIJJIIJIIIIIIJJJJJ(i);
+				timers.Method02238(i);
 				i--;
 				if (maxInvokeInUpdate < 0)
 				{
@@ -162,6 +162,6 @@ public class nTimer : MonoBehaviour
 				maxInvokeInUpdate--;
 			}
 		}
-		IIJIIJIJIJIIIJJJJIIJJIJJIIIIIJIIJJJIIJJIIIIJJJI.IIJJIIJIJJJJIIIIIIJJIJIIJIIJIIIJJIIIIJJIIIIJJJJ();
+		Class078.Method01811();
 	}
 }

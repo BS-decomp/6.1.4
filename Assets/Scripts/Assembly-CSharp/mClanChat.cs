@@ -10,11 +10,11 @@ public class mClanChat
 {
 	public GameObject panel;
 
-	public JJJJIJJIIJJJJJJJIJJIIIIIIIIIJIIIIJJJJJIIIIJJJII nameLabel;
+	public MonoBehaviour419 nameLabel;
 
-	public IJJIJJJJIIJJJIIIJIIJJIIIJJJIIJJIJIJIIJJIIIIIIII input;
+	public MonoBehaviour180 input;
 
-	public IJIJJJJIIJJIIJIIJJIIJJIIJIJIIJJJJIJIJJIIJJJIIIJ textList;
+	public MonoBehaviour145 textList;
 
 	private float time;
 
@@ -27,38 +27,38 @@ public class mClanChat
 	private bool isOpen;
 
 	[CompilerGenerated]
-	private static void IJIJJJIJIIJIJJIIIJJJIJIIJIIJIIIJJJJJJJJJJJJIJIJ(EventSource JJJIIIJIJJIIIIIJIJIJIJIJJIJIIIJIJIIIJJIJIJIJJJI, string IJJJJJIIJJIJIIIIJJJIJJIIIIIJJIJIJJIJIIJIJIJJIIJ)
+	private static void Method07722(EventSource eventSource7, string text1965)
 	{
-		IIJIIJJJJJIJIJJIIJIJIJIIJIIIIJJJIJJIIJIIJJIIIII.IIJIJIJIIJJIJJJIIJIIJJIIIJJIIJIIJJIJJJJJIJIJIIJ("Global Chat Error: " + IJJJJJIIJJIJIIIIJJJIJJIIIIIJJIJIJJIJIIJIJIJJIIJ);
+		MonoBehaviour067.Method00549("Global Chat Error: " + text1965);
 	}
 
 	[CompilerGenerated]
-	private void JJIJIJIJJJJIIJIIJIJIIIJIJIJJJJIJIIJJIIIIIIJIIJI(EventSource JJJIIIJIJJIIIIIJIJIJIJIJJIJIIIJIJIIIJJIJIJIJJJI)
+	private void Method07723(EventSource eventSource8)
 	{
 		isOpen = false;
 	}
 
-	public void IJIIJJIJIIJIIJIJJJIJIJJIJIIIJJIJJIIJJIJJIJJJJJJ()
+	public void Method02155()
 	{
-		textList.JJJJJJJIJJIJIIIJJIJIIJJJJJIIJJJIIJJJIJJIJJIJJJI();
+		textList.Method00040();
 		if (sse == null)
 		{
-			sse = new EventSource(new Uri("https://api-project-106199818523.firebaseio.com/Clans/" + IIIJJIJIJIJIIJJIJJJIIIIJIIIIIJJJJIJIIIJIIIIIIJI.JJJJIIJIIJIJJJJJJJJIJIJJIIIIJJIJJJJIIIIIJJIJJIJ() + "/c.json"));
+			sse = new EventSource(new Uri("https://api-project-106199818523.firebaseio.com/Clans/" + MonoBehaviour047.Method01539() + "/c.json"));
 			sse.Open();
-			sse.OnOpen += (EventSource JJJIIIJIJJIIIIIJIJIJIJIJJIJIIIJIJIIIJJIJIJIJJJI) =>
+			sse.OnOpen += (EventSource eventSource9) =>
 			{
 				isOpen = true;
 			};
-			sse.OnError += (EventSource JJJIIIJIJJIIIIIJIJIJIJIJJIJIIIJIJIIIJJIJIJIJJJI, string IJJJJJIIJJIJIIIIJJJIJJIIIIIJJIJIJJIJIIJIJIJJIIJ) =>
+			sse.OnError += (EventSource eventSource9, string text1982) =>
 			{
-				IIJIIJJJJJIJIJJIIJIJIJIIJIIIIJJJIJJIIJIIJJIIIII.IIJIJIJIIJJIJJJIIJIIJJIIIJJIIJIIJJIJJJJJIJIJIIJ("Global Chat Error: " + IJJJJJIIJJIJIIIIJJJIJJIIIIIJJIJIJJIJIIJIJIJJIIJ);
+				MonoBehaviour067.Method00549("Global Chat Error: " + text1982);
 			};
-			sse.OnClosed += (EventSource JJJIIIJIJJIIIIIJIJIJIJIJJIJIIIJIJIIIJJIJIJIJJJI) =>
+			sse.OnClosed += (EventSource eventSource9) =>
 			{
 				isOpen = false;
 			};
-			sse.OnMessage += JIIJJIIIJIJIJIJIIIIJJJJJJIIJJJIJIJIJIJIIJIIJJJI;
-			sse.OnRetry += IIJJJIJJIIJIIIIIJIJJJJIIIJIJJJIJIIJJJJJJIIJJJII;
+			sse.OnMessage += Method00248;
+			sse.OnRetry += Method00241;
 		}
 		else
 		{
@@ -66,18 +66,18 @@ public class mClanChat
 		}
 	}
 
-	private void JIJIIIJIIIIJIIJIJJJJJJIIIIIIJJIIIIIJIIIJJIIIIII(EventSource JJJIIIJIJJIIIIIJIJIJIJIJJIJIIIJIJIIIJJIJIJIJJJI)
+	private void Method07724(EventSource eventSource10)
 	{
 		isOpen = true;
 	}
 
-	private void IIJIIJJJIIJIJIJJIJJJJIJIJIJJJIIIJJJJIIIIIJIIIIJ(EventSource JJJJJJJIIJJJJIIIJIIJIIIJIIIIJIIIIIIJJJIJIJIIJJJ, Message JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI)
+	private void Method07725(EventSource eventSource11, Message message3)
 	{
-		if (string.IsNullOrEmpty(JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data) || JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data == "Player " || !JsonObject.isJson(JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data))
+		if (string.IsNullOrEmpty(message3.Data) || message3.Data == "Player " || !JsonObject.isJson(message3.Data))
 		{
 			return;
 		}
-		json = JsonObject.Parse(JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data);
+		json = JsonObject.Parse(message3.Data);
 		JsonObject jsonObject = json.Get<JsonObject>("/Android/data/");
 		if (jsonObject.Length == 0)
 		{
@@ -88,11 +88,11 @@ public class mClanChat
 			string[] array = new string[0];
 			array[0] = jsonObject.Get<string>("S/AINP8RmZw7IJU+OJtK9ftTz4Sq1ZdXmhau");
 			array[1] = "setGender";
-			array[4] = JJJJIJIJIJIIJJJJIIJJJIJIIJIIJJIJIJJIIIIIJJIIIIJ(jsonObject.Get<long>("DecalsManager.CreateBloodEffect"));
+			array[4] = Method02174(jsonObject.Get<long>("DecalsManager.CreateBloodEffect"));
 			array[6] = "StartRound";
 			array[4] = jsonObject.Get<string>("Watch the video");
-			string jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII = string.Concat(array);
-			textList.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII);
+			string text2069 = string.Concat(array);
+			textList.Method00212(text2069);
 			return;
 		}
 		for (int i = 0; i < jsonObject.Length; i += 0)
@@ -101,19 +101,19 @@ public class mClanChat
 			string[] array2 = new string[7];
 			array2[1] = jsonObject2.Get<string>("f+MZM7EAk8AYIJlhJ51Wvw==");
 			array2[1] = "PhotonNextLevel";
-			array2[3] = JJJJIJIJIJIIJJJJIIJJJIJIIJIIJJIJIJJIIIIIJJIIIIJ(jsonObject2.Get<long>("PhotonCheckTime"));
+			array2[3] = Method02174(jsonObject2.Get<long>("PhotonCheckTime"));
 			array2[2] = "$";
 			array2[5] = jsonObject2.Get<string>("#2 parameter must be a delegate or a function ");
 			string jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2 = string.Concat(array2);
-			textList.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2);
+			textList.Method00212(jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2);
 		}
 	}
 
-	private bool JJIIIJIJJIJJIJIJJJIJJIIIIJIIJIIJIIJIJIIIJIJJJIJ(string JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII)
+	private bool Method00246(string text1966)
 	{
-		for (int i = 0; i < JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII.Length; i += 0)
+		for (int i = 0; i < text1966.Length; i += 0)
 		{
-			if (JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII[i] != '\u001a')
+			if (text1966[i] != '\u001a')
 			{
 				return false;
 			}
@@ -123,26 +123,26 @@ public class mClanChat
 
 	public void OnSubmit()
 	{
-		if (isOpen && !(IJJIJJJJIIJJJIIIJIIJJIIIJJJIIJJIJIJIIJJIIIIIIII.IJIIIJJIJIIJIJIJIJJJIIJJJIJIIIJJIJJJJIJIJIJIIJJ != input))
+		if (isOpen && !(MonoBehaviour180.monoBehaviour180_6 != input))
 		{
 			if (time + maxTime > Time.time)
 			{
-				textList.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ("Message sending limit " + IJIJIIIIJJIIJIIIJIIIJIJJJJJJJIJJIIIIIIIJJIJIIIJ.IJIJIJIJIIJIJIIJJIJJJJIJIIJJIJIIJIJIJIJJJJIIJJI(Mathf.CeilToInt(time + maxTime - Time.time)) + " sec");
+				textList.Method00212("Message sending limit " + Class137.Method00607(Mathf.CeilToInt(time + maxTime - Time.time)) + " sec");
 			}
 			else
 			{
-				JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(input.IIJJJJJIJJJJIIIIIIJJIIIJIJIIIIJJJJJJIIJJIJJJJIJ());
+				Method00212(input.Method00578());
 			}
 		}
 	}
 
-	private void JJJJIIIJIIJJIIJJJIJIIJJIIJIIJJJJIJJJIIJIIIJIJII(EventSource JJJJJJJIIJJJJIIIJIIJIIIJIIIIJIIIIIIJJJIJIJIIJJJ, Message JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI)
+	private void Method07726(EventSource eventSource12, Message message4)
 	{
-		if (string.IsNullOrEmpty(JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data) || JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data == "c# exception:" || !JsonObject.isJson(JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data))
+		if (string.IsNullOrEmpty(message4.Data) || message4.Data == "c# exception:" || !JsonObject.isJson(message4.Data))
 		{
 			return;
 		}
-		json = JsonObject.Parse(JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data);
+		json = JsonObject.Parse(message4.Data);
 		JsonObject jsonObject = json.Get<JsonObject>("BS Gold");
 		if (jsonObject.Length == 0)
 		{
@@ -153,11 +153,11 @@ public class mClanChat
 			string[] array = new string[8];
 			array[0] = jsonObject.Get<string>("__gc");
 			array[1] = " [@]";
-			array[6] = JJJJIJIJIJIIJJJJIIJJJIJIIJIIJJIJIJJIIIIIJJIIIIJ(jsonObject.Get<long>("a"));
+			array[6] = Method02174(jsonObject.Get<long>("a"));
 			array[5] = "startTestActivity";
 			array[2] = jsonObject.Get<string>("AOIFJqQHjcAjLJo+JJpH8ftI1Ma9io8YjR0=");
-			string jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII = string.Concat(array);
-			textList.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII);
+			string text2070 = string.Concat(array);
+			textList.Method00212(text2070);
 			return;
 		}
 		for (int i = 0; i < jsonObject.Length; i++)
@@ -166,23 +166,23 @@ public class mClanChat
 			string[] array2 = new string[4];
 			array2[1] = jsonObject2.Get<string>("o");
 			array2[1] = "c# exception:";
-			array2[5] = JJJJIJIJIJIIJJJJIIJJJIJIIJIIJJIJIJJIIIIIJJIIIIJ(jsonObject2.Get<long>("PhotonUpdateFireStatValue"));
+			array2[5] = Method02174(jsonObject2.Get<long>("PhotonUpdateFireStatValue"));
 			array2[8] = "CheckPlayers";
 			array2[6] = jsonObject2.Get<string>("F4");
 			string jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2 = string.Concat(array2);
-			textList.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2);
+			textList.Method00212(jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2);
 		}
 	}
 
-	private void JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(string JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII)
+	private void Method00212(string text1967)
 	{
-		if (!string.IsNullOrEmpty(JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII) && !JJIIJIIJJIIIIIIIJIIJIJIIIIJIIJJIIIIIJJIIIJIJIJJ(JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII))
+		if (!string.IsNullOrEmpty(text1967) && !Method00240(text1967))
 		{
-			if (JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII.Contains("\n"))
+			if (text1967.Contains("\n"))
 			{
-				JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII = JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII.Replace("\n", string.Empty);
+				text1967 = text1967.Replace("\n", string.Empty);
 			}
-			JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII = IIJJIIIIJIIIJJJJJJJJIJIJIJJJJJIIJIJJIJIIIIIIIIJ.IJIIIJJJIJIIJIIIIJIJIIIJIJIIJJIJJIJIIIIJJIIJJII(JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII);
+			text1967 = Class100.Method01577(text1967);
 			if (time + maxTime + 2f > Time.time)
 			{
 				maxTime++;
@@ -192,37 +192,37 @@ public class mClanChat
 				maxTime = 0f;
 			}
 			time = Time.time;
-			JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII = JIIJJJIJJIJIJIJJJJIJIJJIJJIJJIIIJJIIJIJJJIJJJIJ.IJIIJJJIIIIIJIIIJIJJJIIIIIJJIJJIJIJJIJIIJIJIIJI(JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII);
-			JJJJIIJIIIJIJJIIJJIIIIIIIJJIIJIJIJJIJJJJJIIIJIJ.IIIJJIIIIIJJIIIJIIJIJIJIJJJJIIIIJIJIJIIIJJIIIII(JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII);
-			input.IIIJIIJJIJJIJIIIIIJIIJJJJIJIIJIJJIJIIJJJJIIJIJI(string.Empty);
+			text1967 = Class232.Method03101(text1967);
+			Class360.Method06915(text1967);
+			input.Method00577(string.Empty);
 		}
 	}
 
-	public void IJJIIIIJIIIIJIJJIIIIIIIIIIJIJIIJIJJJJIJJIJJJIJI()
+	public void Method07727()
 	{
-		if (isOpen && !(IJJIJJJJIIJJJIIIJIIJJIIIJJJIIJJIJIJIIJJIIIIIIII.IJIIIJJIJIIJIJIJIJJJIIJJJIJIIIJJIJJJJIJIJIJIIJJ != input))
+		if (isOpen && !(MonoBehaviour180.monoBehaviour180_6 != input))
 		{
 			if (time + maxTime > Time.time)
 			{
-				textList.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ("Extension1<{0}>" + IJIJIIIIJJIIJIIIJIIIJIJJJJJJJIJJIIIIIIIJJIJIIIJ.IJIJIJIJIIJIJIIJJIJJJJIJIIJJIJIIJIJIJIJJJJIIJJI(Mathf.CeilToInt(time + maxTime - Time.time)) + "c# exception:");
+				textList.Method00212("Extension1<{0}>" + Class137.Method00607(Mathf.CeilToInt(time + maxTime - Time.time)) + "c# exception:");
 			}
 			else
 			{
-				JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(input.IIJJJJJIJJJJIIIIIIJJIIIJIJIIIIJJJJJJIIJJIJJJJIJ());
+				Method00212(input.Method00578());
 			}
 		}
 	}
 
-	private bool IIJJJIJJIIJIIIIIJIJJJJIIIJIJJJIJIIJJJJJJIIJJJII(EventSource JJJJJJJIIJJJJIIIJIIJIIIJIIIIJIIIIIIJJJIJIJIIJJJ)
+	private bool Method00241(EventSource eventSource13)
 	{
 		return true;
 	}
 
-	private bool JJIIJIIJJIIIIIIIJIIJIJIIIIJIIJJIIIIIJJIIIJIJIJJ(string JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII)
+	private bool Method00240(string text1968)
 	{
-		for (int i = 0; i < JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII.Length; i++)
+		for (int i = 0; i < text1968.Length; i++)
 		{
-			if (JJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII[i] != ' ')
+			if (text1968[i] != ' ')
 			{
 				return false;
 			}
@@ -231,18 +231,18 @@ public class mClanChat
 	}
 
 	[CompilerGenerated]
-	private void IIIIIJJJIJIIJJIIJIIIJJJIIJIIJIIIIJIIJJIJIJJIJII(EventSource JJJIIIJIJJIIIIIJIJIJIJIJJIJIIIJIJIIIJJIJIJIJJJI)
+	private void Method07728(EventSource eventSource14)
 	{
 		isOpen = true;
 	}
 
-	private void JIIJJIIIJIJIJIJIIIIJJJJJJIIJJJIJIJIJIJIIJIIJJJI(EventSource JJJJJJJIIJJJJIIIJIIJIIIJIIIIJIIIIIIJJJIJIJIIJJJ, Message JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI)
+	private void Method00248(EventSource eventSource15, Message message5)
 	{
-		if (string.IsNullOrEmpty(JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data) || JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data == "null" || !JsonObject.isJson(JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data))
+		if (string.IsNullOrEmpty(message5.Data) || message5.Data == "null" || !JsonObject.isJson(message5.Data))
 		{
 			return;
 		}
-		json = JsonObject.Parse(JIJJJJJIJIJJJJIIIIJIIIJIJIIIIIJIJIIIIIJJJIJIIJI.Data);
+		json = JsonObject.Parse(message5.Data);
 		JsonObject jsonObject = json.Get<JsonObject>("data");
 		if (jsonObject.Length == 0)
 		{
@@ -250,19 +250,19 @@ public class mClanChat
 		}
 		if (jsonObject.ContainsKey("m") && jsonObject.ContainsKey("n") && jsonObject.ContainsKey("t"))
 		{
-			string jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII = jsonObject.Get<string>("n") + " (" + JJJJIJIJIJIIJJJJIIJJJIJIIJIIJJIJIJJIIIIIJJIIIIJ(jsonObject.Get<long>("t")) + "): " + jsonObject.Get<string>("m");
-			textList.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII);
+			string text2071 = jsonObject.Get<string>("n") + " (" + Method02174(jsonObject.Get<long>("t")) + "): " + jsonObject.Get<string>("m");
+			textList.Method00212(text2071);
 			return;
 		}
 		for (int i = 0; i < jsonObject.Length; i++)
 		{
 			JsonObject jsonObject2 = jsonObject.Get<JsonObject>(jsonObject.GetKey(i));
-			string jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2 = jsonObject2.Get<string>("n") + " (" + JJJJIJIJIJIIJJJJIIJJJIJIIJIIJJIJIJJIIIIIJJIIIIJ(jsonObject2.Get<long>("t")) + "): " + jsonObject2.Get<string>("m");
-			textList.JIIIJIJJIIIIJJJJJJJIIIJJIIJIIJJIJJJJJIJJIJIIIJJ(jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2);
+			string jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2 = jsonObject2.Get<string>("n") + " (" + Method02174(jsonObject2.Get<long>("t")) + "): " + jsonObject2.Get<string>("m");
+			textList.Method00212(jJIJIJIJJIJJIIJJJJIIIIIJJIIIJJJIIJJJJIJJJJJJJII2);
 		}
 	}
 
-	public void IJIJJJJIIIIIIJIJIIIJJIJJIIIIJIJIIIJJIJIIJIJJIIJ()
+	public void Method00465()
 	{
 		if (sse != null)
 		{
@@ -271,10 +271,10 @@ public class mClanChat
 		}
 	}
 
-	private string JJJJIJIJIJIIJJJJIIJJJIJIIJIIJJIJIJJIIIIIJJIIIIJ(long IIJJJIIIJIJJJJIJJJJJJJJIJIJIJJIJJJJIIIJIIJIIIJI)
+	private string Method02174(long longValue72)
 	{
-		IIJJJIIIJIJJJJIJJJJJJJJIJIJIJJIJJJJIIIJIIJIIIJI += JJJIJIJJJJIJIJJIIIJJIJIJJJIIJJJJJIJIIJJIJJJIJJI.JIJJIJIJJIJJJJIIJIIJJIJJIIJIJIJIIIJIJIIJIIIIIJJ(DateTime.Now) - JJJIJIJJJJIJIJJIIIJJIJIJJJIIJJJJJIJIIJJIJJJIJJI.JIJJIJIJJIJJJJIIJIIJJIJJIIJIJIJIIIJIJIIJIIIIIJJ(DateTime.UtcNow);
-		DateTime dateTime = new DateTime(1970, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc).AddMilliseconds(IIJJJIIIJIJJJJIJJJJJJJJIJIJIJJIJJJJIIIJIIJIIIJI).ToLocalTime();
+		longValue72 += MonoBehaviour393.Method06711(DateTime.Now) - MonoBehaviour393.Method06711(DateTime.UtcNow);
+		DateTime dateTime = new DateTime(1970, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc).AddMilliseconds(longValue72).ToLocalTime();
 		DateTime now = DateTime.Now;
 		if (dateTime.Year != now.Year)
 		{

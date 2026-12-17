@@ -480,8 +480,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 779f2c50bc45314d0968b5b05617ebff, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  IIIIJJJIJJIIJIJIJIIIIIIJIJJJJJJIJJJIJJJJJJIIIII: 1
-  IJJIJIJIIJJIJJIJJIJIJIIJJJIIIJJJIIIIJJJJIJJIJJI:
+  enum104_6: 1
+  weaponAnimData1:
     defaultValue:
     - target: {fileID: 427192}
       pos: {x: -0.01133875, y: 0.6284014, z: -0.02854847}
@@ -3193,7 +3193,7 @@ MonoBehaviour:
     reloading: 0
     active: 0
     lastRotate: 0
-  JIJIIIJIIIJJIJJIIIIJJJIIIIIJJIJJJIJJIIJIJJIIIIJ:
+  weaponAnimData2:
     defaultValue:
     - target: {fileID: 427192}
       pos: {x: -0.00150795, y: 0.6467542, z: -0.02686437}
@@ -5205,7 +5205,7 @@ MonoBehaviour:
     reloading: 0
     active: 0
     lastRotate: 0
-  IJIJJJIJJJJIJJJJIIIIJJIIIJIIIJIIIJIJIJIJJJJIIII:
+  weaponAnimData3:
     defaultValue:
     - target: {fileID: 427192}
       pos: {x: -0.002307359, y: 0.622607, z: -0.02954348}
@@ -5287,7 +5287,7 @@ MonoBehaviour:
     reloading: 0
     active: 0
     lastRotate: 0
-  IJIJJJIJIIIIJIIJIIIIIIJJJJIJJIIIJJIJJIJIIJIJJIJ:
+  legsAnimData1:
     defaultValue:
     - target: {fileID: 467758}
       pos: {x: -0.1541894, y: -1.490116E-08, z: 0}
@@ -5803,7 +5803,7 @@ MonoBehaviour:
       - {x: -0.32783931, y: -0.6306594, z: 0.33495367, w: -0.61854357}
     moveIndex: 0
     active: 0
-  IJJIIJIJJJIJIJJJIJJIIIIIIJJJIJIJJIIIJJJJIJJIIJI: {fileID: 452907}
+  transform124: {fileID: 452907}
 --- !u!114 &11492514
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5815,13 +5815,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0dabb1aa35fb9ff82f8748085477c0d2, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIIJJJIJIJJJJIIIJJIJJIIJJIIIJIJIIIIIIIJIJIJIIJI: 0
-  JJIIIIJIJIJIJJIIJJIJIIIJJJJIIIIIIIJJIJIIIIIIIIJ: 0
-  IIJJJIIIIJJJIJIIIIJIIJIJIIJIJIJJJJJJIIJIJIIJIJJ: 0
-  IIIIIIJIIJJJJIJJJJJJJJIIIIJJJIJJJIJIIJIJIJJIJJJ: {fileID: 0}
-  JJIJJJJJIJIIIJJJJIIJIJIJIJIIJJJJJJIJIIIJIIIIJIJ: {fileID: 11465029}
-  IJJIIJJIJIIIIIJJJIJJIIJJIIJJIIJJJIJIIIJJIJJIJIJ: {fileID: 0}
-  IJJJIIIIIJJIIIIIJJIJJJJIJJJIIIIIJIIJJJIJIJJIJII:
+  flag16: 0
+  byteValue1: 0
+  enum092_1: 0
+  monoBehaviour383_1: {fileID: 0}
+  monoBehaviour364_1: {fileID: 11465029}
+  monoBehaviour032_1: {fileID: 0}
+  arrayOfTransform1:
   - {fileID: 405055}
   - {fileID: 482909}
   - {fileID: 446060}
@@ -5833,22 +5833,22 @@ MonoBehaviour:
   - {fileID: 427988}
   - {fileID: 414637}
   - {fileID: 409309}
-  JJIIJIIIJIJJJJIJJIJIJJIIJJIIIJJJIIJIJJJJIJJJIJJ: {fileID: 11425385}
-  JIJIIIJJIIIIIIIIJIIJJJIJIJIJJJJIJJIJIIIJJJIJJIJ:
+  monoBehaviour207_1: {fileID: 11425385}
+  arrayOfTransform2:
   - {fileID: 473647}
   - {fileID: 434586}
   - {fileID: 456797}
-  IJJJIIJIJIIIJIIJJIIJIJJIIJJIJJIJIIIIJIJJIIIJJII: {fileID: 448483}
-  IIIJJIJIIIIIIJIIJIIJIJJIJJIJIIJIIIJJJIJIJIIIJIJ: {fileID: 460213}
-  JIJIIIIIJIIJIIJIJJIJIJJIJJJJJIIIJIJJIJJIIJJIJJI:
+  transform5: {fileID: 448483}
+  transform6: {fileID: 460213}
+  arrayOfAudioClip1:
   - {fileID: 8300000, guid: 08512c14733445d4fa519285a08ce416, type: 3}
   - {fileID: 8300000, guid: 2b5b4d61877ca92478f31abe05565fef, type: 3}
   - {fileID: 8300000, guid: d15be0d8425c3264aa6eb7b8c567888b, type: 3}
-  IIIJJJIJIJJJIIJJIJIJIIIJJIJJJIJJIJJJIJIJIIJIIJJ: {fileID: 8231555}
-  IIIJJIIJJJJIJJIIJIJJJJIIJIIIIJIJIIIJJJIIJJJIIII: {fileID: 492819}
-  IJIIIJJIJIIIJJIIJIIJIJJIJIJJIJIIJJIIJJJJIJJJJJJ: {fileID: 479834}
-  IJIJJIIIIJIIJIJIJJJIJIJIJIIIIJJIJIJJJJJJJJIJIJI: {fileID: 179954}
-  JJJIIIJJIJJIJJJIIIJIJIJIIIIJJIIJIIIJJIIJJJIIIII:
+  audioSource1: {fileID: 8231555}
+  transform7: {fileID: 492819}
+  transform8: {fileID: 479834}
+  gameObject6: {fileID: 179954}
+  arrayOfMonoBehaviour071_1:
   - {fileID: 11406298}
   - {fileID: 11405464}
   - {fileID: 11461517}
@@ -5859,17 +5859,17 @@ MonoBehaviour:
   - {fileID: 11475216}
   - {fileID: 11492373}
   - {fileID: 11486885}
-  IJJJJIJJIJJJIIJIJJJIJIJIIIIIIJIJJIJIIIJJJIIJJJI: {fileID: 11407524}
-  IJIIIJIIIJJIIJIJJJJJJJJJIJJJJIJJJJJJIJJJIJJJJII: {fileID: 11451504}
-  JJJJIJIJJJJIJIJIJJJIIJIJJIIIIJJIJJIIJJJJIJIJIJI: 12
-  IJJIJIJIJIIIIIJJIJIIJIJIJJJIIIJJIJJJJIIIIIIIIJI: {x: 0, y: 0, z: 0}
-  IIJIIIIIJJIJIIIIJIIJJJJIIIIIIIIJIIJJJJIJJIJJIJJ: {x: 0, y: 0, z: 0, w: 1}
-  IJJJJJJJJJJJJIIJIIIIJJIIJJIIIJIJIIIIIJJJIIJJIII: 0
-  IJJIIIJIJIJIIJIIIJIJJIJJJIJIIIJJIJIJJJIIJJJIJJI: 0
-  JJIIIJJIIIIIJIIJIJJIJJIJJJJJIJIJIJIIJJIIIJIIIJJ: -1
-  JIIIJJJIIJJIIJJIIJIJJIIIIIIIIJJJJJIJJJIJIJIIJII: -1
-  IIIIIIJJJIJIIIIJIJIJJJJIIIIJIJIJJJIJJJJIJJJJIJI: -1
-  JJJJJIIJIJJIJIIJIIIJIJJJIJIJIJIIIJJJIIJJJIIIJII: {fileID: 0}
+  nTimer1: {fileID: 11407524}
+  monoBehaviour284_1: {fileID: 11451504}
+  number23: 12
+  vector3_1: {x: 0, y: 0, z: 0}
+  rotation1: {x: 0, y: 0, z: 0, w: 1}
+  flag20: 0
+  number25: 0
+  number26: -1
+  number27: -1
+  number28: -1
+  monoBehaviour291_1: {fileID: 0}
 --- !u!114 &11451504
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5881,21 +5881,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7b4645cfe1bd906d7d71a94cb747b6d, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJJJJJJIIJIIIJIIJJIJIJIJJJJIJIIJIJIJIJIIJJIJJJ: {fileID: 8299646}
-  JIJJIIJIIJJIIJIJIJJIIJIIIIJJIIJIJIIJIJIIJIIIJII: {fileID: 8300000, guid: 7dc77b0d2b17dad43a6f90455e491a9b, type: 3}
-  JJIIJJIIJIIJIJIJJIJJIIIIJIJIIJIIIIIJIIJJJJIIIII: {fileID: 8300000, guid: 70dc928de1b4a2945abdde2605716c3f, type: 3}
-  IIIIIIIJJJJIIJJJIIIJIJJIJJJJJIIIJJJJJIJIJIJJIJJ: {fileID: 8300000, guid: 6885f122e66fc7444a73b65f3b9cf1f4, type: 3}
-  IJJJIJJIIJIJJJJJJJJIIJJJIIIJJJIIJJIIIJIIIIJIIII: {fileID: 8300000, guid: 64f131e1cffa55a4ea3abd6567ef843b, type: 3}
-  IIIIIJJJJIIJIJIJJIJIIIJJIIIJIJIIJJIJJIJIJIJIIJI: {fileID: 8300000, guid: 259b96f0dd5119845ae1ce62dc95294a, type: 3}
-  JIIIJJIJIJIIIIJJIJJJJIIIIJJJJIIJIJJJJJIIIIJIJII: {fileID: 8300000, guid: 62617f809ef412047aaa0b8f6341a9b0, type: 3}
-  JIIIIJJIJIIIJIIIIJJJJJIJJIJIJIIIJIJIJIJJIIJJJII: {fileID: 8300000, guid: 207020f6b88baf6459a36fc9c07b8f74, type: 3}
-  JIJJIIJJIJIJJIJJJJJJJIIJJIIJJJIJIJIJIJJIJIIJIII: {fileID: 8300000, guid: 9c74540dbff63ee41890b99762b0441a, type: 3}
-  JJJIJJIJIIIIIIJJIIJJJJIJIJJJIJJJJJIJIIJJIJIIIII: {fileID: 8300000, guid: 4f32927aea05a2444b068c58b2d3e05c, type: 3}
-  JJIJIIIJIJIJIJIJIJIJJJIJJJJIIIIIJIIJJJIIIJIIIJJ: {fileID: 8300000, guid: 19e0649ed9722dc47814a96d8a9e3327, type: 3}
-  JIIJJIJIIJJJJJIJIJJIJIIIJJIIIIIJJIIJIJIJIJIJIII: {fileID: 8300000, guid: 58aa6f7db3e147440851b092698a8bd7, type: 3}
-  IJJIIIJIIJIIJIIIJIJJJJIJJIJIJIIJIJJIJIJJJJJJIJJ: {fileID: 8300000, guid: 03bff06afde0dce43b83b899ad72b3ec, type: 3}
-  IJIJJJJJIIJJJIJIJIIIJIIJIJJIJJIIIIJJIIJIIIJJJII: {fileID: 8300000, guid: 17d1704cd2c19f045b513d83f3294195, type: 3}
-  IIJJJIIIIIIJJIIJJJJIIIIIJIIJJJJIJJJIJJIJIIIJIIJ: {fileID: 0}
+  audioSource10: {fileID: 8299646}
+  audioClip6: {fileID: 8300000, guid: 7dc77b0d2b17dad43a6f90455e491a9b, type: 3}
+  audioClip7: {fileID: 8300000, guid: 70dc928de1b4a2945abdde2605716c3f, type: 3}
+  audioClip8: {fileID: 8300000, guid: 6885f122e66fc7444a73b65f3b9cf1f4, type: 3}
+  audioClip9: {fileID: 8300000, guid: 64f131e1cffa55a4ea3abd6567ef843b, type: 3}
+  audioClip10: {fileID: 8300000, guid: 259b96f0dd5119845ae1ce62dc95294a, type: 3}
+  audioClip11: {fileID: 8300000, guid: 62617f809ef412047aaa0b8f6341a9b0, type: 3}
+  audioClip12: {fileID: 8300000, guid: 207020f6b88baf6459a36fc9c07b8f74, type: 3}
+  audioClip13: {fileID: 8300000, guid: 9c74540dbff63ee41890b99762b0441a, type: 3}
+  audioClip14: {fileID: 8300000, guid: 4f32927aea05a2444b068c58b2d3e05c, type: 3}
+  audioClip15: {fileID: 8300000, guid: 19e0649ed9722dc47814a96d8a9e3327, type: 3}
+  audioClip16: {fileID: 8300000, guid: 58aa6f7db3e147440851b092698a8bd7, type: 3}
+  audioClip17: {fileID: 8300000, guid: 03bff06afde0dce43b83b899ad72b3ec, type: 3}
+  audioClip18: {fileID: 8300000, guid: 17d1704cd2c19f045b513d83f3294195, type: 3}
+  audioClip19: {fileID: 0}
 --- !u!82 &8231555
 AudioSource:
   serializedVersion: 3
@@ -6109,7 +6109,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7561da5efecf3245a30c6986d8e55fa8, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIJJIIJJIJIJIIJIJJJIIJJJJJJIIIIJJIJJIJIIIIIII:
+  value8:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 11492514}
@@ -6124,7 +6124,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
     m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-  IIIIJIIJJJJJIIJIJIIJJIJIIIIIIIIIJJJJJJIIIJJIIII:
+  value9:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 11492514}
@@ -6139,11 +6139,11 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
     m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-  JIJJJIIIIIJJIIIJIJJIIIIIIJJJJIIJJJIIJIJIJJJIIIJ:
+  value10:
     m_PersistentCalls:
       m_Calls: []
     m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-  JIJIIJJJIIIIJJJIJIJIIJIJIIIIJIIIIIJJIJIJIIJJJIJ:
+  value11:
     m_PersistentCalls:
       m_Calls: []
     m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
@@ -6216,15 +6216,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7561da5efecf3245a30c6986d8e55fa8, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIJJIIJJIJIJIIJIJJJIIJJJJJJIIIIJJIJJIJIIIIIII:
+  value8:
     m_PersistentCalls:
       m_Calls: []
     m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-  IIIIJIIJJJJJIIJIJIIJJIJIIIIIIIIIJJJJJJIIIJJIIII:
+  value9:
     m_PersistentCalls:
       m_Calls: []
     m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-  JIJJJIIIIIJJIIIJIJJIIIIIIJJJJIIJJJIIJIJIJJJIIIJ:
+  value10:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 11492514}
@@ -6239,7 +6239,7 @@ MonoBehaviour:
           m_BoolArgument: 1
         m_CallState: 2
     m_TypeName: UnityEngine.Events.UnityEvent, UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-  JIJIIJJJIIIIJJJIJIJIIJIJIIIIJIIIIIJJIJIJIIJJJIJ:
+  value11:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 11492514}
@@ -6265,16 +6265,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e936ae289dd112309b1d1280eb11176, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  IIJIJJIJJJIJJJJIJIJIIJIIJJJJJIIJIJIIJJJJIJIJJII: {fileID: 4300000, guid: c2954742d5996af47bad21db26f55f12, type: 2}
-  JJIJJIIJJIJJJIIIJIJJJIIIJJJJJIJJIIJJIIJIIJIIIJI: {fileID: 10302, guid: 0000000000000000f000000000000000, type: 0}
-  JJJJJIIJIJJIJIIIJJIJIIJIIJIIJJIIIJIJIJIJIJIIJJI: {fileID: 2100000, guid: 52a5b62b34da25f429967b3a99d7bd5e, type: 2}
-  JIIIJJJJJIJJJIIJIIIJJJIIJJIJJIJJJIIJJJJIIJJJIJI: {fileID: 11409266, guid: f34b47b7c738ad34298ec46f82bda55d, type: 2}
-  IJIIJJIJIIJIIIJIJIJIJIJJJIJIIJIIIIIIIJIJJIIIJJI: 0-0
-  IJIIIJIIJIIIIIJIJIJJIJIJJJIIIIIJJJIJJJJIIIIIIJI: 0-0
-  IJJIIJIIIIJJJIIIJJIIIJJJJJJJJIIIJJJJIIIIJIJJJII: 1-0
-  JIIJIJIIJJJIIJJJIJIJJJJIIIJJIIJIIIIJJJJJJIJIJJJ: 1-0
-  JIJIJJIIJIJIJIIIJIJIIJJJIIJIJJIIIJJJJIIJJJIIIIJ: 2-0
-  IIJJIJIIJIIIIIJJJJJJIJJJIJIJIIIIJIJJJIIIIJJJJIJ: 2-0
+  mesh7: {fileID: 4300000, guid: c2954742d5996af47bad21db26f55f12, type: 2}
+  material11: {fileID: 10302, guid: 0000000000000000f000000000000000, type: 0}
+  material12: {fileID: 2100000, guid: 52a5b62b34da25f429967b3a99d7bd5e, type: 2}
+  monoBehaviour289_7: {fileID: 11409266, guid: f34b47b7c738ad34298ec46f82bda55d, type: 2}
+  text165: 0-0
+  text166: 0-0
+  text167: 1-0
+  text168: 1-0
+  text169: 2-0
+  text170: 2-0
 --- !u!4 &405055
 Transform:
   m_ObjectHideFlags: 0
@@ -6330,10 +6330,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: -0.4, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.66, y: 0.52, z: 0.35}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11406298}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: -0.4, y: 0, z: 0}
+  vector3_66: {x: 0.66, y: 0.52, z: 0.35}
+  monoBehaviour071_1: {fileID: 11406298}
+  number340: 1000
 --- !u!114 &11406298
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6345,8 +6345,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 1
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 1
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &435660
 Transform:
   m_ObjectHideFlags: 0
@@ -6386,10 +6386,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: -0.5, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.42, y: 0.42, z: 0.42}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11405464}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: -0.5, y: 0, z: 0}
+  vector3_66: {x: 0.42, y: 0.42, z: 0.42}
+  monoBehaviour071_1: {fileID: 11405464}
+  number340: 1000
 --- !u!114 &11405464
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6401,8 +6401,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 0
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 0
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &472182
 Transform:
   m_ObjectHideFlags: 0
@@ -6439,10 +6439,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: 0.35, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.33, y: 0.15, z: 0.17}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11461517}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: 0.35, y: 0, z: 0}
+  vector3_66: {x: 0.33, y: 0.15, z: 0.17}
+  monoBehaviour071_1: {fileID: 11461517}
+  number340: 1000
 --- !u!114 &11461517
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6454,8 +6454,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 2
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 2
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &420844
 Transform:
   m_ObjectHideFlags: 0
@@ -6480,10 +6480,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: 0.43, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.42, y: 0.14, z: 0.16}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11463256}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: 0.43, y: 0, z: 0}
+  vector3_66: {x: 0.42, y: 0.14, z: 0.16}
+  monoBehaviour071_1: {fileID: 11463256}
+  number340: 1000
 --- !u!114 &11463256
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6495,8 +6495,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 2
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 2
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &400463
 Transform:
   m_ObjectHideFlags: 0
@@ -6546,10 +6546,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: -0.35, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.33, y: 0.15, z: 0.17}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11491078}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: -0.35, y: 0, z: 0}
+  vector3_66: {x: 0.33, y: 0.15, z: 0.17}
+  monoBehaviour071_1: {fileID: 11491078}
+  number340: 1000
 --- !u!114 &11491078
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6561,8 +6561,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 2
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 2
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &439548
 Transform:
   m_ObjectHideFlags: 0
@@ -6587,10 +6587,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: -0.48, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.4, y: 0.14, z: 0.16}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11485712}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: -0.48, y: 0, z: 0}
+  vector3_66: {x: 0.4, y: 0.14, z: 0.16}
+  monoBehaviour071_1: {fileID: 11485712}
+  number340: 1000
 --- !u!114 &11485712
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6602,8 +6602,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 2
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 2
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &410128
 Transform:
   m_ObjectHideFlags: 0
@@ -6689,10 +6689,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: -0.47, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.25, y: 0.17, z: 0.2}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11453428}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: -0.47, y: 0, z: 0}
+  vector3_66: {x: 0.25, y: 0.17, z: 0.2}
+  monoBehaviour071_1: {fileID: 11453428}
+  number340: 1000
 --- !u!114 &11453428
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6704,8 +6704,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 3
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 3
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &427988
 Transform:
   m_ObjectHideFlags: 0
@@ -6730,10 +6730,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: -0.58, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.3, y: 0.18, z: 0.148}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11475216}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: -0.58, y: 0, z: 0}
+  vector3_66: {x: 0.3, y: 0.18, z: 0.148}
+  monoBehaviour071_1: {fileID: 11475216}
+  number340: 1000
 --- !u!114 &11475216
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6745,8 +6745,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 3
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 3
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &449862
 Transform:
   m_ObjectHideFlags: 0
@@ -6783,10 +6783,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: 0.47, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.25, y: 0.17, z: 0.2}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11492373}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: 0.47, y: 0, z: 0}
+  vector3_66: {x: 0.25, y: 0.17, z: 0.2}
+  monoBehaviour071_1: {fileID: 11492373}
+  number340: 1000
 --- !u!114 &11492373
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6798,8 +6798,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 3
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 3
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &409309
 Transform:
   m_ObjectHideFlags: 0
@@ -6824,10 +6824,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42421c117a6d92c3f58680bafb513463, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: 0.58, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.3, y: 0.18, z: 0.148}
-  IIJIIIJIJIIJIIJJIJIJIJIJIJIIIJJJJIJIIIJIIJJJJJI: {fileID: 11486885}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
+  vector3_65: {x: 0.58, y: 0, z: 0}
+  vector3_66: {x: 0.3, y: 0.18, z: 0.148}
+  monoBehaviour071_1: {fileID: 11486885}
+  number340: 1000
 --- !u!114 &11486885
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6839,8 +6839,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d2d877b80de478289f63e6ffb640636b, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIJIIJIIJJIJIIJIJJIIIJJJJIJJIIIJIJIIJJJIJJJIIII: 3
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  enum001_1: 3
+  monoBehaviour008_2: {fileID: 11492514}
 --- !u!4 &486667
 Transform:
   m_ObjectHideFlags: 0
@@ -6876,11 +6876,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3bcdf35fdd5abbc29730b8a0c412661, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: 0, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 1.4, y: 1.7, z: 1.4}
-  JIJJJJIJJIJIIJIIIJJIJIIIIIIIJIJJJIIJIJIJJJIIIII: {fileID: 13754360}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
-  JIJJIJJJJIIJJJIJJIJJJJIJJJIJJIIIJJIIIJIJJJJJIII: 0
+  vector3_125: {x: 0, y: 0, z: 0}
+  vector3_126: {x: 1.4, y: 1.7, z: 1.4}
+  renderer10: {fileID: 13754360}
+  number583: 1000
+  flag399: 0
 --- !u!114 &11491029
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6892,11 +6892,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3bcdf35fdd5abbc29730b8a0c412661, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: 0, y: -0.55, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.5, y: 0.56, z: 0.5}
-  JIJJJJIJJIJIIJIIIJJIJIIIIIIIJIJJJIIJIJIJJJIIIII: {fileID: 13754360}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
-  JIJJIJJJJIIJJJIJJIJJJJIJJJIJJIIIJJIIIJIJJJJJIII: 0
+  vector3_125: {x: 0, y: -0.55, z: 0}
+  vector3_126: {x: 0.5, y: 0.56, z: 0.5}
+  renderer10: {fileID: 13754360}
+  number583: 1000
+  flag399: 0
 --- !u!114 &11438461
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6908,11 +6908,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3bcdf35fdd5abbc29730b8a0c412661, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: 0, y: 0.29, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 1.4, y: 1.1, z: 1.4}
-  JIJJJJIJJIJIIJIIIJJIJIIIIIIIJIJJJIIJIJIJJJIIIII: {fileID: 13754360}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
-  JIJJIJJJJIIJJJIJJIJJJJIJJJIJJIIIJJIIIJIJJJJJIII: 0
+  vector3_125: {x: 0, y: 0.29, z: 0}
+  vector3_126: {x: 1.4, y: 1.1, z: 1.4}
+  renderer10: {fileID: 13754360}
+  number583: 1000
+  flag399: 0
 --- !u!114 &11468999
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6924,11 +6924,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3bcdf35fdd5abbc29730b8a0c412661, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JJJJIJIJJJJIJJIIJJJJJIIJJIIJJIIIJIJIJJIJJJJJJJI: {x: 0, y: 0, z: 0}
-  IJIIJIIIIIJIJIIIIJJJIJIJIJJIJJIIIJJIIIIIJIJIJJI: {x: 0.5, y: 1.65, z: 0.5}
-  JIJJJJIJJIJIIJIIIJJIJIIIIIIIJIJJJIIJIJIJJJIIIII: {fileID: 13754360}
-  JJJJIJIJJIJJJJIIJIIIIJJIJIIJJJIIJJJIIIIJJIIJIJJ: 1000
-  JIJJIJJJJIIJJJIJJIJJJJIJJJIJJIIIJJIIIJIJJJJJIII: 0
+  vector3_125: {x: 0, y: 0, z: 0}
+  vector3_126: {x: 0.5, y: 1.65, z: 0.5}
+  renderer10: {fileID: 13754360}
+  number583: 1000
+  flag399: 0
 --- !u!114 &11450766
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6940,8 +6940,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe33214489ac1344e8ac0bd322acea41, type: 3}
   m_Name:
   m_EditorClassIdentifier:
-  JIIJIIIIJIIJJIJJIJIJIJJIJIJIJIJJIIIIJIIJIJJIJIJ: {fileID: 11495861}
-  IJJIIJJJIIIJJJJIIJJJIJJIJIIJIJIIIJJIJIIIIJJJIJJ:
+  monoBehaviour279_1: {fileID: 11495861}
+  arrayOfData1:
   - mainCollider: {fileID: 11438461}
     otherColliders:
     - {fileID: 11426462}
@@ -6956,8 +6956,8 @@ MonoBehaviour:
     - {fileID: 11499539}
     - {fileID: 11429211}
     - {fileID: 11438915}
-  JJJIIIJJJIJIJIJIIIIJJIJIJJIJJJJIJJJIJJIJJJIJIJI: {fileID: 11468999}
-  IIIJJJJIJJIIIJIIJJIJIIIIIJJIIJIJIIIIJIJJIJJJJII: {fileID: 11492514}
+  monoBehaviour279_2: {fileID: 11468999}
+  monoBehaviour008_4: {fileID: 11492514}
 --- !u!4 &479834
 Transform:
   m_ObjectHideFlags: 0

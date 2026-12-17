@@ -70,7 +70,7 @@ public class PropertyReference
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	private bool IJIIIIIIJJIIIJIJJIJIJJIJIIJJJIIIIJJIIJIJJIJIIIJ()
+	private bool Method00213()
 	{
 		if (mTarget != null && !string.IsNullOrEmpty(mName))
 		{
@@ -90,150 +90,150 @@ public class PropertyReference
 	{
 	}
 
-	public void IJIJJJJJIJIJJJJJIIIIJIIJJIJJIJIIIIJIJIIJJJJIJJI(Component JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ, string JIJJIIIJJJJIJJJIIIJIIJIIJJIIIJIJJJIIJIIJIIIJJII)
+	public void Method00210(Component component16, string text1946)
 	{
-		mTarget = JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
-		mName = JIJJIIIJJJJIJJJIIIJIIJIIJJIIIJIJJJIIJIIJIIIJJII;
+		mTarget = component16;
+		mName = text1946;
 	}
 
-	public static bool JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(ref object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, Type IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII, Type IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII)
+	public static bool Method05836(ref object value385, Type type137, Type type138)
 	{
-		if (IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII.IsAssignableFrom(IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII))
+		if (type138.IsAssignableFrom(type137))
 		{
 			return true;
 		}
-		if (IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII == typeof(string))
+		if (type138 == typeof(string))
 		{
-			IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = ((IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI == null) ? "null" : IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.ToString());
+			value385 = ((value385 == null) ? "null" : value385.ToString());
 			return true;
 		}
-		if (IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI == null)
+		if (value385 == null)
 		{
 			return false;
 		}
-		if (IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII == typeof(int))
+		if (type138 == typeof(int))
 		{
-			if (IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII == typeof(string))
+			if (type137 == typeof(string))
 			{
 				int result;
-				if (int.TryParse((string)IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, out result))
+				if (int.TryParse((string)value385, out result))
 				{
-					IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = result;
+					value385 = result;
 					return true;
 				}
 			}
 			else
 			{
-				if (IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII == typeof(float))
+				if (type137 == typeof(float))
 				{
-					IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = Mathf.RoundToInt((float)IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+					value385 = Mathf.RoundToInt((float)value385);
 					return true;
 				}
-				if (IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII == typeof(double))
+				if (type137 == typeof(double))
 				{
-					IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = (int)Math.Round((double)IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+					value385 = (int)Math.Round((double)value385);
 				}
 			}
 		}
-		else if (IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII == typeof(float))
+		else if (type138 == typeof(float))
 		{
-			if (IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII == typeof(string))
+			if (type137 == typeof(string))
 			{
 				float result2;
-				if (float.TryParse((string)IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, out result2))
+				if (float.TryParse((string)value385, out result2))
 				{
-					IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = result2;
+					value385 = result2;
 					return true;
 				}
 			}
-			else if (IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII == typeof(double))
+			else if (type137 == typeof(double))
 			{
-				IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = (float)(double)IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+				value385 = (float)(double)value385;
 			}
-			else if (IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII == typeof(int))
+			else if (type137 == typeof(int))
 			{
-				IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = (float)(int)IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+				value385 = (float)(int)value385;
 			}
 		}
-		else if (IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII == typeof(double))
+		else if (type138 == typeof(double))
 		{
-			if (IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII == typeof(string))
+			if (type137 == typeof(string))
 			{
 				double result3;
-				if (double.TryParse((string)IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, out result3))
+				if (double.TryParse((string)value385, out result3))
 				{
-					IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = result3;
+					value385 = result3;
 					return true;
 				}
 			}
-			else if (IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII == typeof(float))
+			else if (type137 == typeof(float))
 			{
-				IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = (double)(float)IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+				value385 = (double)(float)value385;
 			}
-			else if (IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII == typeof(int))
+			else if (type137 == typeof(int))
 			{
-				IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = (double)(int)IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI;
+				value385 = (double)(int)value385;
 			}
 		}
 		return false;
 	}
 
-	public void JJJJJJJIJJIJIIIJJIJIIJJJJJIIJJJIIJJJIJJIJJIJJJI()
+	public void Method00040()
 	{
 		mTarget = null;
 		mName = null;
 	}
 
-	public static bool JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, Type IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII)
+	public static bool Method05836(object value386, Type type139)
 	{
-		if (IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI == null)
+		if (value386 == null)
 		{
-			IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = null;
-			return JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(ref IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII, IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII);
+			value386 = null;
+			return Method05836(ref value386, type139, type139);
 		}
-		return JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(ref IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.GetType(), IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII);
+		return Method05836(ref value386, value386.GetType(), type139);
 	}
 
-	public void IJIJIIJIJJJJJJIJJIJIIIJIIIIJJIJJJJIJIIIIJJIJJII()
+	public void Method00659()
 	{
 		mTarget = null;
 		mName = null;
 	}
 
-	public PropertyReference(Component JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ, string IIJJIJJIJIIJJIIJIIIIJIJJIJIIJJJJIJIIJIJIIIJIJJI)
+	public PropertyReference(Component component17, string text1947)
 	{
-		mTarget = JIJIIJJJIIIJJIIIIIJIIJJJJIJJIJJJJJJIIJIIJIIJJJJ;
-		mName = IIJJIJJIJIIJJIIJIIIIJIJJIJIIJJJJIJIIJIJIIIJIJJI;
+		mTarget = component17;
+		mName = text1947;
 	}
 
-	private bool JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(ref object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	private bool Method05836(ref object value387)
 	{
 		if (mTarget == null)
 		{
 			return false;
 		}
-		Type type = IIIIJJIJJJJJIJJIJJJIJJIJJIIIJJJJIIJJIIJJJJIIJJI();
-		Type iIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII;
-		if (IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI == null)
+		Type type = Method07673();
+		Type type148;
+		if (value387 == null)
 		{
 			if (!type.IsClass)
 			{
 				return false;
 			}
-			iIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII = type;
+			type148 = type;
 		}
 		else
 		{
-			iIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII = IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.GetType();
+			type148 = value387.GetType();
 		}
-		return JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(ref IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, iIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII, type);
+		return Method05836(ref value387, type148, type);
 	}
 
-	public Type IIIIJJIJJJJJIJJIJJJIJJIJJIIIJJJJIIJJIIJJJJIIJJI()
+	public Type Method07673()
 	{
 		if (mProperty == null && mField == null && isValid)
 		{
-			IJIIIIIIJJIIIJIJJIJIJJIJIIJJJIIIIJJIIJIJJIJIIIJ();
+			Method00213();
 		}
 		if (mProperty != null)
 		{
@@ -246,29 +246,29 @@ public class PropertyReference
 		return typeof(void);
 	}
 
-	public void JIJJIIJIIIJJJIJIJJJJJJJIIIJIIIJIIJIJJIIJJJJIJIJ()
+	public void Method01714()
 	{
 		mField = null;
 		mProperty = null;
 	}
 
-	public static bool IIIJIJJIJIJJIJJJJIIJJJJJJJIJJJJJIIJJJIJIIIIIIJJ(object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, Type IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII)
+	public static bool Method05840(object value388, Type type140)
 	{
-		if (IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI == null)
+		if (value388 == null)
 		{
-			IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = null;
-			return JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(ref IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII, IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII);
+			value388 = null;
+			return Method05836(ref value388, type140, type140);
 		}
-		return JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(ref IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.GetType(), IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII);
+		return Method05836(ref value388, value388.GetType(), type140);
 	}
 
 	[DebuggerStepThrough]
 	[DebuggerHidden]
-	public object IJIJIJIJIIJIJIIJJIJJJJIJIIJJIJIIJIJIJIJJJJIIJJI()
+	public object Method00607()
 	{
 		if (mProperty == null && mField == null && isValid)
 		{
-			IJIIIIIIJJIIIJIJJIJIJJIJIIJJJIIIIJJIIJIJJIJIIIJ();
+			Method00213();
 		}
 		if (mProperty != null)
 		{
@@ -286,49 +286,49 @@ public class PropertyReference
 
 	public override string ToString()
 	{
-		return IIIJJJJJJIIJIIJIJJJIJIIIIJJJIJIIIIIIIJJIJIIJIJI(mTarget, name);
+		return Method00089(mTarget, name);
 	}
 
-	public void JJIIIIJIJIJIIJJIIJJIIJIIJJIJJIJIIJIJJIJJIJIJJJI()
+	public void Method00211()
 	{
 		mTarget = null;
 		mName = null;
 	}
 
-	public override bool Equals(object JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII)
+	public override bool Equals(object value389)
 	{
-		if (JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII == null)
+		if (value389 == null)
 		{
 			return !isValid;
 		}
-		if (JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII is PropertyReference)
+		if (value389 is PropertyReference)
 		{
-			PropertyReference propertyReference = JJJJJIJJIIJJJJIIIIJJIJJJJJJIIJJIIIIIIIIJJIIJIII as PropertyReference;
+			PropertyReference propertyReference = value389 as PropertyReference;
 			return mTarget == propertyReference.mTarget && string.Equals(mName, propertyReference.mName);
 		}
 		return false;
 	}
 
-	public static string IIIJJJJJJIIJIIJIJJJIJIIIIJJJIJIIIIIIIJJIJIIJIJI(Component JIIJJJIJIJIJIJJJJIIJIIJIJJIIIJJJJIIIJIIIIIIJJII, string JJJIIIIJIIIJJIJIJIJIIJJIIIIJIJJJIJJIIJIJIIIJIJJ)
+	public static string Method00089(Component component18, string text1948)
 	{
-		if (JIIJJJIJIJIJIJJJJIIJIIJIJJIIIJJJJIIIJIIIIIIJJII != null)
+		if (component18 != null)
 		{
-			string text = JIIJJJIJIJIJIJJJJIIJIIJIJJIIIJJJJIIIJIIIIIIJJII.GetType().ToString();
+			string text = component18.GetType().ToString();
 			int num = text.LastIndexOf('.');
 			if (num > 0)
 			{
 				text = text.Substring(num + 1);
 			}
-			if (!string.IsNullOrEmpty(JJJIIIIJIIIJJIJIJIJIIJJIIIIJIJJJIJJIIJIJIIIJIJJ))
+			if (!string.IsNullOrEmpty(text1948))
 			{
-				return text + "." + JJJIIIIJIIIJJIJIJIJIIJJIIIIJIJJJIJJIIJIJIIIJIJJ;
+				return text + "." + text1948;
 			}
 			return text + ".[property]";
 		}
 		return null;
 	}
 
-	public void IIIJIJIIJIIIJIIJJIIIJIIIIJJIIJIIJJJIJJIJJIJIIIJ()
+	public void Method01364()
 	{
 		mTarget = null;
 		mName = null;
@@ -339,31 +339,31 @@ public class PropertyReference
 		return s_Hash;
 	}
 
-	public static bool JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(Type IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII, Type IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII)
+	public static bool Method05836(Type type141, Type type142)
 	{
-		object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI = null;
-		return JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(ref IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, IIIIIIIIIJJJJJIIIIJJIIIJJJJIJIIJIJIJIIJJIJJJJII, IJJJIIIJJIJJJIJIIIIJIIJJJJJIJIJIJIIJIIJJIJJIJII);
+		object value420 = null;
+		return Method05836(ref value420, type141, type142);
 	}
 
 	[SpecialName]
-	public Component JJJJJJIIIIIIIIJJJIJIIIJIJIJIJIJIIJJJJIIJJJJIJIJ()
+	public Component Method07674()
 	{
 		return mTarget;
 	}
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	public bool IJIJJJJJIJIJJJJJIIIIJIIJJIJJIJIIIIJIJIIJJJJIJJI(object IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI)
+	public bool Method00210(object value390)
 	{
 		if (mProperty == null && mField == null && isValid)
 		{
-			IJIIIIIIJJIIIJIJJIJIJJIJIIJJJIIIIJJIIJIJJIJIIIJ();
+			Method00213();
 		}
 		if (mProperty == null && mField == null)
 		{
 			return false;
 		}
-		if (IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI == null)
+		if (value390 == null)
 		{
 			try
 			{
@@ -383,23 +383,23 @@ public class PropertyReference
 				return false;
 			}
 		}
-		if (!JJJJIJIJJIJJIJJJJJJJJIJIJJJJIJJIIIIIIIIJIJIJIII(ref IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI))
+		if (!Method05836(ref value390))
 		{
 			if (Application.isPlaying)
 			{
-				UnityEngine.Debug.LogError(string.Concat("Unable to convert ", IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI.GetType(), " to ", IIIIJJIJJJJJIJJIJJJIJJIJJIIIJJJJIIJJIIJJJJIIJJI()));
+				UnityEngine.Debug.LogError(string.Concat("Unable to convert ", value390.GetType(), " to ", Method07673()));
 			}
 		}
 		else
 		{
 			if (mField != null)
 			{
-				mField.SetValue(mTarget, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI);
+				mField.SetValue(mTarget, value390);
 				return true;
 			}
 			if (mProperty.CanWrite)
 			{
-				mProperty.SetValue(mTarget, IJIIJIIIJJIJIIIJIJJJJIIJIJJJIIJIJIIJJIIJJIIJJJI, null);
+				mProperty.SetValue(mTarget, value390, null);
 				return true;
 			}
 		}

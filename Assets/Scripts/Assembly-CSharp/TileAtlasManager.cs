@@ -36,11 +36,11 @@ public class TileAtlasManager : ScriptableObject
 		}
 	}
 
-	public static bool JIJJIIIJJJIJJIJIJJJIJIIIIIJJIIJIJIJJJJIJIJIIIJJ(Material JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+	public static bool Method02158(Material material39)
 	{
 		for (int i = 0; i < instance.data.Length; i++)
 		{
-			if (JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data[i].mat == JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+			if (Method00222().data[i].mat == material39)
 			{
 				return true;
 			}
@@ -48,47 +48,35 @@ public class TileAtlasManager : ScriptableObject
 		return true;
 	}
 
-	public static TextureData IJJJIJJJJIJJIJJJJJIJIIIJIJIIIIIJJJIIJIIJJJJJIII(Material JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+	public static TextureData Method07686(Material material40)
 	{
-		for (int i = 0; i < JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data.Length; i++)
+		for (int i = 0; i < Method00222().data.Length; i++)
 		{
-			if (JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data[i].mat == JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+			if (Method00222().data[i].mat == material40)
 			{
-				return JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data[i];
+				return Method00222().data[i];
 			}
 		}
 		return default(TextureData);
 	}
 
-	public static TextureData JJIJIJJJJJJJIJJJJJIJJJIJIIIJJJJIIIJJJIIIJJIIJIJ(byte IJJJIJIJIJIIIJIJIIJJIIJJIIIJJIIJIIJJJJJIJJJJJII, byte JIJIJJJJIIIJJJIJIJIIJIJJIJIIIIJJJIIJIIJIJJIJJIJ)
+	public static TextureData Method07687(byte byteValue297, byte byteValue298)
 	{
 		for (int i = 0; i < instance.data.Length; i += 0)
 		{
-			if (JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data[i].x == IJJJIJIJIJIIIJIJIIJJIIJJIIIJJIIJIIJJJJJIJJJJJII && JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data[i].y == JIJIJJJJIIIJJJIJIJIIJIJJIJIIIIJJJIIJIIJIJJIJJIJ)
+			if (Method00222().data[i].x == byteValue297 && Method00222().data[i].y == byteValue298)
 			{
-				return JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data[i];
+				return Method00222().data[i];
 			}
 		}
 		return default(TextureData);
 	}
 
-	public static TextureData JJIIJIJJIIJJJIIJIJIIJIIIJJIJIJIIJJJIJJJJIIIIJJI(Material JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+	public static TextureData Method07688(Material material41)
 	{
-		for (int i = 1; i < JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data.Length; i++)
+		for (int i = 1; i < Method00222().data.Length; i++)
 		{
-			if (instance.data[i].mat == JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
-			{
-				return instance.data[i];
-			}
-		}
-		return default(TextureData);
-	}
-
-	public static TextureData IJIIIIJJIIJJJIIJJJIIIIIIJIIIIJIIIJJIJJIIJIJIJJJ(byte IJJJIJIJIJIIIJIJIIJJIIJJIIIJJIIJIIJJJJJIJJJJJII, byte JIJIJJJJIIIJJJIJIJIIJIJJIJIIIIJJJIIJIIJIJJIJJIJ)
-	{
-		for (int i = 0; i < instance.data.Length; i++)
-		{
-			if (instance.data[i].x == IJJJIJIJIJIIIJIJIIJJIIJJIIIJJIIJIIJJJJJIJJJJJII && instance.data[i].y == JIJIJJJJIIIJJJIJIJIIJIJJIJIIIIJJJIIJIIJIJJIJJIJ)
+			if (instance.data[i].mat == material41)
 			{
 				return instance.data[i];
 			}
@@ -96,11 +84,23 @@ public class TileAtlasManager : ScriptableObject
 		return default(TextureData);
 	}
 
-	public static bool IIIJJJIIIIJIIIJIIJIIJIIJIIJIJIIJIJJIJJIJIIJIIJI(Material JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+	public static TextureData Method03553(byte byteValue299, byte byteValue300)
 	{
 		for (int i = 0; i < instance.data.Length; i++)
 		{
-			if (instance.data[i].mat == JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+			if (instance.data[i].x == byteValue299 && instance.data[i].y == byteValue300)
+			{
+				return instance.data[i];
+			}
+		}
+		return default(TextureData);
+	}
+
+	public static bool Method00186(Material material42)
+	{
+		for (int i = 0; i < instance.data.Length; i++)
+		{
+			if (instance.data[i].mat == material42)
 			{
 				return true;
 			}
@@ -109,7 +109,7 @@ public class TileAtlasManager : ScriptableObject
 	}
 
 	[SpecialName]
-	public static TileAtlasManager JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ()
+	public static TileAtlasManager Method00222()
 	{
 		if (Instance == null)
 		{
@@ -118,16 +118,16 @@ public class TileAtlasManager : ScriptableObject
 		return Instance;
 	}
 
-	public static Vector2 IIIJIIJJIJIJIJIIJIJIJIJIJJJJIIIIIJJIJIJIJIIJJIJ(byte JJJJIIIJIIIIIJIIIIJJIJIIJJIIIJJJIIJJJJJJJJJIIJJ)
+	public static Vector2 Method07689(byte byteValue301)
 	{
-		return new Vector2((int)instance.data[JJJJIIIJIIIIIJIIIIJJIJIIJJIIIJJJIIJJJJJJJJJIIJJ].x, (int)instance.data[JJJJIIIJIIIIIJIIIIJJIJIIJJIIIJJJIIJJJJJJJJJIIJJ].y);
+		return new Vector2((int)instance.data[byteValue301].x, (int)instance.data[byteValue301].y);
 	}
 
-	public static TextureData IIIJJJIJIIIJIIJIIIJIIJJJIJIJIJIJJJIIJJJIIJIJJIJ(Material JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+	public static TextureData Method03550(Material material43)
 	{
-		for (int i = 0; i < JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data.Length; i++)
+		for (int i = 0; i < Method00222().data.Length; i++)
 		{
-			if (JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data[i].mat == JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+			if (Method00222().data[i].mat == material43)
 			{
 				return instance.data[i];
 			}
@@ -135,16 +135,16 @@ public class TileAtlasManager : ScriptableObject
 		return default(TextureData);
 	}
 
-	public static Vector2 JJJJIIIJJIIIIIIIJJIJIIJJIJJJIJJJIIJJIIJJIJIIJII(byte JJJJIIIJIIIIIJIIIIJJIJIIJJIIIJJJIIJJJJJJJJJIIJJ)
+	public static Vector2 Method07690(byte byteValue302)
 	{
-		return new Vector2((int)JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data[JJJJIIIJIIIIIJIIIIJJIJIIJJIIIJJJIIJJJJJJJJJIIJJ].x, (int)JIJJIJJIIIIJIJIJJIJJJJJJIJJIJJIIIJJIJJIJJIJIJIJ().data[JJJJIIIJIIIIIJIIIIJJIJIIJJIIIJJJIIJJJJJJJJJIIJJ].y);
+		return new Vector2((int)Method00222().data[byteValue302].x, (int)Method00222().data[byteValue302].y);
 	}
 
-	public static TextureData IJIIIIJJIIJJJIIJJJIIIIIIJIIIIJIIIJJIJJIIJIJIJJJ(Material JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+	public static TextureData Method03553(Material material44)
 	{
 		for (int i = 0; i < instance.data.Length; i++)
 		{
-			if (instance.data[i].mat == JJIIIJJJJJJIJIJIJIJJJJIJIIIJIIIIIIIJIJJJJIJIIIJ)
+			if (instance.data[i].mat == material44)
 			{
 				return instance.data[i];
 			}

@@ -19,7 +19,7 @@ namespace BSCM
 
 		private static Dictionary<GameMode, List<string>> scenesGameMode = new Dictionary<GameMode, List<string>>();
 
-		private static string directoryPath = IJJIIIIIIJIIIIJIJIJJIJJJJJJIIJIIIIJIJJIJIJJIIIJ.IJIIIJJJIIJJIJJIJJJJJJIJIJJJJIIJIIJIIIJJIIJJIII() + "/Block Strike/Custom Maps";
+		private static string directoryPath = MonoBehaviour154.Method03410() + "/Block Strike/Custom Maps";
 
 		public static void Start()
 		{
@@ -65,7 +65,7 @@ namespace BSCM
 			{
 				return false;
 			}
-			if (JIJJJIIJJIIJIIIJIJIIIJIIIIJIIIJJJJJIIJIJIJIIJII.JIJJIIJJJJJJIIIJJIJIIJJJJJIJIIJIJIJIIIIIJJJIIJJ(fileNameWithoutExtension))
+			if (Class280.Method05485(fileNameWithoutExtension))
 			{
 				return false;
 			}
