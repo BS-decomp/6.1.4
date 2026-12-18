@@ -178,6 +178,10 @@ public class TimerManager : MonoBehaviour
 
 	public static int In(string tag, float delay, bool cancelOnLoad, int iterations, float interval, Callback callback)
 	{
+		if (!Application.isPlaying)
+		{
+			return 0;
+		}
 		Init();
 		delay = Mathf.Max(0f, delay);
 		iterations = Mathf.Max(0, iterations);
