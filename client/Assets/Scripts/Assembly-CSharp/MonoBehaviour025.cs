@@ -811,13 +811,13 @@ public class MonoBehaviour025 : MonoBehaviour
 		{
 			return;
 		}
-		if (Input.touchCount != 0)
+		if (EditorMouseTouch.touchCount != 0)
 		{
-			if (Input.GetTouch(0).phase == TouchPhase.Began)
+			if (EditorMouseTouch.GetTouch(0).phase == TouchPhase.Began)
 			{
 				Method00860();
 			}
-			if (Input.GetTouch(0).phase == TouchPhase.Ended || Input.GetTouch(0).phase == TouchPhase.Canceled)
+			if (EditorMouseTouch.GetTouch(0).phase == TouchPhase.Ended || EditorMouseTouch.GetTouch(0).phase == TouchPhase.Canceled)
 			{
 				Method00863();
 			}

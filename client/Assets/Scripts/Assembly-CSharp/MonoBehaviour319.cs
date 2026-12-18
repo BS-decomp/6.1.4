@@ -3080,10 +3080,10 @@ public class MonoBehaviour319 : MonoBehaviour
 	public void Method05759()
 	{
 		Class078.Method01810("UICamera.ProcessTouches");
-		int touchCount = Input.touchCount;
+		int touchCount = EditorMouseTouch.touchCount;
 		for (int i = 0; i < touchCount; i++)
 		{
-			Touch touch = Input.GetTouch(i);
+			Touch touch = EditorMouseTouch.GetTouch(i);
 			TouchPhase phase = touch.phase;
 			int fingerId = touch.fingerId;
 			Vector2 position = touch.position;

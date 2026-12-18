@@ -104,9 +104,9 @@ public class MonoBehaviour087 : MonoBehaviour
 
 	private void Update()
 	{
-		for (int i = 0; i < Input.touchCount; i++)
+		for (int i = 0; i < EditorMouseTouch.touchCount; i++)
 		{
-			touch1 = Input.GetTouch(i);
+			touch1 = EditorMouseTouch.GetTouch(i);
 			if (touch1.phase == TouchPhase.Began && rect3.Contains(new Vector3(touch1.position.x, (float)Screen.height - touch1.position.y, 0f)))
 			{
 				flag148 = true;

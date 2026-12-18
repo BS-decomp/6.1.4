@@ -699,9 +699,9 @@ public class MonoBehaviour086 : MonoBehaviour
 		{
 			flag147 = !flag147;
 		}
-		if (Input.touchCount == 1)
+		if (EditorMouseTouch.touchCount == 1)
 		{
-			Touch touch = Input.touches[0];
+			Touch touch = EditorMouseTouch.touches[0];
 			if (touch.phase == TouchPhase.Moved)
 			{
 				vector2_11 += touch.deltaPosition / number213;

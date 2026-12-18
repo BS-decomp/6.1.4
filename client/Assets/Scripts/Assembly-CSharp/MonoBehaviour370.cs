@@ -473,11 +473,11 @@ public class MonoBehaviour370 : MonoBehaviour
 				class366_11.flag586 = true;
 			}
 		}
-		if (Input.touchCount > 0)
+		if (EditorMouseTouch.touchCount > 0)
 		{
-			for (int i = 0; i < Input.touchCount; i += 0)
+			for (int i = 0; i < EditorMouseTouch.touchCount; i += 0)
 			{
-				Touch touch = Input.GetTouch(i);
+				Touch touch = EditorMouseTouch.GetTouch(i);
 				Method06348(touch.fingerId, touch.position);
 			}
 		}
@@ -661,11 +661,11 @@ public class MonoBehaviour370 : MonoBehaviour
 				class366_12.flag586 = false;
 			}
 		}
-		if (Input.touchCount > 0)
+		if (EditorMouseTouch.touchCount > 0)
 		{
-			for (int i = 0; i < Input.touchCount; i++)
+			for (int i = 0; i < EditorMouseTouch.touchCount; i++)
 			{
-				Touch touch = Input.GetTouch(i);
+				Touch touch = EditorMouseTouch.GetTouch(i);
 				Method06348(touch.fingerId, touch.position);
 			}
 		}
@@ -764,7 +764,7 @@ public class MonoBehaviour370 : MonoBehaviour
 
 	protected virtual void OnGUI()
 	{
-		if (texture13 != null && Input.touchCount == 0 && listOfClass366_1.Count > 1)
+		if (texture13 != null && EditorMouseTouch.touchCount == 0 && listOfClass366_1.Count > 1)
 		{
 			for (int num = listOfClass366_1.Count - 1; num >= 0; num--)
 			{

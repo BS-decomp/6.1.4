@@ -164,9 +164,9 @@ public class MonoBehaviour239 : MonoBehaviour
 
 	private void Update()
 	{
-		for (int i = 0; i < Input.touchCount; i++)
+		for (int i = 0; i < EditorMouseTouch.touchCount; i++)
 		{
-			Touch touch = Input.GetTouch(i);
+			Touch touch = EditorMouseTouch.GetTouch(i);
 			if (touch.phase == TouchPhase.Began && rect10.Contains(touch.position))
 			{
 				if (number472 + 0.25f > Time.time)
