@@ -44,6 +44,25 @@ is published.
 | `recovered/` | Unpacked APK tree, local only, not in git. |
 | `AGENTS.md` | Working rules for agents and contributors (in Russian), where present. |
 
+## Builds
+
+Player builds are driven by `client/Assets/Editor/BSBuild.cs` and `build-all.sh`. The product is
+`vlalStrike 6.1.4`, package `com.byvlal.vlalstrike614`, version `0.0.1` (versionCode 1).
+
+| Command | Target | Output |
+| --- | --- | --- |
+| `./build-all.sh android` | Android, IL2CPP, ARMv7 + ARM64 | `build/vlalStrike-6.1.4-0.0.1.apk` |
+| `./build-all.sh linux` | Linux x64, IL2CPP | `build/linux64/vlalStrike.x86_64` |
+| `./build-all.sh windows` | Windows x64, Mono | `build/windows64/vlalStrike.exe` |
+| `./build-all.sh all` | all targets | `build/` |
+| `./build-all.sh check` | Unity build support check | `build/logs/` |
+
+Android SDK, NDK and JDK are taken from Unity's AndroidPlayer modules; override them with
+`ANDROID_SDK_ROOT`, `ANDROID_NDK_ROOT` and `JAVA_HOME`. Set `UNITY` if Unity is not in the default
+Hub path. Windows uses Mono because Unity cannot generate an IL2CPP Windows player on a Linux host.
+`RefreshRateBootstrap` requests the highest display mode and caps the frame rate at 120 FPS; the
+panel's own maximum still applies.
+
 ## Bugs and contributions
 
 This is a reconstruction, so bugs, missing functionality, and differences from the

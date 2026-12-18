@@ -911,7 +911,7 @@ public class MonoBehaviour180 : MonoBehaviour
 			return;
 		}
 		number366 = 0;
-		if (Application.platform == RuntimePlatform.BB10Player)
+		if (Application.platform == (RuntimePlatform)22)
 		{
 			text970 = text970.Replace("\\b", "\b");
 		}

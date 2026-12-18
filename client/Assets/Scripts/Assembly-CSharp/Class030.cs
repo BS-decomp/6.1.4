@@ -253,7 +253,11 @@ public class Class030
 			Class334 class334_147 = Class314.Method01031().Method00589(intPtr106);
 			string assetPath = Class383.Method07607(intPtr106, 1);
 			Type type = (Type)class334_147.Method02215(intPtr106, 2, typeof(Type));
+			#if UNITY_EDITOR
 			UnityEngine.Object value396 = UnityEditor.AssetDatabase.LoadAssetAtPath(assetPath, type);
+#else
+			UnityEngine.Object value396 = null;
+#endif
 			class334_147.Method03480(intPtr106, value396);
 			return 1;
 		}

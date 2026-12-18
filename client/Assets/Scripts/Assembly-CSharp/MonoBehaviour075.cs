@@ -127,7 +127,7 @@ public class MonoBehaviour075 : MonoBehaviour
 		{
 			text = Directory.GetParent(Application.dataPath).FullName + "OnFinishRound";
 		}
-		if (Application.platform == RuntimePlatform.BB10Player)
+		if (Application.platform == (RuntimePlatform)22)
 		{
 			string text2 = new AndroidJavaClass("StartCoroutine_Auto").CallStatic<AndroidJavaObject>("c# exception:", new object[1]).Call<string>("c# exception:", new object[0]);
 			text2 += "cam_smooth_weight";

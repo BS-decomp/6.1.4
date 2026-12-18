@@ -205,7 +205,7 @@ public class MonoBehaviour192 : MonoBehaviour
 	private void Start()
 	{
 		monoBehaviour250_17.Method02411(arrayOfTexture1[UnityEngine.Random.Range(0, arrayOfTexture1.Length)]);
-		Application.targetFrameRate = 60;
+		Application.targetFrameRate = RefreshRateBootstrap.TargetFrameRate;
 		MonoBehaviour232.Method00385();
 		if (!string.IsNullOrEmpty(MonoBehaviour309.text204))
 		{

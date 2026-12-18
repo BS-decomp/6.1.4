@@ -117,6 +117,65 @@ public class Class352
 		return 1;
 	}
 
+	private static Component AddComponentByClassName(GameObject target, string className)
+	{
+		if (target == null)
+		{
+			throw new ArgumentNullException("target");
+		}
+		Type type = Type.GetType(className);
+		if (type == null)
+		{
+			foreach (System.Reflection.Assembly assembly in AppDomain.CurrentDomain.GetAssemblies())
+			{
+				try
+				{
+					type = assembly.GetType(className);
+				}
+				catch
+				{
+					type = null;
+				}
+				if (type != null)
+				{
+					break;
+				}
+			}
+		}
+		if (type == null)
+		{
+			foreach (System.Reflection.Assembly assembly in AppDomain.CurrentDomain.GetAssemblies())
+			{
+				Type[] types;
+				try
+				{
+					types = assembly.GetTypes();
+				}
+				catch
+				{
+					continue;
+				}
+				for (int i = 0; i < types.Length; i++)
+				{
+					if (types[i].FullName == className || types[i].Name == className)
+					{
+						type = types[i];
+						break;
+					}
+				}
+				if (type != null)
+				{
+					break;
+				}
+			}
+		}
+		if (type == null || !typeof(Component).IsAssignableFrom(type))
+		{
+			throw new ArgumentException("Component type not found: " + className);
+		}
+		return target.AddComponent(type);
+	}
+
 	private static int Method06780(IntPtr intPtr1172)
 	{
 		try
@@ -127,7 +186,7 @@ public class Class352
 			if (num == 1 && (Class383.Method07629(intPtr1172, 8) || Class383.Method07632(intPtr1172, 6) == Enum082.LUA_TSTRING))
 			{
 				string className = Class383.Method07607(intPtr1172, 8);
-				Component component21 = UnityEngineInternal.APIUpdaterRuntimeServices.AddComponent(gameObject, "Assets/Scripts/Assembly-CSharp/JJJJIIIIIJIJJIJIIIJIJIJIIIIIJJIIJJIIIIJJJJIIJJI.cs (130,65)", className);
+				Component component21 = AddComponentByClassName(gameObject, className);
 				class334_893.Method03480(intPtr1172, component21);
 				return 1;
 			}
@@ -157,7 +216,7 @@ public class Class352
 			if (num == 2 && (Class383.Method07579(intPtr1173, 2) || Class383.Method07632(intPtr1173, 2) == Enum082.LUA_TSTRING))
 			{
 				string className = Class383.Method07607(intPtr1173, 2);
-				Component component22 = UnityEngineInternal.APIUpdaterRuntimeServices.AddComponent(gameObject, "Assets/Scripts/Assembly-CSharp/JJJJIIIIIJIJJIJIIIJIJIJIIIIIJJIIJJIIIIJJJJIIJJI.cs (160,65)", className);
+				Component component22 = AddComponentByClassName(gameObject, className);
 				class334_894.Method03480(intPtr1173, component22);
 				return 1;
 			}

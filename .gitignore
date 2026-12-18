@@ -34,3 +34,11 @@ tools-binaries/
 
 # Tool caches
 .cache/
+
+# vlalStrike build output and logs (BSBuild.cs)
+build/
+*.apk
+*.aab
+*.log
+*.exit
+client/crash-*.dmp
